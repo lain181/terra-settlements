@@ -20,6 +20,12 @@ class Canal(Home):
         self.id = PREFIX + name
 
     def data(self):
+        # A decorative inverted stair cannot hold a hanging lantern in the
+        # native block-state survival check. Later canopy/balcony passes may
+        # overwrite the original corbel, so repair its final geometry here.
+        for (x,y,z),(block,state) in list(self.b.items()):
+            if block == "lantern" and state.get("hanging") == "true" and self.state(x,y+1,z).endswith("_stairs"):
+                self.log(x,y+1,z,BEAM,"z")
         result = super().data()
         result["source"] = "original Dutch canal houses, Terra Settlements 0.9"
         return result
@@ -139,7 +145,7 @@ class Canal(Home):
         self.pane(door, 3, 0)
         self.slab(door, 4, -1, CREAM+"_slab")
         jamb = door+1 if door < mid else door-1
-        self.stair(jamb, 3, -1, "dark_oak_stairs", S, "top")
+        self.log(jamb, 3, -1, BEAM, "z")  # Full underside supports hanging lantern in native Minecraft.
         self.lamp(jamb, 2, -1, True)
 
     def residence(self, left, right, storeys, colour, trade):

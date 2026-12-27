@@ -21,7 +21,7 @@ public class BlueprintRuntimeAudit {
       var p=SettlementPiece.blueprintBuilding(bp.roles[0],family,15,80,-1,bp.w,bp.d,rot,902413L,false,new int[0],bp.id);
       var a=CraftAudit.construct(p,true);var b=CraftAudit.construct(p,false);
       if(!a.blocks().equals(b.blocks())||!a.entities().keySet().equals(b.entities().keySet())){clip++;System.out.println("CLIP "+bp.id+" r="+rot);}
-      if(!bp.id.startsWith("v07_09_street_")){
+      if(!BuildingUse.streetFixture(bp.roles[0])){
         var lower=a.blocks().getOrDefault(CraftAudit.at(p,0,1,0),CraftAudit.AIR);var upper=a.blocks().getOrDefault(CraftAudit.at(p,0,2,0),CraftAudit.AIR);
         if(!name(lower).endsWith("_door")||!name(upper).endsWith("_door")){
           if(!lower.getCollisionShape(a.level(),CraftAudit.at(p,0,1,0)).isEmpty()||!upper.getCollisionShape(a.level(),CraftAudit.at(p,0,2,0)).isEmpty()){door++;System.out.println("ENTRY "+bp.id+" "+lower+" "+upper);}

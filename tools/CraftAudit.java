@@ -29,10 +29,12 @@ public final class CraftAudit {
     static Result construct(SettlementPiece p,boolean chunked){
         var blocks=new HashMap<BlockPos,BlockState>();var entities=new HashMap<BlockPos,BlockEntity>();
         var spawning=new boolean[]{true};
+        var activeClip=new BoundingBox[]{null};
         BlockPos spawn0=at(p,0,1,2),spawn1=at(p,1,1,2);
         var level=(WorldGenLevel)Proxy.newProxyInstance(CraftAudit.class.getClassLoader(),new Class<?>[]{WorldGenLevel.class},(proxy,m,a)->switch(m.getName()){
             case "getBlockState"->{
                 BlockPos pos=(BlockPos)a[0];
+                if(activeClip[0]!=null && !activeClip[0].isInside(pos))throw new AssertionError("Read outside active piece clip: "+pos);
                 // Only suppress spawning in this detached fixture. All actual
                 // placed blocks and resident beds remain unchanged.
                 if(spawning[0]&&p.resident&&(pos.equals(spawn0)||pos.equals(spawn1)))yield SOLID;
@@ -54,10 +56,11 @@ public final class CraftAudit {
             default->{if(m.isDefault())yield InvocationHandler.invokeDefault(proxy,m,a);throw new UnsupportedOperationException(m.toString());}
         });
         var b=p.getBoundingBox();
-        if(chunked){for(int x=b.minX()>>4;x<=b.maxX()>>4;x++)for(int z=b.minZ()>>4;z<=b.maxZ()>>4;z++)
-            p.postProcess(level,null,null,null,new BoundingBox(x*16,b.minY(),z*16,x*16+15,b.maxY(),z*16+15),null,null);}
+        if(chunked){for(int x=b.minX()>>4;x<=b.maxX()>>4;x++)for(int z=b.minZ()>>4;z<=b.maxZ()>>4;z++){
+            activeClip[0]=new BoundingBox(x*16,b.minY(),z*16,x*16+15,b.maxY(),z*16+15);
+            p.postProcess(level,null,null,null,activeClip[0],null,null);}}
         else p.postProcess(level,null,null,null,b,null,null);
-        spawning[0]=false;
+        activeClip[0]=null;spawning[0]=false;
         return new Result(blocks,entities,level);
     }
     static String name(BlockState s){return s.getBlock().toString().replace("Block{minecraft:","").replace("}","");}
