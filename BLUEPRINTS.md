@@ -1,6 +1,23 @@
-# Terra Settlements 0.8.0 — regional homes
+# Terra Settlements 0.9.0 — cities and working villages
 
 The new generation path selects complete immutable building layouts before sizing and grading a lot. Existing saved 0.4.0 and older structure pieces retain their previous geometry. New blueprint placements use the actual occupied ground mask, original Minecraft block states and a centered doorway; a chosen identity is serialized as `BlueprintId`. Shops without a bed are workplaces rather than fake residential buildings. The settlement's existing road and terrain placement remains in force.
+
+## City plans in 0.9
+
+The first 95 catalogue entries retain their identifiers and order. The 20 additions use the `v07_09_` prefix to participate in the existing footprint and mirror logic. The four registered tiers remain unchanged. The planner assigns a settlement kind for each site. Only the resulting pieces and their existing identifiers need to be persisted.
+
+| Module in `tools/architecture_v09` | Assets | Features |
+| --- | ---: | --- |
+| `amsterdam.py` | 6 | Canal pair, three-house row, bell gable, weaver, spice exchange and saloon |
+| `civic.py` | 4 | Cathedral, clock hall, court and domed parliament |
+| `places.py` | 5 | Market, fountain, park, windmill and fishery |
+| `fortifications.py` | 5 | Lamp, tree bench, wall, bastion and gatehouse |
+
+Roles 31–34 are civic lots. Roles 35–39 are street fixtures, which have explicit foundation masks and no resident, entrance apron or housing quota. Streets, lots and fixtures share a 99-block axial limit. The fortress reserves its perimeter before assigning lots. It rejects the whole ring if any module fails its site check. The new density test allows the middle band to be busiest when parks occupy central sites. A steep or constrained site may fall back to the older layout.
+
+Run `python3 tools/architecture_v09/check_city.py` to validate the committed resources against their generators, including the gate passage and stair routes. Use `--write` to regenerate the files and index. These are geometry checks using a grid walker. Run the existing `RegionalStateAudit` and `BlueprintRuntimeAudit` with Minecraft 26.3 for native block states and chunk placement.
+
+For planner regression tests, compile `tools/PlannerAudit.java` and `tools/CityAudit.java` together with the mod and its normal dependencies on the classpath. Run `dev.terrasettlements.CityAudit` with the resources on the classpath. The test uses planner seeds 101–110 and eight site profiles. Scenarios 0–5 cover villages, towns and cities on rolling ground inland and at the shore. Scenarios 6 and 7 cover flat and hilly inland cities. These seeds do not represent world coordinates. The tests check street connectivity, residential access, field separation, fixture footprints and the integrity of four-gate walls.
 
 ## Regional homes in 0.8
 

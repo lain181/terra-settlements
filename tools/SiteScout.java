@@ -20,7 +20,7 @@ public class SiteScout {
   else for(int j=-12;j<=12;j++)for(int i=-12;i<=12;i++){
    var pos=p.getPotentialStructureChunk(seed,i*33,j*33);
    var rng=new WorldgenRandom(new LegacyRandomSource(0));rng.setLargeFeatureSeed(seed,pos.x(),pos.z());
-   int n=rng.nextInt(100),first=n>=94?3:n>=73?2:n>=23?1:0;if(first!=desired)continue;
+   int n=rng.nextInt(100),first=n>=89?3:n>=68?2:n>=20?1:0;if(first!=desired)continue;
    int x=pos.getMiddleBlockX(),z=pos.getMiddleBlockZ();double wet=BiomeClimate.oceanWeight(seed,x,z);if(wet>.03)continue;
    double rank=BiomeClimate.borealPlainWeight(seed,x,z)*3-BiomeClimate.alpineWeight(seed,x,z)*4-BiomeClimate.volcanicHighlandWeight(seed,x,z)*2-Math.hypot(x,z)*.00008;
    if(mountain){double alpine=BiomeClimate.alpineWeight(seed,x,z);rank=-Math.abs(alpine-.42)*8+BiomeClimate.borealPlainWeight(seed,x,z)*.4-Math.hypot(x,z)*.000025;}

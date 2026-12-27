@@ -6,8 +6,12 @@ final class BuildingUse {
         CARPENTER=18, POTTERY=19, FISHERY=20, WAREHOUSE=21, STABLE=22,
         CHAPEL=23, GUILDHALL=24, BATHHOUSE=25, WEAVER=26, APOTHECARY=27,
         GRANARY=28, EDGE_COTTAGE=29;
+    // 30 is TerrainWorks.FIELDS. These are blueprint-only roles.
+    static final int COURT=31, PARLIAMENT=32, PARK=33, FOUNTAIN=34,
+        LAMP=35, WALL=36, BASTION=37, GATE=38, STREET_TREE=39;
 
     private BuildingUse() {}
+    static boolean streetFixture(int role){return role>=LAMP&&role<=STREET_TREE;}
     static boolean modern(int role){return role>=TOWNHOUSE&&role<=EDGE_COTTAGE;}
     static boolean residential(int role){
         return switch(role){
@@ -24,6 +28,10 @@ final class BuildingUse {
     }
     static String label(int role){
         return switch(role){
+            case COURT->"courthouse"; case PARLIAMENT->"parliament";
+            case PARK->"park"; case FOUNTAIN->"fountain plaza";
+            case STREET_TREE->"tree bench";
+            case LAMP->"lantern"; case WALL->"curtain wall"; case BASTION->"bastion"; case GATE->"gatehouse";
             case TOWNHOUSE->"townhouse"; case MERCHANT->"merchant house"; case INN->"inn";
             case SMITHY->"smithy"; case BAKERY->"bakery"; case CARPENTER->"carpentry workshop";
             case POTTERY->"pottery"; case FISHERY->"fishery"; case WAREHOUSE->"warehouse";

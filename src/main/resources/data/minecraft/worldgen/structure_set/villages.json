@@ -8,11 +8,11 @@
   "structures": [
     {
       "structure": "terra_settlements:hamlet",
-      "weight": 23
+      "weight": 20
     },
     {
       "structure": "terra_settlements:village",
-      "weight": 50
+      "weight": 48
     },
     {
       "structure": "terra_settlements:market_town",
@@ -20,7 +20,7 @@
     },
     {
       "structure": "terra_settlements:city",
-      "weight": 6
+      "weight": 11
     }
   ]
 }

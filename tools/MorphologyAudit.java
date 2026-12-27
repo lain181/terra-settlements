@@ -18,7 +18,7 @@ public class MorphologyAudit {
    if(p.role==SettlementPlan.ROAD||p.role==TerrainWorks.FIELDS){
     for(int i=0;i<p.cells.length;i+=4){var a=Arrays.copyOfRange(p.cells,i,i+4);if(p.role==SettlementPlan.ROAD){roads.add(a);roadKeys.add(key(a[0],a[2]));}else{fields.add(a);fieldKeys.add(key(a[0],a[2]));}}continue;
    }
-   if(p.role==SettlementPlan.COURTYARD)continue;
+   if(p.role==SettlementPlan.COURTYARD||BuildingUse.streetFixture(p.role))continue;
    var bp=BlueprintCatalog.byId(p.blueprint);var cells=new ArrayList<int[]>();
    if(bp!=null){for(int[] f:bp.floor_mask){int x=p.x+rx(f[0],f[1],p.r),z=p.z+rz(f[0],f[1],p.r);cells.add(new int[]{x,z});occupied.add(key(x,z));extent=Math.max(extent,Math.hypot(x-cx,z-cz));}}
    else for(int u=-p.w/2;u<=p.w/2;u++)for(int v=0;v<p.d;v++){int x=p.x+rx(u,v,p.r),z=p.z+rz(u,v,p.r);cells.add(new int[]{x,z});occupied.add(key(x,z));extent=Math.max(extent,Math.hypot(x-cx,z-cz));}
