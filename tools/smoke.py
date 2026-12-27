@@ -2,12 +2,14 @@
 """Isolated localhost reset-free smoke rig. Pass a new directory per run."""
 import json,re,sys,time,threading,queue,subprocess,pathlib,shutil,os
 root=pathlib.Path(__file__).resolve().parents[1]
+version=json.loads((root/'src/main/resources/fabric.mod.json').read_text())['version']
+mod_jar=root/f'build/libs/terra-settlements-{version}-mc26.3-fabric.jar'
 deps=pathlib.Path(os.getenv('TERRA_DEPS',str(root.parent/'alpina7-deps'))).resolve()
 run=pathlib.Path(sys.argv[1]).resolve(); port=int(sys.argv[2])
 alpina=len(sys.argv)>3 and sys.argv[3].startswith('alpina')
 clone=os.getenv('TERRA_CLONE_WORLD')
 run.mkdir(exist_ok=False,parents=True);mods=run/'mods';mods.mkdir()
-shutil.copy2(root/'build/libs/terra-settlements-0.5.0-mc26.3-fabric.jar',mods)
+shutil.copy2(mod_jar,mods)
 shutil.copy2(deps/'fabric-api.jar',mods)
 if alpina:
  shutil.copy2(deps/os.getenv('TERRA_ALPINA_JAR','terra-alpina-natural-world-alpha11-mc26.3-fabric.jar'),mods)

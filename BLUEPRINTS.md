@@ -1,6 +1,20 @@
-# Terra Settlements 0.7.0 — vernacular architecture
+# Terra Settlements 0.8.0 — regional homes
 
 The new generation path selects complete immutable building layouts before sizing and grading a lot. Existing saved 0.4.0 and older structure pieces retain their previous geometry. New blueprint placements use the actual occupied ground mask, original Minecraft block states and a centered doorway; a chosen identity is serialized as `BlueprintId`. Shops without a bed are workplaces rather than fake residential buildings. The settlement's existing road and terrain placement remains in force.
+
+## Regional homes in 0.8
+
+The 16 new assets use the existing regional catalogue contract. The prefix `v07_08_` keeps the 0.7 selector, foundation grading and mirrored floor plans active. The old 79 resources retain their geometry, identifiers and order. The new entries compete with those buildings on site fit and prior use. Existing generated chunks are left alone.
+
+| Setting | Designs |
+| --- | --- |
+| Alps and forest | Brienz flower gallery, Matten workshop chalet, Lauterbrunnen guesthouse, Emmental orchard house, Black Forest woodshed |
+| North Atlantic and coast | Reine net loft, Lofoten cod store, Mousehole sailmaker, Skye croft, Whitby quay house |
+| Towns and crafts | Colmar paired shops, Rothenburg oriel, baker with oven wing, open forge, pottery, Goslar herbalist |
+
+Run `python3 tools/architecture_v08/homes.py` to rebuild from source, then `python3 tools/architecture_v08/check_homes.py`. The latter checks source-to-resource parity, lot bounds, paired blocks, support, indoor space and two-block-high routes from the road to 34 doors and 104 destinations, including 22 beds. It approximates collision with a grid and checks property names against similar existing blocks. Use the existing RegionalStateAudit and BlueprintRuntimeAudit under Minecraft 26.3 for native block registry and placement checks.
+
+Visual studies included [Grindelwald](https://www.tour-switzerland.ch/destinations/grindelwald/), [Reine](https://visitlofoten.com/en/accommodation/rorbus-and-seahouses/reine-rorbuer-2/), [alpine eaves](https://www.pinterest.com/pin/alpine-chalet-minecraft-map--1337074885690179/), [harbour buildings](https://www.pinterest.com/pin/i-built-a-small-medieval-port-minecraft--74802043801102906/) and [street gables](https://ph.pinterest.com/pin/37717715625123757/). All new voxel layouts were authored here. No reference images, third-party schematics or textures are bundled.
 
 ## Original designs
 

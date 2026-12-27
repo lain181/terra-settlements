@@ -5,6 +5,8 @@ then generation ID is updated to 26 in disposable test worlds only."""
 from pathlib import Path
 import gzip,sys,struct,tarfile,shutil,subprocess,re,threading,queue,json,time,os
 root=Path(__file__).resolve().parents[1]
+version=json.loads((root/'src/main/resources/fabric.mod.json').read_text())['version']
+mod_jar=root/f'build/libs/terra-settlements-{version}-mc26.3-fabric.jar'
 deps=Path(os.environ['TERRA_DEPS']).resolve()
 run=Path(sys.argv[1]).resolve(); port=int(sys.argv[2]); what=sys.argv[3]
 x,z,d=(4248,6664,98) if what=='city' else (-2536,4328,66)
@@ -17,7 +19,7 @@ assert b.count(mark)==1 and struct.unpack_from('>i',b,b.index(mark)+len(mark))[0
 b=b.replace(mark+struct.pack('>i',22),mark+struct.pack('>i',26));f.write_bytes(gzip.compress(b))
 for f in w.rglob('chunk_tickets.dat'):f.unlink()
 mods=run/'mods';mods.mkdir()
-for p in (root/'build/libs/terra-settlements-0.7.0-mc26.3-fabric.jar',deps/'fabric-api.jar',deps/'terra-alpina-alpha15-v3.jar'):shutil.copyfile(p,mods/p.name)
+for p in (mod_jar,deps/'fabric-api.jar',deps/'terra-alpina-alpha15-v3.jar'):shutil.copyfile(p,mods/p.name)
 (run/'eula.txt').write_text('eula=true\n')
 (run/'server.properties').write_text(f'level-name=smoke-world\nserver-ip=127.0.0.1\nserver-port={port}\nonline-mode=false\nenable-query=false\nlevel-seed=12345\nlevel-type=terra_alpina\\:alpine\ngenerate-structures=true\nspawn-protection=0\nview-distance=3\nsimulation-distance=3\nmax-tick-time=-1\npause-when-empty-seconds=-1\n')
 (run/'tmp').mkdir()
