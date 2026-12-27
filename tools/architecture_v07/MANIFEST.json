@@ -1,0 +1,731 @@
+[
+  {
+    "id": "v07_alpine_carpenters_house_and_sawyard",
+    "sha256": "fc8b4cf0b22dc85b0ae47b4f0d6b6e8f4aa42475c02ad14060b64a3990bfb061",
+    "dimensions": [
+      13,
+      13,
+      12
+    ],
+    "role_ids": [
+      18
+    ],
+    "families": [
+      "ALPINE",
+      "SNOW",
+      "TAIGA",
+      "VALLEY"
+    ],
+    "contexts": [
+      "hamlet",
+      "village",
+      "town",
+      "city",
+      "edge"
+    ],
+    "voxels": 915,
+    "floor_cells": 136,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_alpine_gallery_farmhouse",
+    "sha256": "23c9c68a0a68b991a3773ea42f712daab075cb5631c87c56aeaba9ba356a1c68",
+    "dimensions": [
+      15,
+      13,
+      13
+    ],
+    "role_ids": [
+      29
+    ],
+    "families": [
+      "ALPINE",
+      "SNOW",
+      "TAIGA",
+      "VALLEY"
+    ],
+    "contexts": [
+      "hamlet",
+      "village",
+      "edge"
+    ],
+    "voxels": 1415,
+    "floor_cells": 180,
+    "bed_foot": 2
+  },
+  {
+    "id": "v07_alpine_pass_inn",
+    "sha256": "9f3187004f03d58c23e7680999e1c6bf4f7d66f68c465344ab32304f5a5bcfa4",
+    "dimensions": [
+      15,
+      16,
+      13
+    ],
+    "role_ids": [
+      15
+    ],
+    "families": [
+      "ALPINE",
+      "SNOW",
+      "TAIGA",
+      "VALLEY"
+    ],
+    "contexts": [
+      "village",
+      "town",
+      "city"
+    ],
+    "voxels": 1473,
+    "floor_cells": 192,
+    "bed_foot": 6
+  },
+  {
+    "id": "v07_alpine_raised_granary",
+    "sha256": "b788b63b46c99354d264682b769b165cc76399360bc07d917afd651ae4a1ec60",
+    "dimensions": [
+      9,
+      10,
+      9
+    ],
+    "role_ids": [
+      10,
+      28,
+      21
+    ],
+    "families": [
+      "ALPINE",
+      "SNOW",
+      "TAIGA",
+      "VALLEY"
+    ],
+    "contexts": [
+      "hamlet",
+      "village",
+      "town",
+      "city",
+      "edge"
+    ],
+    "voxels": 573,
+    "floor_cells": 81,
+    "bed_foot": 0
+  },
+  {
+    "id": "v07_alpine_shepherds_low_house",
+    "sha256": "2dc43af4b3cc228a26dfbc59281d06462f6f11adf7004cbbb3a06df08ed6067a",
+    "dimensions": [
+      7,
+      10,
+      8
+    ],
+    "role_ids": [
+      29
+    ],
+    "families": [
+      "ALPINE",
+      "SNOW",
+      "TAIGA"
+    ],
+    "contexts": [
+      "hamlet",
+      "village",
+      "edge"
+    ],
+    "voxels": 393,
+    "floor_cells": 63,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_alpine_small_chalet",
+    "sha256": "84f0adbe01fd9a8b39dc57277ac39848c862c97b716fdaf1d4df4e81fcf760c4",
+    "dimensions": [
+      9,
+      11,
+      12
+    ],
+    "role_ids": [
+      29
+    ],
+    "families": [
+      "ALPINE",
+      "SNOW",
+      "TAIGA"
+    ],
+    "contexts": [
+      "hamlet",
+      "village",
+      "edge"
+    ],
+    "voxels": 774,
+    "floor_cells": 90,
+    "bed_foot": 2
+  },
+  {
+    "id": "v07_alsatian_jetty_townhouse",
+    "sha256": "d188d00863a81bc94db8f10c04d8507e4f704118204874c47572a6e8d71eadd4",
+    "dimensions": [
+      9,
+      14,
+      17
+    ],
+    "role_ids": [
+      13
+    ],
+    "families": [
+      "VALLEY",
+      "BIRCH",
+      "ALPINE",
+      "TAIGA",
+      "COAST",
+      "CHERRY",
+      "DARKWOOD"
+    ],
+    "contexts": [
+      "town",
+      "city"
+    ],
+    "voxels": 1260,
+    "floor_cells": 117,
+    "bed_foot": 2
+  },
+  {
+    "id": "v07_apothecary_shop_and_herb_court",
+    "sha256": "5f3dabe08b514645078daddfd93c78b527fca9c9dbccc79756cfbafb87b04710",
+    "dimensions": [
+      11,
+      16,
+      13
+    ],
+    "role_ids": [
+      27
+    ],
+    "families": [
+      "VALLEY",
+      "BIRCH",
+      "ALPINE",
+      "TAIGA",
+      "COAST",
+      "CHERRY",
+      "DARKWOOD"
+    ],
+    "contexts": [
+      "town",
+      "city",
+      "village"
+    ],
+    "voxels": 1064,
+    "floor_cells": 126,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_arcaded_market_and_guildhall",
+    "sha256": "5b8117050e7a1eee3a149ea66624c29746589c49cbebe24974e5b38f1d54cc42",
+    "dimensions": [
+      15,
+      17,
+      16
+    ],
+    "role_ids": [
+      24
+    ],
+    "families": [
+      "VALLEY",
+      "BIRCH",
+      "ALPINE",
+      "TAIGA",
+      "COAST",
+      "CHERRY",
+      "DARKWOOD",
+      "ATLANTIC",
+      "HIGHLAND"
+    ],
+    "contexts": [
+      "town",
+      "city"
+    ],
+    "voxels": 1714,
+    "floor_cells": 225,
+    "bed_foot": 0
+  },
+  {
+    "id": "v07_atlantic_three_bay_turf_farm",
+    "sha256": "a33f60fa4693e2039c23091c592d6d4cb76f9434b9cd66d04e8204458b69b14d",
+    "dimensions": [
+      15,
+      12,
+      8
+    ],
+    "role_ids": [
+      29
+    ],
+    "families": [
+      "ATLANTIC"
+    ],
+    "contexts": [
+      "hamlet",
+      "village",
+      "edge"
+    ],
+    "voxels": 851,
+    "floor_cells": 150,
+    "bed_foot": 2
+  },
+  {
+    "id": "v07_atlantic_turf_cottage",
+    "sha256": "9fab7c92c96b63bd0ca2f117083ed58edd2f9de4b8df3a37285929ba06575675",
+    "dimensions": [
+      9,
+      11,
+      8
+    ],
+    "role_ids": [
+      29
+    ],
+    "families": [
+      "ATLANTIC"
+    ],
+    "contexts": [
+      "hamlet",
+      "village",
+      "edge"
+    ],
+    "voxels": 544,
+    "floor_cells": 90,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_bakery_oven_wing_and_bread_shop",
+    "sha256": "8b0a5cb86e3bbf3f072d06f664ba6a1d0ac4573fd588930c1e24dd9bb00c07ba",
+    "dimensions": [
+      11,
+      15,
+      11
+    ],
+    "role_ids": [
+      17
+    ],
+    "families": [
+      "VALLEY",
+      "BIRCH",
+      "ALPINE",
+      "TAIGA",
+      "COAST",
+      "CHERRY",
+      "DARKWOOD"
+    ],
+    "contexts": [
+      "village",
+      "town",
+      "city"
+    ],
+    "voxels": 999,
+    "floor_cells": 127,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_compact_shop_and_dormer_house",
+    "sha256": "bd3bab1f099ecdb8f38d760b4afbd30df6b28028926bf906fb713bfe6cf2a856",
+    "dimensions": [
+      7,
+      11,
+      13
+    ],
+    "role_ids": [
+      13,
+      14
+    ],
+    "families": [
+      "VALLEY",
+      "BIRCH",
+      "ALPINE",
+      "TAIGA",
+      "COAST",
+      "CHERRY",
+      "DARKWOOD"
+    ],
+    "contexts": [
+      "town",
+      "city"
+    ],
+    "voxels": 675,
+    "floor_cells": 70,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_hebridean_long_croft",
+    "sha256": "981d5bc49a068a8c6d640a94313971fbfb6d06e06be3caec848fc69197e4e62d",
+    "dimensions": [
+      15,
+      9,
+      9
+    ],
+    "role_ids": [
+      29
+    ],
+    "families": [
+      "HIGHLAND"
+    ],
+    "contexts": [
+      "hamlet",
+      "village",
+      "edge"
+    ],
+    "voxels": 733,
+    "floor_cells": 120,
+    "bed_foot": 2
+  },
+  {
+    "id": "v07_highland_shieling",
+    "sha256": "8ad16f96865e6d44f62f2e64a0004ac61413861582c7446e0a8396b1d2d01edc",
+    "dimensions": [
+      9,
+      11,
+      8
+    ],
+    "role_ids": [
+      29
+    ],
+    "families": [
+      "HIGHLAND"
+    ],
+    "contexts": [
+      "hamlet",
+      "village",
+      "edge"
+    ],
+    "voxels": 492,
+    "floor_cells": 77,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_merchant_hall_and_stock_court",
+    "sha256": "96088e70af24c4363efd2ac566d130a9717ce40ff4b523ac8c3fd50fc1b11243",
+    "dimensions": [
+      9,
+      19,
+      16
+    ],
+    "role_ids": [
+      14
+    ],
+    "families": [
+      "VALLEY",
+      "BIRCH",
+      "ALPINE",
+      "TAIGA",
+      "COAST",
+      "CHERRY",
+      "DARKWOOD",
+      "ATLANTIC"
+    ],
+    "contexts": [
+      "town",
+      "city"
+    ],
+    "voxels": 1318,
+    "floor_cells": 144,
+    "bed_foot": 2
+  },
+  {
+    "id": "v07_northsea_brygge_loading_warehouse",
+    "sha256": "007cf17fcf987c2f04b13ef29f6444a7afa4ecbceb41819090c85d086700d2c0",
+    "dimensions": [
+      9,
+      15,
+      12
+    ],
+    "role_ids": [
+      21,
+      14
+    ],
+    "families": [
+      "COAST",
+      "ATLANTIC",
+      "HIGHLAND",
+      "MARSH"
+    ],
+    "contexts": [
+      "village",
+      "town",
+      "city",
+      "edge"
+    ],
+    "voxels": 941,
+    "floor_cells": 117,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_northsea_fisher_net_cottage",
+    "sha256": "b5add132ca158c9940587eb9bcd4e26f09b84b1344ab5a02e62eb097f83ad517",
+    "dimensions": [
+      11,
+      15,
+      9
+    ],
+    "role_ids": [
+      20
+    ],
+    "families": [
+      "HIGHLAND",
+      "COAST",
+      "ATLANTIC",
+      "MARSH"
+    ],
+    "contexts": [
+      "village",
+      "town",
+      "city",
+      "edge"
+    ],
+    "voxels": 767,
+    "floor_cells": 121,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_northsea_naust_boat_house",
+    "sha256": "ea4f86a41d2736b73158002336b3f114fe2a7e239bbc7bf01d30518197872ae7",
+    "dimensions": [
+      7,
+      13,
+      8
+    ],
+    "role_ids": [
+      21
+    ],
+    "families": [
+      "COAST",
+      "ATLANTIC",
+      "HIGHLAND"
+    ],
+    "contexts": [
+      "village",
+      "town",
+      "city",
+      "edge"
+    ],
+    "voxels": 528,
+    "floor_cells": 84,
+    "bed_foot": 0
+  },
+  {
+    "id": "v07_northsea_red_rorbu",
+    "sha256": "1bc781edbb70ec4b60da0f3671523b525949a54fc5af3d08d2fc81fbb41ac6de",
+    "dimensions": [
+      9,
+      12,
+      9
+    ],
+    "role_ids": [
+      29,
+      20
+    ],
+    "families": [
+      "COAST",
+      "ATLANTIC"
+    ],
+    "contexts": [
+      "hamlet",
+      "village",
+      "edge",
+      "town",
+      "city"
+    ],
+    "voxels": 530,
+    "floor_cells": 70,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_orkney_harled_crofthouse",
+    "sha256": "7cfc548fc878fc706d1bac41d8e16657880c1112c7d6359f33c4d30cc262e4f6",
+    "dimensions": [
+      9,
+      12,
+      9
+    ],
+    "role_ids": [
+      29
+    ],
+    "families": [
+      "HIGHLAND",
+      "COAST"
+    ],
+    "contexts": [
+      "hamlet",
+      "village",
+      "edge"
+    ],
+    "voxels": 578,
+    "floor_cells": 87,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_paired_street_houses_merchant_and_tailor",
+    "sha256": "f42d22529c5f25960625613e1e950519ddd841838d468331d6038fbfa2e54566",
+    "dimensions": [
+      15,
+      15,
+      17
+    ],
+    "role_ids": [
+      13,
+      14,
+      26
+    ],
+    "families": [
+      "VALLEY",
+      "BIRCH",
+      "ALPINE",
+      "TAIGA",
+      "COAST",
+      "CHERRY",
+      "DARKWOOD"
+    ],
+    "contexts": [
+      "town",
+      "city"
+    ],
+    "voxels": 1866,
+    "floor_cells": 195,
+    "bed_foot": 3
+  },
+  {
+    "id": "v07_stepped_brick_burgher",
+    "sha256": "be027a46a905fe643316e23422f93c1626064722e8e55d86c2161564f8b7edd1",
+    "dimensions": [
+      7,
+      13,
+      13
+    ],
+    "role_ids": [
+      13
+    ],
+    "families": [
+      "VALLEY",
+      "BIRCH",
+      "COAST",
+      "TAIGA",
+      "ALPINE",
+      "ATLANTIC",
+      "DARKWOOD"
+    ],
+    "contexts": [
+      "town",
+      "city"
+    ],
+    "voxels": 704,
+    "floor_cells": 84,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_taiga_winter_homestead",
+    "sha256": "c65643629e262c38ee6861f6d26c311e322fd6bfd0a1b983c74fc858d6dae91a",
+    "dimensions": [
+      9,
+      12,
+      10
+    ],
+    "role_ids": [
+      29
+    ],
+    "families": [
+      "TAIGA",
+      "SNOW",
+      "ALPINE",
+      "DARKWOOD"
+    ],
+    "contexts": [
+      "hamlet",
+      "village",
+      "edge"
+    ],
+    "voxels": 664,
+    "floor_cells": 83,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_weavers_workshop_and_drying_yard",
+    "sha256": "b09b549a2c6db99ffa39ad7bbc6f4a406475fd29c0df9b462159d8e9b7689f4e",
+    "dimensions": [
+      9,
+      16,
+      13
+    ],
+    "role_ids": [
+      26
+    ],
+    "families": [
+      "VALLEY",
+      "BIRCH",
+      "ALPINE",
+      "TAIGA",
+      "COAST",
+      "CHERRY",
+      "DARKWOOD"
+    ],
+    "contexts": [
+      "town",
+      "city",
+      "village"
+    ],
+    "voxels": 1027,
+    "floor_cells": 117,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_woodland_cottage_and_woodstore",
+    "sha256": "0a01cd1cea2ac55e23eeffd099d16fcc84c75cfce622df93fd7dedea1ca4b4d0",
+    "dimensions": [
+      11,
+      13,
+      10
+    ],
+    "role_ids": [
+      29
+    ],
+    "families": [
+      "TAIGA",
+      "ALPINE",
+      "SNOW",
+      "DARKWOOD"
+    ],
+    "contexts": [
+      "hamlet",
+      "village",
+      "edge"
+    ],
+    "voxels": 709,
+    "floor_cells": 109,
+    "bed_foot": 1
+  },
+  {
+    "id": "v07_workers_house_back_kitchen",
+    "sha256": "d485438f5dc6dd9668ac1cf1cc6f73b258b2f4c56b4b6f7fab57e9f7df8e757c",
+    "dimensions": [
+      9,
+      12,
+      10
+    ],
+    "role_ids": [
+      29,
+      13
+    ],
+    "families": [
+      "VALLEY",
+      "BIRCH",
+      "ALPINE",
+      "TAIGA",
+      "COAST",
+      "CHERRY",
+      "DARKWOOD"
+    ],
+    "contexts": [
+      "edge",
+      "town",
+      "city",
+      "village",
+      "hamlet"
+    ],
+    "voxels": 595,
+    "floor_cells": 69,
+    "bed_foot": 1
+  }
+]

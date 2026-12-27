@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:is_overworld",
+    {
+      "id": "terra_alpina:scottish_highlands",
+      "required": false
+    },
+    {
+      "id": "terra_alpina:volcanic_uplands",
+      "required": false
+    }
+  ]
+}

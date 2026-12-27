@@ -1,0 +1,201 @@
+package dev.terrasettlements;
+
+import com.google.gson.Gson;
+import java.io.*;
+import java.nio.charset.StandardCharsets;
+import java.util.*;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.Rotation;
+import net.minecraft.world.level.block.Mirror;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.Property;
+
+/** Curated immutable actual voxel blueprints. Geometry is selected before
+ * terrain grading, and its identity is preserved in each structure start.
+ * All assets are original or explicitly redistributable under their notice. */
+final class BlueprintCatalog {
+    private static final String BASE="/assets/terra_settlements/blueprints/";
+    private static final Gson GSON=new Gson();
+    private static final Rotation[] ROT={Rotation.NONE,Rotation.CLOCKWISE_90,Rotation.CLOCKWISE_180,Rotation.COUNTERCLOCKWISE_90};
+    private static final Map<String,Blueprint> ALL=load();
+    record StateSpec(String Name,Map<String,String> Properties){}
+    static final class Blueprint {
+        String id,source;int[] roles;String[] families,contexts;int w,d,height;int[] spawn;int[][] floor_mask;StateSpec[] palette;int[] blocks;boolean mirror;
+        transient Set<Long> floor;transient Map<Long,int[]> columns;transient Set<Long> floorPresent,lowOccupancy;transient EnumMap<Palette,BlockState[][]> states;transient int beds;
+        boolean floor(int u,int v){return floor.contains(key(u,v));}
+        int distanceToFloor(int u,int v){
+            if(floor(u,v))return 0;
+            for(int radius=1;radius<=2;radius++)for(int x=-radius;x<=radius;x++)for(int z=-radius;z<=radius;z++)if(Math.abs(x)+Math.abs(z)<=radius&&floor(u+x,v+z))return radius;
+            return 3;
+        }
+        int familyPenalty(Palette p){
+            if(Arrays.asList(families).contains(p.name())||Arrays.asList(families).contains("ANY"))return 0;
+            // Measured vernacular archetypes are climate-specific; a low Scottish
+            // croft is not an alpine chalet merely because both use spruce.
+            if(architecture07())return 1000;
+            // Temperate originals and MIT plains designs remain geometrically
+            // distinct; use local timber when a neighboring climate lacks
+            // its own licensed blueprint. Never assign a desert hut to snow.
+            Set<String> temperate=Set.of("VALLEY","ALPINE","TAIGA","SNOW","HIGHLAND","COAST","ATLANTIC","BIRCH","CHERRY","DARKWOOD","MUSHROOM","MARSH");
+            if(temperate.contains(p.name())&&Arrays.stream(families).anyMatch(temperate::contains))return 5;
+            if((p==Palette.JUNGLE||p==Palette.SAVANNA)&&Arrays.asList(families).contains("SAVANNA"))return 3;
+            return 1000;
+        }
+        int contextPenalty(String context,int role){
+            if(contexts==null||contexts.length==0)return 5;
+            if(Arrays.asList(contexts).contains(context))return 0;
+            boolean edge=role==BuildingUse.EDGE_COTTAGE||role==BuildingUse.GRANARY||role==BuildingUse.STABLE||role==SettlementPlan.BARN||role==BuildingUse.WAREHOUSE;
+            if(edge&&(context.equals("city")||context.equals("town"))&&Arrays.asList(contexts).contains("edge"))return 1;
+            return 1000;
+        }
+        boolean role(int role){for(int r:roles)if(r==role)return true;return false;}
+        boolean original(){return source.toLowerCase(Locale.ROOT).startsWith("original");}
+        boolean architecture07(){return id.startsWith("v07_")&&original();}
+        String archetype(){return id.endsWith("_mirrored")?id.substring(0,id.length()-9):id;}
+        private String regionalName(String name,Palette target){
+            if(original()||Arrays.asList(families).contains(target.name()))return name;
+            String wood=switch(target){
+                case ALPINE,TAIGA,SNOW,HIGHLAND,COAST,ATLANTIC->"spruce";
+                case BIRCH->"birch";case DARKWOOD->"dark_oak";case MARSH->"mangrove";case JUNGLE->"jungle";default->"oak";
+            };
+            String changed=name.replace("minecraft:oak_","minecraft:"+wood+"_").replace("minecraft:stripped_oak_","minecraft:stripped_"+wood+"_");
+            return BuiltInRegistries.BLOCK.containsKey(Identifier.parse(changed))?changed:name;
+        }
+        synchronized BlockState state(int index,int rot,Palette region){
+            if(states==null)states=new EnumMap<>(Palette.class);
+            BlockState[][] matrix=states.get(region);
+            if(matrix==null){
+                matrix=new BlockState[4][palette.length];
+                for(int i=0;i<palette.length;i++){
+                    StateSpec q=palette[i];var id=Identifier.parse(regionalName(q.Name(),region));
+                    if(!BuiltInRegistries.BLOCK.containsKey(id))throw new IllegalStateException("Unknown block "+q.Name()+" in "+this.id);
+                    BlockState s=BuiltInRegistries.BLOCK.getValue(id).defaultBlockState();
+                    if(q.Properties()!=null)for(var e:q.Properties().entrySet()){
+                        Property<?> p=s.getBlock().getStateDefinition().getProperty(e.getKey());
+                        if(p==null)throw new IllegalStateException("Unknown property "+e+" in "+q.Name()+" / "+this.id);
+                        s=with(s,p,e.getValue());
+                    }
+                    if(mirror)s=s.mirror(Mirror.FRONT_BACK);
+                    for(int r=0;r<4;r++)matrix[r][i]=s.rotate(ROT[r]);
+                }
+                states.put(region,matrix);
+            }
+            return matrix[rot&3][index];
+        }
+        Blueprint mirrored(){
+            Blueprint m=new Blueprint();m.id=id+"_mirrored";m.source=source;m.roles=roles;m.families=families;m.contexts=contexts;m.w=w;m.d=d;m.height=height;m.mirror=true;m.palette=palette;
+            m.blocks=blocks.clone();for(int i=0;i<m.blocks.length;i+=4)m.blocks[i]=-m.blocks[i];
+            m.floor_mask=Arrays.stream(floor_mask).map(f->new int[]{-f[0],f[1]}).toArray(int[][]::new);
+            m.spawn=spawn==null?null:new int[]{-spawn[0],spawn[1],spawn[2]};m.validate();return m;
+        }
+        private void validate(){
+            if(id==null||!id.matches("[a-z0-9_]+")||source==null||roles==null||families==null||w<5||w>25||(w&1)==0||d<5||d>26||height>36||height<3||palette==null||blocks==null||blocks.length%4!=0||floor_mask==null)throw new IllegalStateException("Invalid blueprint descriptor "+id);
+            floor=new LinkedHashSet<>();columns=new LinkedHashMap<>();floorPresent=new HashSet<>();lowOccupancy=new HashSet<>();beds=0;
+            for(int[] f:floor_mask){if(f.length!=2||Math.abs(f[0])>w/2+2||f[1]<-3||f[1]>d+1)throw new IllegalStateException("Bad floor mask "+id);floor.add(key(f[0],f[1]));}
+            Set<String> occupied=new HashSet<>();
+            for(int i=0;i<blocks.length;i+=4){
+                int u=blocks[i],h=blocks[i+1],v=blocks[i+2],idx=blocks[i+3];
+                if(Math.abs(u)>w/2+2||v< -3||v>d+1||h< -3||h>36||idx<0||idx>=palette.length)throw new IllegalStateException("Out of bounds blueprint "+id+" "+u+","+h+","+v);
+                if(!occupied.add(u+":"+h+":"+v))throw new IllegalStateException("Duplicate voxel "+id+" "+u+","+h+","+v);
+                String n=palette[idx].Name();
+                if(n.contains("command_block")||n.endsWith(":structure_block")||n.endsWith(":jigsaw")||n.endsWith(":spawner")||n.endsWith(":tnt")||n.endsWith(":nether_portal")||n.endsWith(":end_portal"))throw new IllegalStateException("Excluded special block "+n+" in "+id);
+                if(n.endsWith(":air")||n.endsWith(":structure_void"))continue;
+                if(n.endsWith("_bed")&&palette[idx].Properties()!=null&&"head".equals(palette[idx].Properties().get("part")))beds++;
+                long key=key(u,v);if(h==0)floorPresent.add(key);if(h==1||h==2)lowOccupancy.add(key);int[] range=columns.computeIfAbsent(key,k->new int[]{h,h});range[0]=Math.min(range[0],h);range[1]=Math.max(range[1],h);
+            }
+            if(floor.isEmpty()||columns.isEmpty())throw new IllegalStateException("Empty blueprint "+id);
+        }
+    }
+    static long key(int u,int v){return ((long)u<<32)^(v&0xffffffffL);}
+    private static <T extends Comparable<T>> BlockState with(BlockState state,Property<T> property,String value){
+        T parsed=property.getValue(value).orElseThrow(()->new IllegalStateException("Bad property "+property.getName()+"="+value));return state.setValue(property,parsed);
+    }
+    private static Map<String,Blueprint> load(){
+        var all=new LinkedHashMap<String,Blueprint>();
+        try(var in=BlueprintCatalog.class.getResourceAsStream(BASE+"index.json")){
+            if(in==null)throw new IllegalStateException("Missing blueprint index");
+            String[] ids=GSON.fromJson(new InputStreamReader(in,StandardCharsets.UTF_8),String[].class);
+            for(String file:ids){
+                if(!file.matches("[a-z0-9_]+\\.json"))throw new IllegalStateException("Invalid asset file "+file);
+                try(var data=BlueprintCatalog.class.getResourceAsStream(BASE+file)){
+                    if(data==null)throw new IllegalStateException("Missing blueprint "+file);
+                    Blueprint p=GSON.fromJson(new InputStreamReader(data,StandardCharsets.UTF_8),Blueprint.class);p.validate();
+                    if(all.put(p.id,p)!=null)throw new IllegalStateException("Duplicate blueprint id "+p.id);
+                }
+            }
+        }catch(IOException e){throw new IllegalStateException("Blueprint import failed",e);}
+        // The wing changes side with the entire floor plan, stairs, shutter
+        // hinges and roof states reflected together, not a cosmetic recolor.
+        for(Blueprint p:List.copyOf(all.values()))if(p.original()){
+            Blueprint m=p.mirrored();if(all.put(m.id,m)!=null)throw new IllegalStateException("Duplicate mirror "+m.id);
+        }
+        return Collections.unmodifiableMap(all);
+    }
+    static Blueprint byId(String id){return id==null||id.isEmpty()?null:ALL.get(id);}
+    static Collection<Blueprint> all(){return ALL.values();}
+    /** Count a full reflected floor plan as the same architectural archetype.
+     * Scores still account for physical lot size; novelty cannot force a too
+     * large building into a tiny lot. This state belongs to this one settlement,
+     * so speculative road/district rollback naturally restores usage. */
+    private static Blueprint pick(List<Blueprint> candidates, Palette family,int w,int d,int role,String context,long seed,Map<String,Integer> uses,boolean preferFit){
+        if(candidates.isEmpty())return null;
+        Comparator<Blueprint> by=Comparator.comparingInt((Blueprint p)->score(p,family,w,d,role,context,uses,preferFit))
+                .thenComparingLong(p->tie(seed,p.id)).thenComparing(p->p.id);
+        return candidates.stream().min(by).orElseThrow();
+    }
+    private static long tie(long seed,String id){
+        long z=seed^(long)id.hashCode()*0x9E3779B97F4A7C15L;
+        z=(z^(z>>>30))*0xBF58476D1CE4E5B9L;z=(z^(z>>>27))*0x94D049BB133111EBL;return z^(z>>>31);
+    }
+    private static int score(Blueprint p,Palette family,int w,int d,int role,String context,Map<String,Integer> uses,boolean preferFit){
+        int size=Math.abs(p.w-w)*2+Math.abs(p.d-d)+(p.w>w?2*(p.w-w):0);
+        int repeated=uses.getOrDefault(p.archetype(),0);
+        // Prefer exact regional architecture, then avoid cycling between the
+        // mirror images of one house. Small fit penalties shouldn't overwhelm
+        // the intended architectural diversity, especially on the outskirts.
+        return size+p.familyPenalty(family)*3+p.contextPenalty(context,role)*2
+                -(p.architecture07()?21:p.original()?6:0)
+                +Math.min(24,repeated*(preferFit?4:6));
+    }
+    static Blueprint smallerOriginalLegacy(int role,Palette family,int maxW,int maxD,String old,long seed,String context){
+        var options=ALL.values().stream().filter(p->!p.architecture07()&&p.original()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&!p.id.equals(old)&&p.w*p.d<maxW*maxD).sorted(
+            Comparator.comparingInt((Blueprint p)->-(p.w*p.d)).thenComparing(p->p.id)).toList();
+        return options.isEmpty()?null:options.get(Math.floorMod((int)(seed^(seed>>>32)),Math.min(2,options.size())));
+    }
+    static Blueprint smallerOriginal(int role,Palette family,int maxW,int maxD,String old,long seed,String context,Map<String,Integer> uses){
+        var options=ALL.values().stream().filter(p->p.original()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&!p.id.equals(old)&&p.w*p.d<maxW*maxD).toList();
+        if(options.stream().noneMatch(Blueprint::architecture07)){
+            var legacy=options.stream().sorted(Comparator.comparingInt((Blueprint q)->-(q.w*q.d)).thenComparing(q->q.id)).toList();
+            return legacy.isEmpty()?null:legacy.get(Math.floorMod((int)(seed^(seed>>>32)),Math.min(2,legacy.size())));
+        }
+        return pick(options,family,maxW,maxD,role,context,seed,uses,true);
+    }
+    static Blueprint compact(int role,Palette family,int maxW,int maxD,boolean requireBed,long seed,String context,Map<String,Integer> uses){
+        var options=ALL.values().stream().filter(p->p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&(!requireBed||p.beds>0)).toList();
+        if(options.stream().noneMatch(Blueprint::architecture07))return compactLegacy(role,family,maxW,maxD,requireBed,seed,context);
+        return pick(options,family,maxW,maxD,role,context,seed,uses,true);
+    }
+    static Blueprint select(int role,Palette family,int wantedW,int wantedD,long seed,String context,boolean requireBed,Map<String,Integer> uses){
+        var options=ALL.values().stream().filter(p->p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=wantedW+6&&p.d<=wantedD+5&&(!requireBed||p.beds>0)&&(!(role==BuildingUse.TOWNHOUSE||role==BuildingUse.EDGE_COTTAGE)||p.original()||p.height>=10||p.w*p.d>=wantedW*wantedD*.52)).toList();
+        if(options.stream().noneMatch(Blueprint::architecture07))return selectLegacy(role,family,wantedW,wantedD,seed,context);
+        return pick(options,family,wantedW,wantedD,role,context,seed,uses,false);
+    }
+    static Blueprint compactLegacy(int role,Palette family,int maxW,int maxD,boolean requireBed,long seed,String context){
+        var options=ALL.values().stream().filter(p->!p.architecture07()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&(!requireBed||p.beds>0)).sorted(
+            Comparator.comparingInt((Blueprint p)->Math.abs(p.w-maxW)*2+Math.abs(p.d-maxD)+p.familyPenalty(family)+p.contextPenalty(context,role)*2+(p.original()?-6:0)).thenComparing(p->p.id)).toList();
+        return options.isEmpty()?null:options.get(Math.floorMod((int)(seed^(seed>>>32)),Math.min(3,options.size())));
+    }
+    static Blueprint selectLegacy(int role,Palette family,int wantedW,int wantedD,long seed,String context){
+        var options=ALL.values().stream().filter(p->!p.architecture07()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=wantedW+6&&p.d<=wantedD+5&&(!(role==BuildingUse.TOWNHOUSE||role==BuildingUse.EDGE_COTTAGE)||p.original()||p.height>=10||p.w*p.d>=wantedW*wantedD*.52)).sorted(
+            Comparator.comparingInt((Blueprint p)->Math.abs(p.w-wantedW)*2+Math.abs(p.d-wantedD)+p.familyPenalty(family)+p.contextPenalty(context,role)*2+(p.original()?-6:0)).thenComparing(p->p.id)).toList();
+        if(options.isEmpty())return null;
+        boolean hero=role==BuildingUse.TOWNHOUSE||role==BuildingUse.MERCHANT||role==BuildingUse.INN||role==BuildingUse.CHAPEL||role==BuildingUse.GUILDHALL||role==BuildingUse.BAKERY;
+        var originals=options.stream().filter(Blueprint::original).toList();
+        var tailored=originals.stream().filter(p->p.contextPenalty(context,role)<5).toList();
+        if(!tailored.isEmpty()&&Math.floorMod(seed,5)!=0)options=tailored;
+        else if(!originals.isEmpty()&&(hero&&wantedW>=11||role==BuildingUse.EDGE_COTTAGE&&Math.floorMod(seed,3)!=0))options=originals;
+        return options.get(Math.floorMod((int)(seed^(seed>>>32)),Math.min(options.size(),4)));
+    }
+}

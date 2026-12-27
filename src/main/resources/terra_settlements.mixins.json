@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.terrasettlements.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["DecorationGeneratorMixin", "DecorationTreeMixin"],
+  "injectors": {"defaultRequire": 1}
+}

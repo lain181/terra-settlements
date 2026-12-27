@@ -1,0 +1,7 @@
+{
+  "source": "https://modrinth.com/datapack/cheks-mint-structures/version/26.3",
+  "archive": "mint-structure-v.1.5.1-26.3.zip",
+  "sha1": "ae2af25f0793bf9cdd84f368c92121c7a46c4725",
+  "license": "MIT License, \u00a9 2026 Chekmate90, included verbatim as LICENSE-Chekmate90-MIT.txt",
+  "adaptation": "Converted to centered lower door, north-facing front, XYZ rotated with all cardinal direction state props, omitted terrain under floor and entities/block-entity NBT, replaced jigsaw with own final_state, preserved structure blocks and useful furniture. Fallback only."
+}

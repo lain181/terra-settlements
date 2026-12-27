@@ -1,0 +1,26 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 10387312,
+    "spacing": 33,
+    "separation": 12
+  },
+  "structures": [
+    {
+      "structure": "terra_settlements:hamlet",
+      "weight": 23
+    },
+    {
+      "structure": "terra_settlements:village",
+      "weight": 50
+    },
+    {
+      "structure": "terra_settlements:market_town",
+      "weight": 21
+    },
+    {
+      "structure": "terra_settlements:city",
+      "weight": 6
+    }
+  ]
+}

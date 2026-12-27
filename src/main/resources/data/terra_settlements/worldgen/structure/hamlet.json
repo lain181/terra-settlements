@@ -1,0 +1,8 @@
+{
+  "type": "terra_settlements:settlement",
+  "tier": 0,
+  "biomes": "#terra_settlements:settleable",
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}

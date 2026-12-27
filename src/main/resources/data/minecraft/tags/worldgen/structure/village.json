@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "terra_settlements:hamlet",
+    "terra_settlements:village",
+    "terra_settlements:market_town",
+    "terra_settlements:city"
+  ]
+}

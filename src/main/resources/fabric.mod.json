@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "terra_settlements",
+  "version": "0.7.0",
+  "name": "Terra Settlements",
+  "description": "Terrain-adaptive villages, market towns and cities with functional urban districts. Standalone and compatible with Terra Alpina.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.terrasettlements.TerraSettlements"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.166.2+26.3"
+  },
+  "mixins": [
+    "terra_settlements.mixins.json"
+  ]
+}
