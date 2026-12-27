@@ -41,7 +41,7 @@ public class RegionalArchitectureAudit {
   for(int j=-55;j<=55;j++)for(int i=-55;i<=55;i++){
    var pos=placement.getPotentialStructureChunk(seed,i*33,j*33);
    var rng=new WorldgenRandom(new LegacyRandomSource(0));rng.setLargeFeatureSeed(seed,pos.x(),pos.z());
-   int n=rng.nextInt(100),tier=n>=94?3:n>=73?2:n>=23?1:0;
+   int n=rng.nextInt(100),tier=n>=89?3:n>=68?2:n>=20?1:0;
    if(tier!=1)continue;
    int x=pos.getMiddleBlockX(),z=pos.getMiddleBlockZ();
    double c=BiomeClimate.coastalSeaWeight(seed,x,z);if(c>.8)continue;

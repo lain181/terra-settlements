@@ -12,7 +12,7 @@ public class PlannerAudit {
             if(p.role==SettlementPlan.ROAD){
                 for(int i=0;i<p.cells.length;i+=4){roads.put(key(p.cells[i],p.cells[i+2]),p.cells[i+1]);if(p.cells[i+3]==3||p.cells[i+3]==4)bridge++;}
             }else if(p.role==TerrainWorks.FIELDS){for(int i=0;i<p.cells.length;i+=4)fields.add(key(p.cells[i],p.cells[i+2]));}
-            else if(p.role!=SettlementPlan.COURTYARD){houses.add(p);uses.merge(p.role,1,Integer::sum);
+            else if(p.role!=SettlementPlan.COURTYARD&&!BuildingUse.streetFixture(p.role)){houses.add(p);uses.merge(p.role,1,Integer::sum);
                 if(p.resident){homes++;if(Math.max(Math.abs(p.x-r.x()),Math.abs(p.z-r.z()))<=SettlementPlan.CORE)inner++;}
             }
         }

@@ -21,13 +21,15 @@ public class BlueprintRuntimeAudit {
       var p=SettlementPiece.blueprintBuilding(bp.roles[0],family,15,80,-1,bp.w,bp.d,rot,902413L,false,new int[0],bp.id);
       var a=CraftAudit.construct(p,true);var b=CraftAudit.construct(p,false);
       if(!a.blocks().equals(b.blocks())||!a.entities().keySet().equals(b.entities().keySet())){clip++;System.out.println("CLIP "+bp.id+" r="+rot);}
-      var lower=a.blocks().getOrDefault(CraftAudit.at(p,0,1,0),CraftAudit.AIR);var upper=a.blocks().getOrDefault(CraftAudit.at(p,0,2,0),CraftAudit.AIR);
-      if(!name(lower).endsWith("_door")||!name(upper).endsWith("_door")){
-        if(!lower.getCollisionShape(a.level(),CraftAudit.at(p,0,1,0)).isEmpty()||!upper.getCollisionShape(a.level(),CraftAudit.at(p,0,2,0)).isEmpty()){door++;System.out.println("ENTRY "+bp.id+" "+lower+" "+upper);}
-      }
-      for(int v=-3;v<=-1;v++)for(int h=1;h<=2;h++){
-        var q=CraftAudit.at(p,0,h,v);var k=a.blocks().getOrDefault(q,CraftAudit.AIR);
-        if(!k.getCollisionShape(a.level(),q).isEmpty()){apron++;System.out.println("APRON "+bp.id+" r="+rot+" v="+v+" h="+h+" "+k);}
+      if(!bp.id.startsWith("v07_09_street_")){
+        var lower=a.blocks().getOrDefault(CraftAudit.at(p,0,1,0),CraftAudit.AIR);var upper=a.blocks().getOrDefault(CraftAudit.at(p,0,2,0),CraftAudit.AIR);
+        if(!name(lower).endsWith("_door")||!name(upper).endsWith("_door")){
+          if(!lower.getCollisionShape(a.level(),CraftAudit.at(p,0,1,0)).isEmpty()||!upper.getCollisionShape(a.level(),CraftAudit.at(p,0,2,0)).isEmpty()){door++;System.out.println("ENTRY "+bp.id+" "+lower+" "+upper);}
+        }
+        for(int v=-3;v<=-1;v++)for(int h=1;h<=2;h++){
+          var q=CraftAudit.at(p,0,h,v);var k=a.blocks().getOrDefault(q,CraftAudit.AIR);
+          if(!k.getCollisionShape(a.level(),q).isEmpty()){apron++;System.out.println("APRON "+bp.id+" r="+rot+" v="+v+" h="+h+" "+k);}
+        }
       }
       if(bp.beds>0&&a.blocks().values().stream().noneMatch(s->name(s).endsWith("_bed"))){bed++;System.out.println("BED "+bp.id);}
       if(bp.beds>0&&bp.spawn!=null){var q=CraftAudit.at(p,bp.spawn[0],bp.spawn[1],bp.spawn[2]);if(!a.level().getBlockState(q).isAir()||!a.level().getBlockState(q.above()).isAir()){spawn++;System.out.println("SPAWN "+bp.id+" "+a.level().getBlockState(q));}}
