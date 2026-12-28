@@ -32,6 +32,8 @@ final class BlueprintCatalog {
         }
         int familyPenalty(Palette p){
             if(Arrays.asList(families).contains(p.name())||Arrays.asList(families).contains("ANY"))return 0;
+            // Imported MIT harbor vernacular is region-specific, not a temperate fallback.
+            if(id.startsWith("v16_mit_port_"))return 1000;
             // Measured vernacular archetypes are climate-specific; a low Scottish
             // croft is not an alpine chalet merely because both use spruce.
             if(architecture07())return 1000;
@@ -52,6 +54,9 @@ final class BlueprintCatalog {
         }
         boolean role(int role){for(int r:roles)if(r==role)return true;return false;}
         boolean original(){return source.toLowerCase(Locale.ROOT).startsWith("original");}
+        // Small workshop ensembles are explicitly sited by street and use. If
+        // exposed to generic fit scoring they displace the rural patch/fallback.
+        boolean requiresWard(){return id.startsWith("v07_16_");}
         boolean architecture07(){return id.startsWith("v07_")&&original();}
         String archetype(){return id.endsWith("_mirrored")?id.substring(0,id.length()-9):id;}
         private String regionalName(String name,Palette target){
@@ -156,7 +161,7 @@ final class BlueprintCatalog {
         // mirror images of one house. Small fit penalties shouldn't overwhelm
         // the intended architectural diversity, especially on the outskirts.
         return size+p.familyPenalty(family)*3+p.contextPenalty(context,role)*2
-                -(p.id.startsWith("v07_10_")?27:p.architecture07()?21:p.original()?6:0)
+                -(p.id.startsWith("v16_mit_port_")?29:p.id.startsWith("v07_10_")?27:p.architecture07()?21:p.original()?6:0)
                 +Math.min(48,repeated*(preferFit?7:9));
     }
     static Blueprint smallerOriginalLegacy(int role,Palette family,int maxW,int maxD,String old,long seed,String context){
@@ -165,7 +170,7 @@ final class BlueprintCatalog {
         return options.isEmpty()?null:options.get(Math.floorMod((int)(seed^(seed>>>32)),Math.min(2,options.size())));
     }
     static Blueprint smallerOriginal(int role,Palette family,int maxW,int maxD,String old,long seed,String context,Map<String,Integer> uses){
-        var options=ALL.values().stream().filter(p->p.original()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&!p.id.equals(old)&&p.w*p.d<maxW*maxD).toList();
+        var options=ALL.values().stream().filter(p->!p.requiresWard()&&p.original()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&!p.id.equals(old)&&p.w*p.d<maxW*maxD).toList();
         if(options.stream().noneMatch(Blueprint::architecture07)){
             var legacy=options.stream().sorted(Comparator.comparingInt((Blueprint q)->-(q.w*q.d)).thenComparing(q->q.id)).toList();
             return legacy.isEmpty()?null:legacy.get(Math.floorMod((int)(seed^(seed>>>32)),Math.min(2,legacy.size())));
@@ -173,12 +178,12 @@ final class BlueprintCatalog {
         return pick(options,family,maxW,maxD,role,context,seed,uses,true);
     }
     static Blueprint compact(int role,Palette family,int maxW,int maxD,boolean requireBed,long seed,String context,Map<String,Integer> uses){
-        var options=ALL.values().stream().filter(p->p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&(!requireBed||p.beds>0)).toList();
+        var options=ALL.values().stream().filter(p->!p.requiresWard()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&(!requireBed||p.beds>0)).toList();
         if(options.stream().noneMatch(Blueprint::architecture07))return compactLegacy(role,family,maxW,maxD,requireBed,seed,context);
         return pick(options,family,maxW,maxD,role,context,seed,uses,true);
     }
     static Blueprint select(int role,Palette family,int wantedW,int wantedD,long seed,String context,boolean requireBed,Map<String,Integer> uses){
-        var options=ALL.values().stream().filter(p->p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=wantedW+6&&p.d<=wantedD+5&&(!requireBed||p.beds>0)&&(!(role==BuildingUse.TOWNHOUSE||role==BuildingUse.EDGE_COTTAGE)||p.original()||p.height>=10||p.w*p.d>=wantedW*wantedD*.52)).toList();
+        var options=ALL.values().stream().filter(p->!p.requiresWard()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=wantedW+6&&p.d<=wantedD+5&&(!requireBed||p.beds>0)&&(!(role==BuildingUse.TOWNHOUSE||role==BuildingUse.EDGE_COTTAGE)||p.original()||p.height>=10||p.w*p.d>=wantedW*wantedD*.52)).toList();
         if(options.stream().noneMatch(Blueprint::architecture07))return selectLegacy(role,family,wantedW,wantedD,seed,context);
         return pick(options,family,wantedW,wantedD,role,context,seed,uses,false);
     }
@@ -195,11 +200,11 @@ final class BlueprintCatalog {
         // mirror images of one house. Small fit penalties shouldn't overwhelm
         // the intended architectural diversity, especially on the outskirts.
         return size+p.familyPenalty(family)*3+p.contextPenalty(context,role)*2
-                -(p.architecture07()?21:p.original()?6:0)
+                -(p.id.startsWith("v16_mit_port_")?29:p.architecture07()?21:p.original()?6:0)
                 +Math.min(24,repeated*(preferFit?4:6));
     }
     static Blueprint smallerV09(int role,Palette family,int maxW,int maxD,String old,long seed,String context,Map<String,Integer> uses){
-        var options=ALL.values().stream().filter(p->!p.id.startsWith("v07_10_")&&p.original()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&!p.id.equals(old)&&p.w*p.d<maxW*maxD).toList();
+        var options=ALL.values().stream().filter(p->!p.requiresWard()&&!p.id.startsWith("v07_10_")&&p.original()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&!p.id.equals(old)&&p.w*p.d<maxW*maxD).toList();
         if(options.stream().noneMatch(Blueprint::architecture07)){
             var legacy=options.stream().sorted(Comparator.comparingInt((Blueprint q)->-(q.w*q.d)).thenComparing(q->q.id)).toList();
             return legacy.isEmpty()?null:legacy.get(Math.floorMod((int)(seed^(seed>>>32)),Math.min(2,legacy.size())));
@@ -207,12 +212,12 @@ final class BlueprintCatalog {
         return pickV09(options,family,maxW,maxD,role,context,seed,uses,true);
     }
     static Blueprint compactV09(int role,Palette family,int maxW,int maxD,boolean requireBed,long seed,String context,Map<String,Integer> uses){
-        var options=ALL.values().stream().filter(p->!p.id.startsWith("v07_10_")&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&(!requireBed||p.beds>0)).toList();
+        var options=ALL.values().stream().filter(p->!p.requiresWard()&&!p.id.startsWith("v07_10_")&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&(!requireBed||p.beds>0)).toList();
         if(options.stream().noneMatch(Blueprint::architecture07))return compactLegacy(role,family,maxW,maxD,requireBed,seed,context);
         return pickV09(options,family,maxW,maxD,role,context,seed,uses,true);
     }
     static Blueprint selectV09(int role,Palette family,int wantedW,int wantedD,long seed,String context,boolean requireBed,Map<String,Integer> uses){
-        var options=ALL.values().stream().filter(p->!p.id.startsWith("v07_10_")&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=wantedW+6&&p.d<=wantedD+5&&(!requireBed||p.beds>0)&&(!(role==BuildingUse.TOWNHOUSE||role==BuildingUse.EDGE_COTTAGE)||p.original()||p.height>=10||p.w*p.d>=wantedW*wantedD*.52)).toList();
+        var options=ALL.values().stream().filter(p->!p.requiresWard()&&!p.id.startsWith("v07_10_")&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=wantedW+6&&p.d<=wantedD+5&&(!requireBed||p.beds>0)&&(!(role==BuildingUse.TOWNHOUSE||role==BuildingUse.EDGE_COTTAGE)||p.original()||p.height>=10||p.w*p.d>=wantedW*wantedD*.52)).toList();
         if(options.stream().noneMatch(Blueprint::architecture07))return selectLegacy(role,family,wantedW,wantedD,seed,context);
         return pickV09(options,family,wantedW,wantedD,role,context,seed,uses,false);
     }

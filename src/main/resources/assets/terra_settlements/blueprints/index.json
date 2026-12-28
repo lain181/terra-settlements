@@ -146,5 +146,14 @@
   "v07_10_port_fishing_jetty.json",
   "v07_10_port_landing.json",
   "v07_10_port_trade_quay.json",
-  "v07_10_rampart.json"
+  "v07_10_rampart.json",
+  "v07_16_weavers_jettied_close.json",
+  "v07_16_bakehouse_yard.json",
+  "v07_16_merchants_double_front.json",
+  "v07_16_cross_keys_innyard.json",
+  "v07_16_roadside_bakecroft.json",
+  "v07_16_quayside_cloth_hall.json",
+  "v16_mit_port_coppersmith_cottage.json",
+  "v16_mit_port_harbor_smokery.json",
+  "v16_mit_port_quayside_market_row.json"
 ]
