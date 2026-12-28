@@ -8,7 +8,7 @@ final class BuildingUse {
         GRANARY=28, EDGE_COTTAGE=29;
     // 30 is TerrainWorks.FIELDS. These are blueprint-only roles.
     static final int COURT=31, PARLIAMENT=32, PARK=33, FOUNTAIN=34,
-        LAMP=35, WALL=36, BASTION=37, GATE=38, STREET_TREE=39;
+        LAMP=35, WALL=36, BASTION=37, GATE=38, STREET_TREE=39, CASTLE=40;
 
     private BuildingUse() {}
     static boolean streetFixture(int role){return role>=LAMP&&role<=STREET_TREE;}
@@ -21,14 +21,14 @@ final class BuildingUse {
     }
     static int maxHeight(int role){
         return switch(role){
-            case CHAPEL,GUILDHALL->24;
+            case CHAPEL,GUILDHALL,CASTLE->36;
             case TOWNHOUSE,MERCHANT,INN,WEAVER,APOTHECARY->22;
             default->19;
         };
     }
     static String label(int role){
         return switch(role){
-            case COURT->"courthouse"; case PARLIAMENT->"parliament";
+            case CASTLE->"castle"; case COURT->"courthouse"; case PARLIAMENT->"parliament";
             case PARK->"park"; case FOUNTAIN->"fountain plaza";
             case STREET_TREE->"tree bench";
             case LAMP->"lantern"; case WALL->"curtain wall"; case BASTION->"bastion"; case GATE->"gatehouse";

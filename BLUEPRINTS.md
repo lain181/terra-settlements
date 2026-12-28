@@ -1,4 +1,18 @@
-# Terra Settlements 0.9.0 — cities and working villages
+# Terra Settlements 0.11.0
+
+## New in 0.11
+
+Run `python3 tools/architecture_v11/generate.py` from the repository root to regenerate the fifteen additions. They share the `v07_10_` family for catalogue scoring and wharf support. All 133 earlier entries keep their IDs and positions. The indexer appends missing names in sorted order. The new piers specify only exposed timbers and the deck. The existing wharf placement code sinks the sparse pile mask to the bed.
+
+`CityAudit` checks both wall designs and compares foundation coverage in three bands on forty fixed city sites. It excludes roads, water, piers, street fixtures and the central courtyard. These samples cover level ground, a shore, a gentle slope and hills. Each band is clipped to the test area. Planner seeds are local inputs and should not be used as world seeds. The separate native tests below still require the Minecraft 26.3 toolchain.
+
+## New in 0.10
+
+18 original assets under `v07_10_`: seven homes/shops, three enlarged civic buildings, four castle structures, four port structures. The exact source generators live in `tools/architecture_v10/{houses,civic,castle,harbor}.py`; run `update_index.py` after regeneration to retain the historical catalogue ordering. Role 40 is the non-residential castle. The new port deck has a sparse support mask; timber piles are grounded with native terrain clipping, and underwater ladders preserve the actual water state. Older IDs remain resolvable. Six 0.9 Dutch lantern brackets have native-supported full-block undersides.
+
+Native tests: `RegionalStateAudit`, `BlueprintRuntimeAudit`, `GradeClipAudit` (actual graded footprints and strict chunk-read boundaries), `WetHarborAudit` (native blocks, detached variable depth fixture). `CityAudit` exercises the real planner through 80 deterministic scenarios with official Minecraft APIs. Native server world generation is a separate check, not inferred from these detached tests.
+
+## History: 0.9.0 — cities and working villages
 
 The new generation path selects complete immutable building layouts before sizing and grading a lot. Existing saved 0.4.0 and older structure pieces retain their previous geometry. New blueprint placements use the actual occupied ground mask, original Minecraft block states and a centered doorway; a chosen identity is serialized as `BlueprintId`. Shops without a bed are workplaces rather than fake residential buildings. The settlement's existing road and terrain placement remains in force.
 

@@ -74,7 +74,7 @@ final class SettlementPiece extends StructurePiece {
         for(int u:new int[]{-edge,edge})for(int v:new int[]{start,end}){
             int wx=x+rx(u,v,r),wz=z+rz(u,v,r);minX=Math.min(minX,wx);minZ=Math.min(minZ,wz);maxX=Math.max(maxX,wx);maxZ=Math.max(maxZ,wz);
         }
-        int height=detail?36:modern(role)?maxHeight(role):role==LIGHTHOUSE?23:role==TOWER?17:role==HALL?21:role==MILL?18:role==DOCK?4:role==COURTYARD?5:role==FARM?4:16;
+        int height=detail?50:modern(role)?maxHeight(role):role==LIGHTHOUSE?23:role==TOWER?17:role==HALL?21:role==MILL?18:role==DOCK?4:role==COURTYARD?5:role==FARM?4:16;
         return new SettlementPiece(role,p,x,y,z,w,d,r,seed,resident,detail,graded,crafted,null,grade,blueprint,new BoundingBox(minX,y-13,minZ,maxX,y+height,maxZ));
     }
     static List<SettlementPiece> roads(Palette p,Collection<Cell> all,long seed) {
@@ -176,6 +176,9 @@ final class SettlementPiece extends StructurePiece {
                 int u=grade[i],v=grade[i+1],relief=grade[i+2],kind=grade[i+3];
                 if(kind==1){
                     BlockPos g=global(u,0,v);
+                    // Each piece is invoked once per intersecting chunk. Do
+                    // not read the apron in a distant chunk before clipping.
+                    if(!contains(g))continue;
                     footing(g.getX(),g.getY(),g.getZ(),12,p.foundation);
                     if(blueprint.startsWith("v07_")){
                         // Preserve level native ground at rural courtyards.
@@ -1261,20 +1264,38 @@ final class SettlementPiece extends StructurePiece {
         /** Stamp a complete curated voxel design, not a generic house shell.
          * Supports and clearance follow its actual irregular floor footprint. */
         void blueprintUrban(BlueprintCatalog.Blueprint bp){
+            // The authored wharf floor mask is intentionally sparse: only
+            // piles and the dry gangway, not the complete deck. Extend timber
+            // into the actual water until it meets the seabed; leave the boat
+            // berths and shallows open. Older land-based blueprints retain
+            // their original masonry grading, and legacy docks use dock().
+            boolean wharf=role==DOCK&&bp.id.startsWith("v07_10_port_");
             for(int[] f:bp.floor_mask){
-                BlockPos g=global(f[0],0,f[1]);footing(g.getX(),g.getY(),g.getZ(),12,p.foundation);
+                BlockPos g=global(f[0],0,f[1]);
+                footing(g.getX(),g.getY(),g.getZ(),wharf?13:12,
+                        wharf?Blocks.STRIPPED_SPRUCE_LOG.defaultBlockState():p.foundation);
                 if(!bp.floorPresent.contains(BlueprintCatalog.key(f[0],f[1])))set(f[0],0,f[1],p.floor);
                 for(int h=1;h<=3;h++)set(f[0],h,f[1],AIR);
             }
             for(var e:bp.columns.entrySet()){
                 int u=(int)(e.getKey()>>32),v=(int)(long)e.getKey();int[] bounds=e.getValue();
-                int lo=bp.floor(u,v)?1:Math.max(1,bounds[0]);
-                for(int h=lo;h<=Math.min(36,bounds[1]+1);h++)set(u,h,v,AIR);
+                boolean deck=wharf&&bp.floorPresent.contains(e.getKey());
+                int lo=bp.floor(u,v)||deck?1:Math.max(1,bounds[0]);
+                int top=deck?Math.max(2,bounds[1]+1):bounds[1]+1;
+                for(int h=lo;h<=Math.min(50,top);h++)set(u,h,v,AIR);
             }
             for(int i=0;i<bp.blocks.length;i+=4){
                 int u=bp.blocks[i],h=bp.blocks[i+1],v=bp.blocks[i+2];BlockState state=bp.state(bp.blocks[i+3],r,p);
                 if(state.is(Blocks.STRUCTURE_VOID))continue;
                 BlockPos q=global(u,h,v);if(!contains(q))continue;
+                // A boat ladder may extend below the water line. Do not cut
+                // the seabed on unusually shallow banks.
+                if(wharf&&h<0&&state.is(Blocks.LADDER)){
+                    BlockState existing=level.getBlockState(q);
+                    if(solid(existing))continue;
+                    state=state.setValue(BlockStateProperties.WATERLOGGED,
+                            !existing.getFluidState().isEmpty());
+                }
                 at(q.getX(),q.getY(),q.getZ(),state);
                 if(state.is(Blocks.CHEST))RandomizableContainer.setBlockEntityLootTable(level,RandomSource.create(hash(u,h,v)),q,SUPPLIES);
             }
