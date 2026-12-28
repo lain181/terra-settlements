@@ -1,4 +1,18 @@
-# Terra Settlements 0.14.0
+# Terra Settlements 0.15.0
+
+Seven new layouts occupy existing lots 22, 23, 26, 33, 34, 35 and 109. Their IDs, families, roles, sizes, spawn coordinates and legacy source information are preserved. The six Mint entries retain their attribution and MIT notice. The gallery links are references only. No external build files are imported.
+
+Use Python 3.10+ from the repository root, with assertions enabled. The build script writes seven catalogue files in place. The verifier and exporter can also run directly on the checked-in files. Use an empty destination for the export.
+
+```sh
+python3 tools/architecture_v15/build15.py
+python3 tools/architecture_v15/verify15.py
+python3 tools/architecture_v15/export15.py /tmp/terra-export-015
+```
+
+To compare the catalogue with 0.14, pass the path to its extracted blueprints directory as the first argument to `verify15.py`. It checks the other 141 files byte for byte. The builder checks spawn and bed access using a two-block walk approximation. The verifier checks the stable passage, ladders, paired doors and beds, lantern supports, rotor symmetry, connected components and placement in both study streets. The export round-trips each of 159 Sponge v2 files. These checks do not simulate Minecraft physics, actual villager navigation or WorldEdit.
+
+## History 0.14
 
 The JAR reads the 148 committed blueprints. This version only changes resource data and the mod version. It preserves the source and license metadata, including the 36 MIT derivatives. No external reference build files are bundled. New streets are optional study scenes for the exporter.
 
