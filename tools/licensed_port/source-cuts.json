@@ -1,0 +1,65 @@
+[
+  {
+    "id": "v16_mit_port_harbor_smokery",
+    "source_bbox_inclusive": [
+      -314,
+      63,
+      -110,
+      -307,
+      69,
+      -100
+    ],
+    "source_xz_entrance": [
+      -310,
+      -102
+    ],
+    "floor_y": 63,
+    "quarter_turns_clockwise": 2,
+    "blocks_extracted_before_apron": 279,
+    "blocks_final": 279,
+    "source_file_id": 6117736,
+    "native_job": "smoker"
+  },
+  {
+    "id": "v16_mit_port_coppersmith_cottage",
+    "source_bbox_inclusive": [
+      -302,
+      63,
+      -116,
+      -292,
+      70,
+      -109
+    ],
+    "source_xz_entrance": [
+      -300,
+      -112
+    ],
+    "floor_y": 63,
+    "quarter_turns_clockwise": 1,
+    "blocks_extracted_before_apron": 288,
+    "blocks_final": 287,
+    "source_file_id": 6117736,
+    "native_job": "blast_furnace"
+  },
+  {
+    "id": "v16_mit_port_quayside_market_row",
+    "source_bbox_inclusive": [
+      -333,
+      63,
+      -44,
+      -319,
+      73,
+      -38
+    ],
+    "source_xz_entrance": [
+      -326,
+      -39
+    ],
+    "floor_y": 63,
+    "quarter_turns_clockwise": 2,
+    "blocks_extracted_before_apron": 451,
+    "blocks_final": 513,
+    "source_file_id": 6117736,
+    "native_job": "barrel"
+  }
+]

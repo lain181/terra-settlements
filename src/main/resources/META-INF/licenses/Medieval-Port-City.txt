@@ -1,0 +1,18 @@
+Medieval Port City, v3.0.21, January 23 2025
+Original world/project: ForgiaDeiBuilder (owner), Millenniar (author), sandto55 (contributor).
+Copyright (c) the Medieval Port City authors and contributors.
+https://www.curseforge.com/minecraft/worlds/medieval-port-city
+https://www.curseforge.com/minecraft/worlds/medieval-port-city/files/6117736
+https://www.curseforge.com/minecraft/worlds/medieval-port-city/license
+Source ZIP SHA-256: fa7127b8c1a92ef5d1adbca1f3d166a1674e429696e8f5ab2f96059e967824eb
+Terra Settlements adaptations: harbor smokery, coppersmith cottage, and quayside market row. Isolated, normalized, graded and integrated as new standalone structures. No endorsement implied.
+The CurseForge project links the following MIT license text; its header contains literal placeholders:
+
+The MIT License
+Copyright (c) <year> <copyright holders>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
