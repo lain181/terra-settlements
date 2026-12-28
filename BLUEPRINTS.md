@@ -1,4 +1,10 @@
-# Terra Settlements 0.10.0 — architecture and live towns
+# Terra Settlements 0.11.0
+
+## New in 0.11
+
+Run `python3 tools/architecture_v11/generate.py` from the repository root to regenerate the fifteen additions. They share the `v07_10_` family for catalogue scoring and wharf support. All 133 earlier entries keep their IDs and positions. The indexer appends missing names in sorted order. The new piers specify only exposed timbers and the deck. The existing wharf placement code sinks the sparse pile mask to the bed.
+
+`CityAudit` checks both wall designs and compares foundation coverage in three bands on forty fixed city sites. It excludes roads, water, piers, street fixtures and the central courtyard. These samples cover level ground, a shore, a gentle slope and hills. Each band is clipped to the test area. Planner seeds are local inputs and should not be used as world seeds. The separate native tests below still require the Minecraft 26.3 toolchain.
 
 ## New in 0.10
 

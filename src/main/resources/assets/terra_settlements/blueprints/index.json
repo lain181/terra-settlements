@@ -131,5 +131,20 @@
   "v07_10_port_brygge.json",
   "v07_10_port_fishing_pier.json",
   "v07_10_port_rorbu.json",
-  "v07_10_port_trade_wharf.json"
+  "v07_10_port_trade_wharf.json",
+  "v07_10_arcade_row.json",
+  "v07_10_bakehouse.json",
+  "v07_10_bastion.json",
+  "v07_10_castle.json",
+  "v07_10_cooper.json",
+  "v07_10_diagonal.json",
+  "v07_10_gate.json",
+  "v07_10_grand_cathedral.json",
+  "v07_10_grand_hall.json",
+  "v07_10_homestead.json",
+  "v07_10_oriel.json",
+  "v07_10_port_fishing_jetty.json",
+  "v07_10_port_landing.json",
+  "v07_10_port_trade_quay.json",
+  "v07_10_rampart.json"
 ]

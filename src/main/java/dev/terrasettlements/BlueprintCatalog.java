@@ -91,13 +91,13 @@ final class BlueprintCatalog {
             m.spawn=spawn==null?null:new int[]{-spawn[0],spawn[1],spawn[2]};m.validate();return m;
         }
         private void validate(){
-            if(id==null||!id.matches("[a-z0-9_]+")||source==null||roles==null||families==null||w<5||w>25||(w&1)==0||d<5||d>26||height>36||height<3||palette==null||blocks==null||blocks.length%4!=0||floor_mask==null)throw new IllegalStateException("Invalid blueprint descriptor "+id);
+            if(id==null||!id.matches("[a-z0-9_]+")||source==null||roles==null||families==null||w<5||w>35||(w&1)==0||d<5||d>38||height>50||height<3||palette==null||blocks==null||blocks.length%4!=0||floor_mask==null)throw new IllegalStateException("Invalid blueprint descriptor "+id);
             floor=new LinkedHashSet<>();columns=new LinkedHashMap<>();floorPresent=new HashSet<>();lowOccupancy=new HashSet<>();beds=0;
             for(int[] f:floor_mask){if(f.length!=2||Math.abs(f[0])>w/2+2||f[1]<-3||f[1]>d+1)throw new IllegalStateException("Bad floor mask "+id);floor.add(key(f[0],f[1]));}
             Set<String> occupied=new HashSet<>();
             for(int i=0;i<blocks.length;i+=4){
                 int u=blocks[i],h=blocks[i+1],v=blocks[i+2],idx=blocks[i+3];
-                if(Math.abs(u)>w/2+2||v< -3||v>d+1||h< -3||h>36||idx<0||idx>=palette.length)throw new IllegalStateException("Out of bounds blueprint "+id+" "+u+","+h+","+v);
+                if(Math.abs(u)>w/2+2||v< -3||v>d+1||h< -3||h>50||idx<0||idx>=palette.length)throw new IllegalStateException("Out of bounds blueprint "+id+" "+u+","+h+","+v);
                 if(!occupied.add(u+":"+h+":"+v))throw new IllegalStateException("Duplicate voxel "+id+" "+u+","+h+","+v);
                 String n=palette[idx].Name();
                 if(n.contains("command_block")||n.endsWith(":structure_block")||n.endsWith(":jigsaw")||n.endsWith(":spawner")||n.endsWith(":tnt")||n.endsWith(":nether_portal")||n.endsWith(":end_portal"))throw new IllegalStateException("Excluded special block "+n+" in "+id);

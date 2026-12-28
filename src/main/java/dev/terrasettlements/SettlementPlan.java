@@ -73,48 +73,71 @@ final class SettlementPlan {
         // Each avenue starts on a real road. Test each half independently:
         // a river or an escarpment may cut one short without killing the other.
         void crossStreet(List<Node> spine, boolean alongX, int offset, int extent, int district, int salt) {
-            Node n = atDistance(spine,offset);
-            if (n == null || Math.abs(distance(n)-offset)>4) return;
             for (int sign : new int[]{-1,1}) {
-                int bend = conservative?(fortified()?0:signedCurve(salt+sign,kind==SettlementKind.CAPITAL?5:2)):signedCurve(salt+sign,fortified()?4:kind==SettlementKind.CAPITAL?7:8);
-                int reach=conservative?extent:extent-Math.floorMod((int)mix(seed^salt^sign),7);
-                trace(n.u,n.v,alongX?sign:0,alongX?0:sign,reach,1,Math.abs(bend),district,bend);
+                int target=offset+offset(salt+sign,4);
+                Node n=atDistance(spine,target);
+                if (n==null || Math.abs(distance(n)-target)>4)continue;
+                int bend=signedCurve(salt+sign,fortified()?2:4+offset(salt+sign,3));
+                trace(n.u,n.v,alongX?sign:0,alongX?0:sign,extent+offset(salt+sign,fortified()?3:9),1,Math.abs(bend),district,bend);
             }
         }
         void cityStreets() {
             if(conservative){priorCityStreets();return;}
             boolean fort = fortified();
             int wide = kind == SettlementKind.CAPITAL ? 3 : 2;
-            int span = fort ? 88 : 92;
-            // The four gates of a walled town stay aligned to their approaches.
-            // Elsewhere roads follow independent contour and growth biases;
-            // unequal lengths, bends and offsets break the old square grid.
-            int bend = fort ? 0 : kind == SettlementKind.CAPITAL ? 8 : 9;
-            var east = boulevard(0,span,wide,TRADE, signedCurve(121,bend));
-            var west = boulevard(2,fort?span:span-2-Math.floorMod(seed>>>9,6),wide,TRADE, signedCurve(122,bend-(!fort?2:0)));
-            var south = boulevard(1,fort?span:span-2-Math.floorMod(seed>>>17,6),2,CRAFT, signedCurve(123,bend));
-            var north = boulevard(3,span,2,CRAFT, signedCurve(124,bend));
-            int pitch = fort ? 42 : (business()?42:46) + Math.floorMod(seed>>>25,7);
-            int length = fort ? 68 : 88;
-            crossStreet(north,true,pitch,length,TRADE,231);
-            crossStreet(south,true,pitch+(fort?3:6),length-3,CRAFT,243);
-            // Parallel streets follow the inside bank. The harbour sits at
-            // the actual waterline rather than being zoned on the inland side.
-            if (shoreSide!=0) {
-                var out = shoreSide>0 ? south : north;
-                if (out.size()>6 && distance(out.getLast()) < pitch-4)
+            // The four gates keep straight approaches. Elsewhere follow a
+            // different contour per arm, reserving the deep lots before the
+            // smaller, staggered side streets are threaded between them.
+            int span=fort?88:94;
+            int bend=fort?0:kind==SettlementKind.CAPITAL?5:8;
+            var east=cityArm(0,span,wide,TRADE,121,bend);
+            var west=cityArm(2,span-3,wide,TRADE,122,bend);
+            var south=cityArm(1,span,2,CRAFT,123,bend);
+            var north=cityArm(3,span-1,2,CRAFT,124,bend);
+
+            if (fort || kind==SettlementKind.CAPITAL && (seed&3)==0) {
+                if(!landmark("v07_10_castle",CASTLE,28,58) && fort)
+                    landmark("v07_10_castle_hill_keep",CASTLE,35,60);
+            }
+            if (!landmark("v07_10_grand_cathedral",CHAPEL,24,58))
+                landmark("v07_10_civic_cathedral",CHAPEL,25,60);
+            if (!landmark("v07_10_grand_hall",GUILDHALL,21,59))
+                landmark("v07_10_civic_rathaus",GUILDHALL,21,60);
+            int length=fort?65:88;
+            int pitch=fort?47:business()?47:51;
+            crossStreet(north,true,pitch+offset(2,6),length,TRADE,231);
+            crossStreet(south,true,pitch+offset(3,7),length,CRAFT,243);
+            if(shoreSide!=0) {
+                var out=shoreSide>0?south:north;
+                if(out.size()>6 && distance(out.getLast())<pitch-4)
                     crossStreet(out,true,distance(out.getLast())-2,length,TRADE,253);
             }
-            int across = fort ? 43 : (business()?51:55)+Math.floorMod(seed>>>39,7);
-            crossStreet(east,false,across,length-5,QUIET,257);
-            crossStreet(west,false,across+5,length-7,CRAFT,271);
-            if (business()) {
-                // Fringe streets don't form another dense concentric grid.
-                crossStreet(north,true,80,62,QUIET,283);
-                crossStreet(south,true,78,59,QUIET,297);
+            int across=fort?48:business()?54:56;
+            crossStreet(east,false,across+offset(4,8),length,QUIET,257);
+            crossStreet(west,false,across+offset(5,9),length-3,CRAFT,271);
+            if(!fort){
+                crossStreet(north,true,78+offset(6,5),business()?74:48,QUIET,283);
+                crossStreet(south,true,79+offset(7,4),business()?67:43,QUIET,297);
+                // Grow a single outlying lane towards one of the two valleys.
+                var arm=(seed&1)==0?west:east;
+                crossStreet(arm,false,80+offset(8,3),business()?57:39,EDGE,321);
             }
         }
+        int offset(int salt,int half){
+            return Math.floorMod(mix(seed^salt),2*half+1)-half;
+        }
+        List<Node> cityArm(int dir,int len,int width,int district,int salt,int bend){
+            return boulevard(dir,len,width,district,signedCurve(salt,Math.max(0,bend+offset(salt+4,bend/2))));
+        }
 
+        void priorCrossStreet(List<Node> spine, boolean alongX, int offset, int extent, int district, int salt) {
+            Node n = atDistance(spine,offset);
+            if (n == null || Math.abs(distance(n)-offset)>4) return;
+            for (int sign : new int[]{-1,1}) {
+                int bend=fortified()?0:signedCurve(salt+sign,kind==SettlementKind.CAPITAL?5:2);
+                trace(n.u,n.v,alongX?sign:0,alongX?0:sign,extent,1,Math.abs(bend),district,bend);
+            }
+        }
         void priorCityStreets() {
             boolean fort = fortified();
             int wide = kind == SettlementKind.CAPITAL ? 3 : 2;
@@ -124,24 +147,25 @@ final class SettlementPlan {
             var west = boulevard(2,span,wide,TRADE, signedCurve(122,bend));
             var south = boulevard(1,span,2,CRAFT, signedCurve(123,bend));
             var north = boulevard(3,span,2,CRAFT, signedCurve(124,bend));
+            if(fort)landmark("v07_10_castle_hill_keep",CASTLE,31,60);
             int pitch = fort ? 43 : (business()?42:48) + Math.floorMod(seed>>>25,4);
             int length = fort ? 68 : 88;
-            crossStreet(north,true,pitch,length,TRADE,231);
-            crossStreet(south,true,pitch,length,CRAFT,243);
+            priorCrossStreet(north,true,pitch,length,TRADE,231);
+            priorCrossStreet(south,true,pitch,length,CRAFT,243);
             // Parallel streets follow the inside bank. The harbour sits at
             // the actual waterline rather than being zoned on the inland side.
             if (shoreSide!=0) {
                 var out = shoreSide>0 ? south : north;
                 if (out.size()>6 && distance(out.getLast()) < pitch-4)
-                    crossStreet(out,true,distance(out.getLast())-2,length,TRADE,253);
+                    priorCrossStreet(out,true,distance(out.getLast())-2,length,TRADE,253);
             }
             int across = fort ? 45 : business()?56:64;
-            crossStreet(east,false,across,length-5,QUIET,257);
-            crossStreet(west,false,across-2,length-7,CRAFT,271);
+            priorCrossStreet(east,false,across,length-5,QUIET,257);
+            priorCrossStreet(west,false,across-2,length-7,CRAFT,271);
             if (business()) {
                 // Add narrow outer streets along the principal market axis.
-                crossStreet(north,true,81,68,QUIET,283);
-                crossStreet(south,true,81,70,QUIET,297);
+                priorCrossStreet(north,true,81,68,QUIET,283);
+                priorCrossStreet(south,true,81,70,QUIET,297);
             }
         }
 
@@ -271,14 +295,14 @@ final class SettlementPlan {
                 return;
             }
             if (tier==3) {
-                if (fortified() || kind==SettlementKind.CAPITAL && Math.floorMod(seed,3)==0 ||
-                    (palette==Palette.HIGHLAND || palette==Palette.ALPINE) && Math.floorMod(seed,4)==0)
+                if (countRole(CASTLE)==0 && (fortified() || kind==SettlementKind.CAPITAL && Math.floorMod(seed,3)==0 ||
+                    (palette==Palette.HIGHLAND || palette==Palette.ALPINE) && Math.floorMod(seed,4)==0))
                     landmark("v07_10_castle_hill_keep",CASTLE,fortified()?35:47,fortified()?60:76);
                 // Reserve the largest buildings before a shallow storefront
                 // can take their only viable site. Rotate civic priorities.
-                boolean cathedral=landmark("v07_10_civic_cathedral",CHAPEL,19,66);
+                boolean cathedral=countRole(CHAPEL)>0 || landmark("v07_10_civic_cathedral",CHAPEL,19,66);
                 if(!cathedral)landmark("civic_cathedral",CHAPEL,25,64);
-                boolean hall=landmark("v07_10_civic_rathaus",GUILDHALL,17,68);
+                boolean hall=countRole(GUILDHALL)>0 || landmark("v07_10_civic_rathaus",GUILDHALL,17,68);
                 if(!hall)landmark("civic_town_hall",GUILDHALL,18,57);
                 if (kind==SettlementKind.CAPITAL)
                     landmark("civic_parliament",PARLIAMENT,27,65);
@@ -301,6 +325,12 @@ final class SettlementPlan {
                 if(tier==3)landmark("v07_10_port_brygge",WAREHOUSE,36,82);
             }
             else if (!fortified()) landmark("place_windmill",MILL,tier==3?72:46,tier==3?91:65);
+            if(city()){
+                if(business())landmark("v07_10_arcade_row",TOWNHOUSE,27,56);
+                landmark("v07_10_bakehouse",BAKERY,39,66);
+                landmark("v07_10_cooper",CARPENTER,44,71);
+                if(!fortified())landmark("v07_10_homestead",EDGE_COTTAGE,79,92);
+            }
             landmark("nl_harbor_saloon",INN,30,tier==3?66:45);
             if (business() || tier==3) {
                 if(!city()||!landmark("v07_10_house_canal_corner_row",TOWNHOUSE,30,68))
@@ -357,7 +387,11 @@ final class SettlementPlan {
         // are never used as targets for trimming pedestrian routes.
         final List<SettlementPiece> fixtures = new ArrayList<>();
         BlueprintCatalog.Blueprint fixtureBlueprint(String name) {
-            String suffix=exactPrior()?"":switch(name) { case "wall"->"curtain";case "gate"->"gatehouse";case "bastion"->"round_bastion";default->""; };
+            if(!conservative && switch(name){
+                case "diagonal","bastion","gate","rampart" -> true;
+                default -> false;
+            })return BlueprintCatalog.byId("v07_10_"+name);
+            String suffix=switch(name) { case "wall"->"curtain";case "gate"->"gatehouse";case "bastion"->"round_bastion";default->""; };
             var bp=suffix.isEmpty()?null:BlueprintCatalog.byId("v07_10_castle_"+suffix);
             return bp==null?BlueprintCatalog.byId(PREFIX+"street_"+name):bp;
         }
@@ -391,7 +425,7 @@ final class SettlementPlan {
             fixtures.add(fixture(name,role,px,y,pz,rot));
             return true;
         }
-        boolean ring() {
+        boolean priorRing() {
             for(int turn=0;turn<4;turn++) {
                 // Local north edge. Tower is the NW corner, rotated once per side.
                 int u=-RING,v=-RING-4;
@@ -404,8 +438,37 @@ final class SettlementPlan {
             }
             return true;
         }
+        // A chamfer spans the last two curtain modules of both adjacent
+        // sides. Its end sockets coincide with the two straight wall walks.
+        boolean clipped(int turn) {
+            int side=(turn-(int)(seed>>>9))&3;
+            return side==0 || side==(((seed&8)==0)?2:1);
+        }
+        boolean ring() {
+            if(conservative)return countRole(CASTLE)>0 && priorRing();
+            if(countRole(CASTLE)==0)return false;
+            for(int turn=0;turn<4;turn++) {
+                boolean cut=clipped(turn);
+                int u=cut?-65:-RING,v=cut?-78:-RING-4;
+                if(!fortSection(cut?"diagonal":"bastion",BASTION,rx(u,v,turn),rz(u,v,turn),turn) ||
+                   !fortSection("gate",GATE,rx(0,-82,turn),rz(0,-82,turn),turn))return false;
+                for(int sign:new int[]{-1,1}) {
+                    int count=clipped(sign<0?turn:turn+1)?4:6;
+                    for(int i=0;i<count;i++) {
+                        u=sign*(13+11*i);v=-RING-1;
+                        String name=(i+turn+(sign>0?1:0))%3==1?"rampart":"wall";
+                        if(!fortSection(name,WALL,rx(u,v,turn),rz(u,v,turn),turn))return false;
+                    }
+                }
+            }
+            return true;
+        }
         boolean onRampart(int wx,int wz) {
-            return fortified() && Math.max(Math.abs(wx-x),Math.abs(wz-z)) >= RING-5;
+            if(!fortified())return false;
+            int dx=wx-x,dz=wz-z;
+            if(Math.max(Math.abs(dx),Math.abs(dz))>=RING-5)return true;
+            int turn=dx<0?(dz<0?0:3):(dz<0?1:2);
+            return !conservative && clipped(turn-axis) && Math.abs(dx)+Math.abs(dz)>=116;
         }
         // A bench faces an existing street. Check the whole crown, including
         // its corners, so it cannot cover a door, a lamp or the fortification.
@@ -484,7 +547,7 @@ final class SettlementPlan {
             fixtures.addAll(lights);
         }
 
-        int coreRadius(){if(city())return fortified()?52:business()?66:59; return new int[]{20,30,39,45}[tier];}
+        int coreRadius(){if(city()&&!conservative)return fortified()?60:business()?62:58; if(city())return fortified()?52:business()?66:59; return new int[]{20,30,39,45}[tier];}
         int reachRadius(){return new int[]{48,64,84,99}[tier];}
         double radial(int u,int v){return Math.hypot(u,v);}
         boolean within(int wx,int wz){
@@ -685,7 +748,7 @@ final class SettlementPlan {
             int low=Math.max(junctionY-climb,required),high=Math.min(junctionY+climb,min+8);
             if(low>high)return null;
             int floor=Math.clamp((int)Math.round(total/(double)n),low,high);
-            if(floor+36>terrain.maxY())return null;
+            if(floor+(bp==null?36:Math.max(36,bp.height))>terrain.maxY())return null;
             var skirt=new ArrayList<Integer>();
             if(step==1)for(int v=-3;v<=d+1;v++)for(int u=-a-2;u<=a+2;u++){
                 int distance=bp==null?-1:bp.distanceToFloor(u,v);
@@ -722,9 +785,11 @@ final class SettlementPlan {
             Cell junction=roadAt(n.u,n.v);
             if(junction==null||junction.style>=TerrainWorks.BRIDGE)return false;
             BlueprintCatalog.Blueprint bp=BlueprintCatalog.byId(lot.blueprint);
-            boolean canTight=bp!=null&&isInner(n)&&tier>=2&&bp.w<=11;
+            boolean canTight=bp!=null&&isInner(n)&&tier>=2&&(bp.w<=11||!conservative&&city()&&bp.w<=27);
             boolean tight=canTight&&extension==0;
-            int gap=roadWidth+(canTight?3:4)+extension;
+            int dist=distance(n);
+            int setback=!conservative && city() && dist>=74?Math.floorMod(mix(seed^key(n.u/12,n.v/12)),3):0;
+            int gap=roadWidth+(canTight?3:4)+extension+setback;
             int rot=(axis+(horizontal?(side>0?0:2):(side>0?3:1)))&3;
             int offsetU=horizontal?0:side,offsetV=horizontal?side:0;
             int fx=X(n.u+offsetU*gap,n.v+offsetV*gap),fz=Z(n.u+offsetU*gap,n.v+offsetV*gap);
@@ -733,7 +798,16 @@ final class SettlementPlan {
                 int xx=fx+rx(u,v,rot),zz=fz+rz(u,v,rot);if(!within(xx,zz) || onRampart(xx,zz))return false;
                 xa=Math.min(xa,xx);xb=Math.max(xb,xx);za=Math.min(za,zz);zb=Math.max(zb,zz);
             }
-            for(var other:buildings){var ob=other.getBoundingBox();if(ob.intersects(xa,za,xb,zb))return false;}
+            for(var other:buildings){
+                var ob=other.getBoundingBox();
+                if(ob.intersects(xa,za,xb,zb))return false;
+                // Enforce actual separation at the fringe even during infill.
+                // A failed sparse lot must not be retried at every other node.
+                if(!conservative && city() && dist>68 && (lot.resident || lot.role==BARN || lot.role==STABLE)) {
+                    int space=Math.min(5,1+(dist-68)/7);
+                    if(ob.intersects(xa-space,za-space,xb+space,zb+space))return false;
+                }
+            }
             if(!fields.isEmpty())for(int wx=xa;wx<=xb;wx++)for(int wz=za;wz<=zb;wz++)
                 if(fields.containsKey(key(wx,wz)))return false;
             for(int v=0;v<=lot.d+1;v++)for(int u=-half0;u<=half0;u++)if(roads.containsKey(key(fx+rx(u,v,rot),fz+rz(u,v,rot))))return false;
@@ -1155,8 +1229,11 @@ final class SettlementPlan {
                     // deck column against real water stage and pile depth.
                     // On an unsuitable shore keep trying the compact pier.
                     var choice=new ArrayList<BlueprintCatalog.Blueprint>();
+                    if(tier>=2&&business()&&countRole(DOCK)%2==0)choice.add(BlueprintCatalog.byId("v07_10_port_trade_quay"));
+                    if(tier==1||countRole(DOCK)>0)choice.add(BlueprintCatalog.byId("v07_10_port_fishing_jetty"));
                     if(tier>=2&&business())choice.add(BlueprintCatalog.byId("v07_10_port_trade_wharf"));
                     choice.add(BlueprintCatalog.byId("v07_10_port_fishing_pier"));
+                    choice.add(BlueprintCatalog.byId("v07_10_port_landing"));
                     choice.add(null); // old recipe as compatibility fallback
                     boolean close=false;
                     for(var b:buildings)if(b.role==DOCK&&Math.hypot(b.x-px,b.z-pz)<24)close=true;
@@ -1171,11 +1248,15 @@ final class SettlementPlan {
                             if(!within(wx,wz)||!wet.wet()||wet.top!=water||wet.top-wet.ground>12){valid=false;break;}
                         }
                         if(bp!=null){
-                            // Access ladders are outside the deck and must also
-                            // have coherent water underneath, not a cliff face.
-                            int[][] ladders=w>5?new int[][]{{-5,8},{5,8},{5,14}}:new int[][]{{3,6},{-3,9}};
-                            for(int[] f:ladders){Surface g=at(px+rx(f[0],f[1],rot),pz+rz(f[0],f[1],rot));
-                                if(!g.wet()||g.top!=water||g.top-g.ground>12){valid=false;break;}}
+                            if(water+bp.height+2>terrain.maxY())continue;
+                            // Include projections, ladders and outboard pilings.
+                            for(long k:bp.columns.keySet()){
+                                int u=(int)(k>>32),v=(int)k;
+                                if(v<1)continue;
+                                int wx=px+rx(u,v,rot),wz=pz+rz(u,v,rot);
+                                Surface g=at(wx,wz);
+                                if(!within(wx,wz)||roads.containsKey(key(wx,wz))||!g.wet()||g.top!=water||g.top-g.ground>12){valid=false;break;}
+                            }
                         }
                         if(!valid)continue;
                         var candidate=bp==null?SettlementPiece.building(DOCK,palette,px,water+1,pz,w,d,rot,mix(seed^key(px,pz)),false):
@@ -1414,7 +1495,7 @@ final class SettlementPlan {
                 var old=buildings.get(i);
                 if(!old.resident||old.grade==null||old.blueprint.isEmpty())continue;
                 var oldModel=BlueprintCatalog.byId(old.blueprint);
-                var options=BlueprintCatalog.all().stream().filter(bp->bp.id.startsWith("v07_10_house_")&&
+                var options=BlueprintCatalog.all().stream().filter(bp->bp.id.startsWith("v07_10_")&&
                         bp.role(old.role)&&bp.familyPenalty(palette)<1000&&bp.contextPenalty(context(),old.role)<1000&&
                         bp.beds>=oldModel.beds&&bp.w<=old.w&&bp.d<=old.d&&bp.w*bp.d>=old.w*old.d*.78)
                     .sorted(Comparator.comparingInt((BlueprintCatalog.Blueprint bp)->used.getOrDefault(bp.archetype(),0)*12+old.w-bp.w+old.d-bp.d)
@@ -1445,7 +1526,8 @@ final class SettlementPlan {
                 cityStreets();
                 if (fortified() && !ring()) {
                     // There is no partial fortress. Start fresh on that site.
-                    fixtures.clear(); roads.clear(); lanes.clear();
+                    fixtures.clear(); roads.clear(); lanes.clear(); buildings.clear();
+                    homes=homeCapacity=innerHomes=secondaryHomes=civic=0;
                     kind=SettlementKind.TRADE_CITY;
                     if(!createSquare(y))return Optional.empty();
                     cityStreets();
@@ -1539,14 +1621,16 @@ final class SettlementPlan {
         var best=modern.build();
         // At most one extra modern-generation candidate per orientation. A
         // constrained site or a much smaller trade city may use the longer
-        // proven block network, with compatible 0.10 houses retrofitted below.
-        if(best.isPresent()&&(tier<3||!modern.business()||cityLots(best.get())>=78))return best;
+        // proven block network, with compatible houses retrofitted below.
+        // Keep the staggered plan unless the alternative gains an entire
+        // district. A handful of extra lots would displace the civic core.
+        if(best.isPresent()&&(tier<3||!modern.business()||cityLots(best.get())>=54))return best;
         var priorPlanner=new Planner(terrain,x,z,tier,axis,heights,palette,seed,shore,false);
         priorPlanner.conservative=true;priorPlanner.upgradedConservative=true;
         var prior=priorPlanner.build();
         if(prior.isEmpty())return best;
         if(best.isEmpty())return prior;
-        if(tier==3&&cityLots(prior.get())>=cityLots(best.get())+15&&cityHomes(prior.get())>=cityHomes(best.get())+10){
+        if(tier==3&&cityLots(prior.get())>=cityLots(best.get())+36&&cityHomes(prior.get())>=cityHomes(best.get())+10){
             var d=priorPlanner.density();
             if(d[0]>=d[1]*.95&&d[1]>d[2]*1.12)return prior;
         }
