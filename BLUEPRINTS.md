@@ -1,4 +1,17 @@
-# Terra Settlements 0.11.0
+# Terra Settlements 0.12.0
+
+## Rebuilding the architectural details
+
+The repository includes all 148 finished JSON files. A normal build reads those resources directly. The optional generator takes the **unmodified** 0.11.0 JAR as its source. It uses no downloaded schematics. Existing source and license information stays with the corresponding designs.
+
+```sh
+python3 tools/architecture_v12/finish.py /path/to/Terra-Settlements-0.11.0-Fabric-26.3.jar
+python3 tools/architecture_v12/audit.py /path/to/Terra-Settlements-0.11.0-Fabric-26.3.jar
+```
+
+The Python checks compare model IDs, lots, workstations, doors, beds, spawn coordinates and two-block clearance from the threshold. They check bounds and attachment of added components, and reproduce each finished model. Keep Python assertions enabled. Stairs and slabs use an approximate walking model. Minecraft block survival and villager pathfinding still need native checks. Re-running older generators overwrites part of the finished catalogue. Reapply the 0.12 pass before building in that case.
+
+## History 0.11
 
 ## New in 0.11
 
