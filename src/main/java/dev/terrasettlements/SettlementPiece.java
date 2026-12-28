@@ -180,7 +180,7 @@ final class SettlementPiece extends StructurePiece {
                     // not read the apron in a distant chunk before clipping.
                     if(!contains(g))continue;
                     footing(g.getX(),g.getY(),g.getZ(),12,p.foundation);
-                    if(blueprint.startsWith("v07_")){
+                    if(blueprint.startsWith("v07_")||blueprint.startsWith("v19_trek_")){
                         // Preserve level native ground at rural courtyards.
                         // A graded cut or raised plinth instead receives a
                         // coherent local stone/drainage strip, never a deck of

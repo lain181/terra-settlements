@@ -1,0 +1,133 @@
+{
+  "verdict": "STREET_PASS for five named placements only; SOURCE_GEOMETRY_PASS for six frozen Trek original blueprints. NOT a surface-generation PASS for Alpha16 or all six families in natural world gen.",
+  "jar_sha256": "a4bade4897ad8199d90d5fee36451d8112600a552bff57df9828a4bf963325ca",
+  "witness_world": "minecraft:normal",
+  "seed": 12345,
+  "settlement": "market_town",
+  "center": [
+    -2968,
+    96,
+    6520
+  ],
+  "reviewer": "independent source and saved Anvil auditor",
+  "assets_actually_seen": {
+    "v19_trek_church": "7aba14424d11831ed458e1f81c493fad765e0d6167b31a23f4433ea0e1ea4291",
+    "v19_trek_snow_cottage": "c68559a77c93d58252cbbf1e205ba417068424abcfbcf06f2ac53e3b4bdf096d",
+    "v19_trek_spruce_cottage": "861ca398df784354f813648a573605fcbaf82fc30c7addc601eccfb7fa678e5b"
+  },
+  "samples": [
+    {
+      "id": "v19_trek_church",
+      "anchor": [
+        -2944,
+        96,
+        6513
+      ],
+      "door": [
+        -2942,
+        97,
+        6511
+      ],
+      "all_occupied_material_ids_match": 1675,
+      "door_and_interior_walkable": true
+    },
+    {
+      "id": "v19_trek_snow_cottage",
+      "anchor": [
+        -2905,
+        95,
+        6526
+      ],
+      "door": [
+        -2904,
+        97,
+        6522
+      ],
+      "all_occupied_material_ids_match": 633,
+      "door_and_interior_walkable": true
+    },
+    {
+      "id": "v19_trek_spruce_cottage",
+      "anchor": [
+        -2994,
+        94,
+        6474
+      ],
+      "door": [
+        -2995,
+        96,
+        6470
+      ],
+      "all_occupied_material_ids_match": 579,
+      "door_and_interior_walkable": true
+    },
+    {
+      "id": "v19_trek_snow_cottage",
+      "anchor": [
+        -3023,
+        96,
+        6519
+      ],
+      "door": [
+        -3027,
+        98,
+        6518
+      ],
+      "all_occupied_material_ids_match": 633,
+      "door_and_interior_walkable": true
+    },
+    {
+      "id": "v19_trek_spruce_cottage",
+      "anchor": [
+        -3019,
+        100,
+        6536
+      ],
+      "door": [
+        -3023,
+        102,
+        6537
+      ],
+      "all_occupied_material_ids_match": 579,
+      "door_and_interior_walkable": true
+    }
+  ],
+  "combined": {
+    "cells_matching_original_block_id": 4099,
+    "author_declared_air_clear": 1318,
+    "enclosed_air_clear": 537,
+    "exterior_glass_adjacent_cells_clear": 326,
+    "original_base_substrate_firm": 718,
+    "only_inworld_state_changes": {
+      "snow:layers 3 → 1": 8,
+      "snow:layers 2 → 1": 12,
+      "snow:layers 4 → 1": 2,
+      "grass_block:snowy false → true": 26,
+      "dark_oak_door:open false → true": 4
+    }
+  },
+  "actual_eyes_on_settlement_roads": {
+    "v19_trek_church": [
+      -2944.5,
+      102.62,
+      6536.5
+    ],
+    "v19_trek_snow_cottage": [
+      -2910.5,
+      97.62,
+      6535.5
+    ],
+    "v19_trek_spruce_cottage": [
+      -2987.5,
+      94.62,
+      6485.5
+    ]
+  },
+  "sources": {
+    "trek-qa-019-vanilla-native-admission.json": "3cfdd47ee57fd55b51d42ebebaf3687584b0f6cbcc50491ca32c9da10d6e2ecd",
+    "trek-qa-019-vanilla-room-and-window-envelope.json": "67eb3aeeccf560e78ba9be31fa900d0cda7e2e538b26357df07af58b4419224a",
+    "trek-qa-019-vanilla-source-and-world.jpg": "a8d889f87b2028f32abf4d37b78ac20b5b19b91b872fc43a44ba788f4db892c2",
+    "trek019-independent-geometry-gate.json": "50e88a956c66d6a6696c5ec94b80ddd6442f611a72415b3692fb2c2677a1e722"
+  },
+  "limitations": "The contact sheet uses Anvil blocks and vanilla textures; not a screenshot or shader. Neutral fixture verifies explorer_cabin, plains_cottage and wooden_manor, not a fully generated native town containing these. Two armor stands/blank book/minor sign text omitted from the conversion. Author mirror images are not interchangeable with builds. Alpha16 has no completed native world witness."
+}

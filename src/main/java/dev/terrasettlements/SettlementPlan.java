@@ -26,8 +26,11 @@ final class SettlementPlan {
     private static final int[][] CARDINAL={{1,0},{-1,0},{0,1},{0,-1}};
     private static long key(int x,int z){return ((long)x<<32)^(z&0xffffffffL);}
     private static long mix(long x){x^=x>>>30;x*=0xbf58476d1ce4e5b9L;x^=x>>>27;x*=0x94d049bb133111ebL;return x^(x>>>31);}
-    interface SiteTerrain {
+    interface SiteTerrain extends AlpineSiting.Terrain {
         Surface column(int x,int z);
+        default int ground(int x,int z){return column(x,z).ground;}
+        default int top(int x,int z){return column(x,z).top;}
+        default AlpineSiting.Profile alpine(){return AlpineSiting.Profile.NONE;}
         boolean marine(int x,int y,int z);
         int maxY();
     }
@@ -35,11 +38,13 @@ final class SettlementPlan {
         final SiteTerrain terrain;
         final int x,z,tier,axis,shoreSide;
         final long seed;
+        long regionalIdentity;
         final Palette palette;
         final boolean legacyArchitecture;
         final List<BlueprintCatalog.Blueprint> localResidential;
         final List<BlueprintCatalog.Blueprint> localPublic;
         final boolean curatedDistrict;
+        final AlpineSiting.Profile alpine;
         final Map<String,Integer> reviewUseCache=new HashMap<>();
         SettlementPiece lastCounted; int countedSize=-1;
         boolean conservative, upgradedConservative, bevelledRing;
@@ -54,10 +59,12 @@ final class SettlementPlan {
         int homes,homeCapacity,innerHomes,secondaryHomes,radius;
         int civic;
         Planner(SiteTerrain terrain,int x,int z,int tier,int axis,Map<Long,Surface> heights,Palette palette,long seed,int shoreSide,boolean legacyArchitecture){
-            this.terrain=terrain;this.x=x;this.z=z;this.tier=tier;this.axis=axis;this.heights=heights;this.palette=palette;this.seed=seed;this.shoreSide=shoreSide;this.legacyArchitecture=legacyArchitecture;
-            localResidential=BlueprintCatalog.reviewed().stream().filter(bp->bp.beds>0 && bp.exactFamily(palette)
+            this.terrain=terrain;this.x=x;this.z=z;this.tier=tier;this.axis=axis;this.heights=heights;this.palette=palette;this.seed=seed;this.regionalIdentity=seed;this.shoreSide=shoreSide;this.legacyArchitecture=legacyArchitecture;
+            alpine=!legacyArchitecture&&tier<=2?terrain.alpine():AlpineSiting.Profile.NONE;
+            localResidential=BlueprintCatalog.reviewed().stream().filter(bp->bp.beds>0 &&
+                (AlpineSiting.author(bp.id)?alpineHome(bp):bp.exactFamily(palette))
                 && Arrays.stream(bp.roles).anyMatch(r->residential(r)&&bp.contextPenalty(context(),r)<1000)).toList();
-            localPublic=BlueprintCatalog.reviewed().stream().filter(bp->bp.exactFamily(palette)
+            localPublic=BlueprintCatalog.reviewed().stream().filter(bp->!AlpineSiting.author(bp.id)&&bp.exactFamily(palette)
                 && Arrays.stream(bp.roles).anyMatch(r->!residential(r)&&bp.contextPenalty(context(),r)<1000)).toList();
             // A district needs more than one building in which to house people.
             // In an uncovered climate we retain the old region-specific architecture;
@@ -65,6 +72,38 @@ final class SettlementPlan {
             curatedDistrict=localResidential.stream().filter(bp->Arrays.asList(bp.contexts).contains(context())&&!bp.id.equals("v17_mpc_sailmakers_row")).count()>=2;
             kind=legacyArchitecture ? SettlementKind.LEGACY :
                  SettlementKind.choose(tier,mix(seed^0x9c5a052dL),shoreSide!=0,palette);
+        }
+        boolean alpineApproved(BlueprintCatalog.Blueprint bp){
+            // No mirror, prefix-only authorization, climate substitution or
+            // non-reviewed structure. The author catalogue has a second gate.
+            return bp!=null&&bp.approved()&&alpine.allows(bp.id);
+        }
+        boolean alpineHome(BlueprintCatalog.Blueprint bp){
+            return alpineApproved(bp)&&bp.beds>0&&bp.role(EDGE_COTTAGE)&&!AlpineSiting.large(bp.w,bp.d,bp.height);
+        }
+        boolean alpineCommission(BlueprintCatalog.Blueprint bp,int role,Node n,Map<String,Integer> used){
+            if(!alpineApproved(bp))return false;
+            int copies=used.getOrDefault(bp.id,0);
+            if(alpineHome(bp)) return bp.role(role)&&copies<new int[]{2,3,5}[tier];
+            if(copies>0||tier==0||!bp.role(role))return false;
+            if(!AlpineSiting.large(bp.w,bp.d,bp.height))return role==CHAPEL;
+            // Only one large authored estate/depot across the entire start.
+            for(var b:buildings){var q=BlueprintCatalog.byId(b.blueprint);if(q!=null&&AlpineSiting.author(q.id)&&AlpineSiting.large(q.w,q.d,q.height))return false;}
+            return distance(n)>= (tier==1?28:40) && distance(n)<= (tier==1?52:74);
+        }
+        boolean authorGrade(BlueprintCatalog.Blueprint bp,int fx,int fz,int rot,int floor){
+            boolean big=AlpineSiting.large(bp.w,bp.d,bp.height);
+            if(floor+bp.height+1>terrain.maxY())return false;
+            // The input is an extracted map, not a resizable house shell.
+            // Survey every occupied or near-source cell, including the garden
+            // and walk. Do not cut its lower features or cover its footprint.
+            for(int v=-3;v<=bp.d+1;v++)for(int u=-bp.w/2-2;u<=bp.w/2+2;u++){
+                int dist=bp.distanceToFloor(u,v);boolean column=bp.columns.containsKey(BlueprintCatalog.key(u,v));
+                if(dist>2&&!column)continue;
+                var g=at(fx+rx(u,v,rot),fz+rz(u,v,rot));
+                if(!AlpineSiting.safeColumn(floor,g.ground,g.top,big,!column&&dist>=1))return false;
+            }
+            return true;
         }
         Surface at(int x,int z){return terrain.column(x,z);}
         int X(int u,int v){return x + rx(u,v,axis);}
@@ -337,9 +376,9 @@ final class SettlementPlan {
         // Named lots are still subject to the same grade, doorway, capacity
         // and collision checks as catalogue-selected dwellings.
         Lot named(String name, int role, long variant) {
-            String id = name.startsWith("v07_")||name.startsWith("v17_")||name.startsWith("v16_") ? name : PREFIX+name;
+            String id = name.startsWith("v07_")||name.startsWith("v17_")||name.startsWith("v16_")||AlpineSiting.author(name) ? name : PREFIX+name;
             var bp = BlueprintCatalog.byId(id);
-            if (bp == null || !bp.generates() || !bp.role(role) || bp.familyPenalty(palette)>=1000 ||
+            if (bp == null || !bp.generates() || !bp.role(role) || (AlpineSiting.author(id)?!alpineApproved(bp):bp.familyPenalty(palette)>=1000) ||
                 bp.contextPenalty(context(),role)>=1000) return null;
             boolean resident = residential(role);
             if (resident && bp.beds==0) return null;
@@ -558,8 +597,32 @@ final class SettlementPlan {
             }
             return null;
         }
+        void alpineLandmarks(){
+            // One exceptional complete footprint at most. Keep the lowland
+            // farm out of snowy villages. Choice tied to start, not each plot.
+            int roll=Math.floorMod(regionalIdentity^0x15c902L,16);
+            if(roll>= (tier==2?4:2))return;
+            String id=switch(roll){
+                case 0 -> "v19_trek_explorer_cabin";
+                case 1 -> "v19_trek_plains_cottage";
+                default -> "v19_trek_wooden_manor";
+            };
+            var bp=BlueprintCatalog.byId(id);
+            if(!alpineApproved(bp))return;
+            // Never fabricate a bed, change the authored room's purpose,
+            // or use an unlisted role. Maintainer supplies these exact uses.
+            for(int role:bp.roles){
+                if(bp.contextPenalty(context(),role)>=1000||residential(role)&&bp.beds==0)continue;
+                if(landmark(id,role,tier==1?33:51,tier==1?52:74))return;
+            }
+        }
         void publicLots(int y) {
             if (legacyArchitecture) { civicSquare(y);return; }
+            if(alpine!=AlpineSiting.Profile.NONE&&tier>=1){
+                // A regional church is a proper named commission, rather
+                // than a substitution for a workshop or giant cathedral.
+                landmark("v19_trek_church",CHAPEL,tier==1?21:25,tier==1?39:47);
+            }
             if(exactPrior()){priorPublicLots(y);return;}
             if (tier==0) return;
             if (tier==1) {
@@ -570,7 +633,7 @@ final class SettlementPlan {
                     landmark("place_windmill",MILL,31,45);
                     if ((seed&1)==0) placeLandmark(GRANARY,9,10,24,16,34);
                 }
-                if ((seed&3)==0 && kind!=SettlementKind.FISHING) placeLandmark(CHAPEL,13,16,19,10,32);
+                if ((seed&3)==0 && kind!=SettlementKind.FISHING && (alpine==AlpineSiting.Profile.NONE||countRole(CHAPEL)==0)) placeLandmark(CHAPEL,13,16,19,10,32);
                 return;
             }
             if (tier==3) {
@@ -591,7 +654,7 @@ final class SettlementPlan {
                     landmark("civic_parliament",PARLIAMENT,47,75);
             } else {
                 if ((seed&1)==0) landmark("civic_town_hall",GUILDHALL,17,40);
-                else placeLandmark(CHAPEL,13,16,20,12,39);
+                else if(alpine==AlpineSiting.Profile.NONE||countRole(CHAPEL)==0) placeLandmark(CHAPEL,13,16,20,12,39);
             }
             // A town's exchange belongs on the actual waterside or trade
             // street. Never force a quay narrative onto an inland hamlet.
@@ -635,7 +698,7 @@ final class SettlementPlan {
                     landmark("place_windmill",MILL,31,45);
                     if ((seed&1)==0) placeLandmark(GRANARY,9,10,24,16,34);
                 }
-                if ((seed&3)==0 && kind!=SettlementKind.FISHING) placeLandmark(CHAPEL,13,16,19,10,32);
+                if ((seed&3)==0 && kind!=SettlementKind.FISHING && (alpine==AlpineSiting.Profile.NONE||countRole(CHAPEL)==0)) placeLandmark(CHAPEL,13,16,19,10,32);
                 return;
             }
             if (tier==3) {
@@ -650,7 +713,7 @@ final class SettlementPlan {
                     landmark("civic_parliament",PARLIAMENT,47,75);
             } else {
                 if ((seed&1)==0) landmark("civic_town_hall",GUILDHALL,17,40);
-                else placeLandmark(CHAPEL,13,16,20,12,39);
+                else if(alpine==AlpineSiting.Profile.NONE||countRole(CHAPEL)==0) placeLandmark(CHAPEL,13,16,20,12,39);
             }
             if (!landmark("place_covered_market",MARKET,21,tier==3?62:42) && civic==0)
                 placeLandmark(MARKET,13,11,24,12,43);
@@ -1105,6 +1168,7 @@ final class SettlementPlan {
             return -1;
         }
         boolean commissionSite(BlueprintCatalog.Blueprint bp,int want,Node n,Map<String,Integer> used){
+            if(AlpineSiting.author(bp.id))return alpineCommission(bp,want,n,used);
             int copies=used.getOrDefault(bp.id,0);
             if(bp.supplementaryCoastalHouse()&&(palette==Palette.COAST||palette==Palette.ATLANTIC)) {
                 if(tier<2 || want==FISHERY || want==WAREHOUSE)return false;
@@ -1140,21 +1204,22 @@ final class SettlementPlan {
             long local=mix(seed^key(n.u,n.v)^side^lot.role);
             for(var bp:pool){
                 // This was approved as one working waterfront, not a row of inland houses.
-                if(!commissionSite(bp,lot.role,n,used))continue;
                 int role=offerRole(bp,lot.role,house,n);if(role<0)continue;
+                if(!commissionSite(bp,AlpineSiting.author(bp.id)?role:lot.role,n,used))continue;
                 // Don't repurpose the first indispensable bank-side fishing
                 // works as inland housing when no approved fishery is regionally available.
                 if(lot.role==FISHERY&&kind==SettlementKind.FISHING&&countRole(FISHERY)==0&&role!=FISHERY)continue;
                 int repeat=used.getOrDefault(bp.id,0);
-                if(house && !curatedDistrict && repeat>=(tier>=2?4:2))continue;
+                if(house && !curatedDistrict && !AlpineSiting.author(bp.id) && repeat>=(tier>=2?4:2))continue;
                 // Two unrelated cottages can't turn a market into forty copies of a
                 // well-liked weaver. A declined lot can be retried elsewhere on the street.
-                if(house && curatedDistrict && repeat>=2 && repeat*2>=homes+2)continue;
+                if(house && curatedDistrict && !AlpineSiting.author(bp.id) && repeat>=2 && repeat*2>=homes+2)continue;
                 if(tier<=1 && bp.id.equals("v07_16_weavers_jettied_close") && repeat>=1)continue;
                 // An "edge" permission means the edge, not the inner marketplace.
                 if(tier>=2 && isInner(n) && !Arrays.asList(bp.contexts).contains(context()))continue;
                 int score=repeat*13+(role==lot.role?0:8)
                     +Math.abs(bp.w-lot.w)+Math.abs(bp.d-lot.d)/2;
+                if(AlpineSiting.author(bp.id))score-=75;
                 if(raw==bp && repeat<2)score-=3;
                 // No adjacent clones when other footprints work. Physical fit
                 // and door grade are still tested individually on the actual site.
@@ -1186,7 +1251,9 @@ final class SettlementPlan {
             Cell junction=roadAt(n.u,n.v);
             if(junction==null||junction.style>=TerrainWorks.BRIDGE)return false;
             BlueprintCatalog.Blueprint bp=BlueprintCatalog.byId(lot.blueprint);
-            boolean canTight=bp!=null&&(isInner(n)||pairing)&&tier>=2&&(bp.w<=11||!conservative&&city()&&bp.w<=27);
+            boolean author=AlpineSiting.author(lot.blueprint);
+            if(author&&(bp==null||!alpineCommission(bp,lot.role,n,reviewedUsage())))return false;
+            boolean canTight=bp!=null&&!author&&(isInner(n)||pairing)&&tier>=2&&(bp.w<=11||!conservative&&city()&&bp.w<=27);
             boolean tight=canTight&&extension==0;
             int dist=distance(n);
             int setback=!conservative && city() && dist>=74?Math.floorMod(mix(seed^key(n.u/12,n.v/12)),3):0;
@@ -1202,7 +1269,10 @@ final class SettlementPlan {
             for(var other:buildings){
                 var ob=other.getBoundingBox();
                 if(ob.intersects(xa,za,xb,zb))return false;
-                if(bp!=null && bp.approved() && bp.id.equals(other.blueprint) && Math.hypot(fx-other.x,fz-other.z)<(tier<=1?32:17))return false;
+                if(bp!=null && bp.approved() && bp.id.equals(other.blueprint) && Math.hypot(fx-other.x,fz-other.z)<(author?(tier<=1?25:22):(tier<=1?32:17)))return false;
+                // The authored site retains its garden/view corridor, even
+                // on a neighbouring bend where generic plots can sit tightly.
+                if((author||AlpineSiting.author(other.blueprint))&&ob.intersects(xa-2,za-2,xb+2,zb+2))return false;
                 // Enforce actual separation at the fringe even during infill.
                 // A failed sparse lot must not be retried at every other node.
                 if(!pairing && !conservative && city() && dist>68 && (lot.resident || lot.role==BARN || lot.role==STABLE)) {
@@ -1216,7 +1286,7 @@ final class SettlementPlan {
             GradePad base=gradePad(fx,fz,rot,lot.w,lot.d,2,junction.y,1+extension,bp);
             if(base==null)return false;
             base=gradePad(fx,fz,rot,lot.w,lot.d,1,junction.y,1+extension,bp);
-            if(base==null)return false;
+            if(base==null || author&&!authorGrade(bp,fx,fz,rot,base.y))return false;
             long pseed=mix(seed^key(fx,fz)^lot.role);
             var piece=bp==null?SettlementPiece.gradedBuilding(lot.role,palette,fx,base.y,fz,lot.w,lot.d,rot,pseed,lot.resident,base.skirt):SettlementPiece.blueprintBuilding(lot.role,palette,fx,base.y,fz,lot.w,lot.d,rot,pseed,lot.resident,base.skirt,bp.id);
             if(collides(piece))return false;
@@ -2079,6 +2149,7 @@ final class SettlementPlan {
                     return Optional.empty();
                 }
             }
+            if(alpine!=AlpineSiting.Profile.NONE&&tier>=1)alpineLandmarks();
             farmland();
             if (!fortified()) trimUnusedTips();
             if(!connected())return Optional.empty();
@@ -2140,7 +2211,7 @@ final class SettlementPlan {
     private static Optional<Result> chooseFresh(SiteTerrain terrain,int x,int z,int tier,int axis,Map<Long,Surface> heights,Palette palette,long seed,int shore,long townIdentity){
         var modern=new Planner(terrain,x,z,tier,axis,heights,palette,seed,shore,false);
         var kind=SettlementKind.choose(tier,mix(townIdentity^0x9c5a052dL),shore!=0,palette);
-        modern.kind=kind;
+        modern.kind=kind;modern.regionalIdentity=townIdentity;
         var best=modern.build();
         // If the graded ward plan passes its full civic, residence, coverage
         // and connectivity checks, extra lots are not a reason to replace it
@@ -2153,7 +2224,7 @@ final class SettlementPlan {
         // changing its identity, the underlying terrain, or any persisted seed.
         if(tier==3 && kind!=SettlementKind.FORTRESS){
             var shifted=new Planner(terrain,x,z,tier,axis,heights,palette,seed,shore,false);
-            shifted.kind=kind;shifted.layoutSalt=15L;
+            shifted.kind=kind;shifted.regionalIdentity=townIdentity;shifted.layoutSalt=15L;
             var alternate=shifted.build();
             if(alternate.isPresent()){
                 double g=coreGradient(alternate.get(),terrain);
@@ -2162,7 +2233,7 @@ final class SettlementPlan {
             }
         }
         var priorPlanner=new Planner(terrain,x,z,tier,axis,heights,palette,seed,shore,false);
-        priorPlanner.kind=kind;priorPlanner.conservative=true;priorPlanner.upgradedConservative=true;
+        priorPlanner.kind=kind;priorPlanner.regionalIdentity=townIdentity;priorPlanner.conservative=true;priorPlanner.upgradedConservative=true;
         var prior=priorPlanner.build();
         return prior.isPresent()&&(!best.isPresent()||coreGradient(prior.get(),terrain)>gradient)?prior:best;
     }
@@ -2221,7 +2292,13 @@ final class SettlementPlan {
         // principal street if a coherent lateral water frontage is present.
         if(shoreX!=0)scoreX-=18;if(shoreZ!=0)scoreZ-=18;
         int axis=Math.abs(scoreX-scoreZ)<=5?((int)seed&1):scoreX<=scoreZ?0:1;
+        AlpineSiting.Terrain survey=new AlpineSiting.Terrain(){
+            public int ground(int wx,int wz){return surface(ctx,heights,wx,wz).ground;}
+            public int top(int wx,int wz){return surface(ctx,heights,wx,wz).top;}
+        };
+        var alpine=AlpineSiting.inspect(survey,x,z,tier,id,ctx.chunkGenerator().getSeaLevel());
         SiteTerrain terrain=new SiteTerrain(){
+            public AlpineSiting.Profile alpine(){return alpine;}
             public Surface column(int wx,int wz){return surface(ctx,heights,wx,wz);}
             public boolean marine(int wx,int y,int wz){return ctx.biomeResolver().getNoiseBiome(QuartPos.fromBlock(wx),QuartPos.fromBlock(y),QuartPos.fromBlock(wz)).is(net.minecraft.tags.BiomeTags.IS_OCEAN);}
             public int maxY(){return ctx.heightAccessor().getMaxY();}
