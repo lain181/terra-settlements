@@ -1,0 +1,16 @@
+CREDIT: LostInMC, Medieval Castle and Village, Minecraft Java Edition 1.19.3.
+Project / author's statement of permission:
+https://www.planetminecraft.com/project/medieval-castle-and-village-free-map-download/
+Author's original download post:
+https://www.patreon.com/posts/medieval-castle-128063245
+https://www.patreon.com/file?h=128063245&m=461656907
+
+LostInMC permits use, experimentation and modification of the world and its buildings
+in other projects without asking, including commercial projects. The builder requests attribution
+where builds are used publicly; attribute the builder, and retain this notice and the original links.
+This is the author's specific permission, not an assertion that the entire map is MIT or CC0.
+The two house shells, their interiors, block placement, and material selections are by LostInMC.
+Source cut selection, coordinates, modern block-state migration, terrain-independent foundations,
+mod-compatible access/workstations, and blueprint packaging are by Terra Settlements contributors.
+No entire world save, command data, inventory, entity, player data, or vanilla texture is included.
+The Terra Settlements code license does not relicense these third-party building designs.

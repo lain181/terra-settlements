@@ -1,0 +1,116 @@
+{
+  "credited_map_sha256": "2cdea04759312be7910fd0081b53302a693391597c891c37786eec12cc9869df",
+  "pieces": [
+    {
+      "id": "v17_map_windmill",
+      "blueprint_sha256": "d496bebc23e28eb89a5f19996b74bd693f647e9d0b963c76db2eb80210a464e6",
+      "source_inclusive_xyz_box": [
+        182,
+        6,
+        32,
+        199,
+        31,
+        50
+      ],
+      "road_anchor_xyz": [
+        191,
+        6,
+        32
+      ],
+      "quarter_turns": 0,
+      "exact_native_door_xyz": [
+        191,
+        10,
+        39
+      ],
+      "original_same_position_visible_states": 1092,
+      "source_and_final_same_after_version_and_ground_adaptation": 1425,
+      "final_blocks": 1444,
+      "footprint_width_depth": [
+        17,
+        21
+      ],
+      "runtime_descriptor_width_depth_height": [
+        17,
+        19,
+        26
+      ],
+      "floor_mask": 166,
+      "changes": {
+        "natural ground inside the structural footprint replaced with footing": 315,
+        "three-dimensional source decorative vertical half-block replaced by vanilla stone wall": 3,
+        "stock footing": 13,
+        "road interface": 6
+      },
+      "verified_role_blocks": {
+        "hay_block": 18,
+        "barrel": 16,
+        "chest": 4,
+        "furnace": 1,
+        "smoker": 1,
+        "crafting_table": 1,
+        "ladder": 4
+      },
+      "full_sails": {
+        "oak_trapdoor": 52,
+        "oak_fence": 32,
+        "acacia_wood_hub": 1
+      }
+    },
+    {
+      "id": "v17_map_quay_chart_hall",
+      "blueprint_sha256": "167c7bca58feb3be6c470625ea9222596236a1a20173f4e2dbc4ea370e1036f9",
+      "source_inclusive_xyz_box": [
+        200,
+        4,
+        98,
+        218,
+        24,
+        113
+      ],
+      "road_anchor_xyz": [
+        211,
+        4,
+        112
+      ],
+      "quarter_turns": 2,
+      "exact_native_door_xyz": [
+        207,
+        5,
+        101
+      ],
+      "original_same_position_visible_states": 1026,
+      "source_and_final_same_after_version_and_ground_adaptation": 1047,
+      "final_blocks": 1093,
+      "footprint_width_depth": [
+        17,
+        17
+      ],
+      "runtime_descriptor_width_depth_height": [
+        19,
+        15,
+        21
+      ],
+      "floor_mask": 227,
+      "changes": {
+        "natural ground inside the structural footprint replaced with footing": 1,
+        "three-dimensional source decorative vertical half-block replaced by vanilla stone wall": 2,
+        "support inside loading deck": 8,
+        "short dock approach": 3,
+        "one stray neighboring crop removed": 1,
+        "grouped stock raised intact onto the boardwalk": 24
+      },
+      "verified_role_blocks": {
+        "cartography_table": 2,
+        "bell": 1,
+        "hay_block": 18,
+        "barrel": 47,
+        "chest": 9,
+        "furnace": 1,
+        "crafting_table": 2,
+        "ladder": 11
+      },
+      "full_sails": null
+    }
+  ]
+}

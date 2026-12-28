@@ -1,0 +1,40 @@
+{
+  "archive_sha256": "6579debdb36136a0c370c48a261c41452b7cb18cdf4fab68d11d07b452dc3d14",
+  "pieces": [
+    {
+      "id": "v17_rural_hearth_croft",
+      "source_entrance_floor_xyz": [
+        545,
+        64,
+        -312
+      ],
+      "source_quarter_turns_clockwise": 1,
+      "final_blocks": 407,
+      "unchanged_map_block_states_relative_to_rotation_and_data_version": 392,
+      "direct_source_states_before_adaptation": 400,
+      "beds": 2,
+      "functional_blocks": [
+        "crafting_table",
+        "furnace",
+        "smoker"
+      ]
+    },
+    {
+      "id": "v17_rural_village_forge",
+      "source_entrance_floor_xyz": [
+        575,
+        62,
+        -280
+      ],
+      "source_quarter_turns_clockwise": 1,
+      "final_blocks": 721,
+      "unchanged_map_block_states_relative_to_rotation_and_data_version": 681,
+      "direct_source_states_before_adaptation": 710,
+      "beds": 2,
+      "functional_blocks": [
+        "blast_furnace",
+        "stonecutter"
+      ]
+    }
+  ]
+}

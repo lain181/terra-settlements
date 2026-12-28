@@ -1,0 +1,19 @@
+CREDIT: LostInMC, Abandoned Village Returned to Glory
+Owner's YouTube channel: https://www.youtube.com/@lostinminecraft_
+Original transformation / public video: https://www.youtube.com/watch?v=VnuBfgT2F3Q
+Builder's release post and terms: https://www.patreon.com/posts/135922052
+Builder's own download (not redistributed in Terra Settlements):
+https://www.patreon.com/file?h=135922052&m=512170104
+Source Litematica SHA-256: 2cdea04759312be7910fd0081b53302a693391597c891c37786eec12cc9869df
+
+The author's project-specific permission allows incorporating individual buildings
+into other projects, with a link back to the channel for public use. It is not
+a blanket relicensing of the village or a release under the Terra code license.
+Keep the author credit and link with copies of these adapted building assets.
+The full map is not packaged or republished, and no association is implied.
+
+Terra Settlements adaptations: two individual inhabited buildings, an actual fletcher
+with its original two fletching tables, and a single-room street house with a front
+porch. Lot selection, terrain-independent footings, player-scale entrance details,
+workstation siting, a usable staircase and current block-state conversion are adaptations.
+The original architecture, building details, materials and interiors are LostInMC's.

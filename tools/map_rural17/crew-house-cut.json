@@ -1,0 +1,44 @@
+{
+  "id": "v17_rural_workmens_gallery",
+  "archive_sha256": "2cdea04759312be7910fd0081b53302a693391597c891c37786eec12cc9869df",
+  "source_inclusive_litematica_indices_xyz": [
+    162,
+    4,
+    119,
+    176,
+    15,
+    128
+  ],
+  "entrance_xyz": [
+    163,
+    5,
+    125
+  ],
+  "quarter_turns_clockwise": 1,
+  "unchanged_after_rotation_and_door_normalization": 556,
+  "final_blocks": 594,
+  "original_vertical_slab_to_vanilla_upright_trapdoor": [
+    [
+      1,
+      1,
+      8,
+      "oak_trapdoor"
+    ],
+    [
+      1,
+      1,
+      10,
+      "oak_trapdoor"
+    ]
+  ],
+  "source_region_position": {
+    "x": 0,
+    "y": 0,
+    "z": 236
+  },
+  "source_region_size": {
+    "x": 237,
+    "y": 34,
+    "z": -237
+  }
+}

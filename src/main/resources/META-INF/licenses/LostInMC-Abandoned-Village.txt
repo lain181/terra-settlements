@@ -1,0 +1,29 @@
+Source attribution for the individual builds in Terra Settlements
+Author: LostInMC (schematic metadata: Lurzari). All rights in the original build
+remain with their creator, not Terra Settlements. Source map and video:
+  https://www.patreon.com/LostInMC/posts/abandoned-to-135922052
+  https://www.youtube.com/watch?v=VnuBfgT2F3Q
+  Creator channel (attribution requested by creator):
+  https://www.youtube.com/channel/UCHg4hrFx6US6yRCp7_1L2DQ/
+Author attachment: https://www.patreon.com/file?h=135922052&m=512170104
+SHA-256 of attachment: 2cdea04759312be7910fd0081b53302a693391597c891c37786eec12cc9869df
+
+The creator's public terms on the source post allow the buildings to be used in
+other public or private projects with credit and a link to the creator's
+YouTube channel. Do not claim authorship. Those terms apply to these building
+cuts; this is not an MIT or Creative Commons release of their world or work.
+The complete map and source Litematica are not bundled. Only the credited
+individual structures are incorporated as parts of this larger mod.
+
+v17_map_windmill: source windmill, four hand-built sails, shaft and annex.
+v17_map_quay_chart_hall: source port structure with a loading deck, two
+cartographer tables, an attached lodging wing, a stock of 47 empty
+barrels, and signal tower. Roles names are adaptation labels. 
+Changes for generated terrain: crop unrelated scenery/boardwalk, anchor to
+native doors and loading bay, harden earth footing, finish small approach; goods raised intact onto the approach boardwalk rather than embedded in the generated soil. The mill includes both original stairs.
+Original entity, sign-text, inventory and player NBT excluded; all source
+containers empty. Nonvanilla stone vertical half-blocks replaced with
+vanilla walls. Chains use the new vanilla identifier. Historical beds are
+unoccupied on generation; campfires initially unlit. Original construction
+by LostInMC, not by the mod authors. See source-cuts.json for coordinates,
+reproduction record and final block counts.

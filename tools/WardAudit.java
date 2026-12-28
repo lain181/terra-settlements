@@ -60,7 +60,8 @@ public class WardAudit {
         for(var p:r.pieces()){
             if(p.role==LAMP)lamps++;if(p.role==STREET_TREE)trees++;
             if(p.resident){houses++;if(Math.hypot(p.x-r.x(),p.z-r.z())<=32)inner++;}
-            if(p.blueprint.startsWith("v07_16_"))kit.merge(BlueprintCatalog.byId(p.blueprint).archetype(),1,Integer::sum);
+            var bp=BlueprintCatalog.byId(p.blueprint);
+            if(p.resident&&bp!=null&&bp.approved())kit.merge(bp.archetype(),1,Integer::sum);
         }
         check(lamps>0&&lamps<=19,"street lamp excess/absence "+lamps);
         check(trees>0&&trees<=12,"tree bench excess/absence "+trees);
@@ -75,7 +76,7 @@ public class WardAudit {
     }
     public static void main(String[] args){
         SharedConstants.tryDetectVersion();Bootstrap.bootStrap();
-        check(BlueprintCatalog.byId("v07_16_weavers_jettied_close")!=null,"integrated six-model kit must be on test classpath");
+        check(BlueprintCatalog.byId("v07_16_weavers_jettied_close")!=null,"approved weaver control must be on test classpath");
         var land=fixture(0);
         var witness=testPlanAt(land,4248,6664,3,12345,0,0,Palette.VALLEY).orElseThrow();
         var repeat=testPlanAt(land,4248,6664,3,12345,0,0,Palette.VALLEY).orElseThrow();
