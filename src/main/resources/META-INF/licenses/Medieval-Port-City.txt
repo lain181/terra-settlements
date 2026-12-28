@@ -6,6 +6,7 @@ https://www.curseforge.com/minecraft/worlds/medieval-port-city/files/6117736
 https://www.curseforge.com/minecraft/worlds/medieval-port-city/license
 Source ZIP SHA-256: fa7127b8c1a92ef5d1adbca1f3d166a1674e429696e8f5ab2f96059e967824eb
 Terra Settlements adaptations: harbor smokery, coppersmith cottage, and quayside market row. Isolated, normalized, graded and integrated as new standalone structures. No endorsement implied.
+Version 0.17: a separate inhabited sailmakers’ street on the original waterfront, with the original slope replaced by a functional timber quay. This is not the former quayside market row.
 The CurseForge project links the following MIT license text; its header contains literal placeholders:
 
 The MIT License

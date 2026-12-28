@@ -1,0 +1,15 @@
+CREDIT: LostInMC, Abandoned Village Returned to Glory (Plains village), Java 1.19.3.
+Original creator's YouTube channel: https://www.youtube.com/channel/UCHg4hrFx6US6yRCp7_1L2DQ/
+Author's timelapse: https://www.youtube.com/watch?v=VnuBfgT2F3Q
+Project permission/source:
+https://www.patreon.com/LostInMC/posts/abandoned-to-135922052
+https://www.planetminecraft.com/project/abandoned-village-returned-to-glory-free-world-download/
+Official attachment: https://www.patreon.com/file?h=135922052&m=512170104
+
+The author permits public or private use of individual buildings in other projects
+with credit linking to the creator's YouTube channel; do not claim the buildings as your own.
+The house and its original interiors/architecture are by LostInMC. Terra Settlements:
+selection and isolation from the original Litematica, vanilla block-state migration,
+foundation/access adaptation, integration and placement audits. The map, full Litematica,
+inventories, entity data and unmodified vanilla texture assets are not included. Do not remove
+the original attribution; the project's code license does not relicense third-party architecture.

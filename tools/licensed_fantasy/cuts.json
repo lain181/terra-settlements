@@ -1,0 +1,132 @@
+[
+  {
+    "id": "v17_fantasy_posting_inn",
+    "source_file": 8288858,
+    "rectangles": [
+      [
+        1494,
+        1415,
+        1509,
+        1429
+      ]
+    ],
+    "source_floor": 63,
+    "source_top": 88,
+    "source_origin_xz": [
+      1498,
+      1415
+    ],
+    "clockwise_quarter_turns": 0,
+    "final_blocks": 1823,
+    "retained_source_states": 873,
+    "retained_source_positions": 1338,
+    "source_positions_before_fitting": 1437,
+    "palette": 130,
+    "beds": 5
+  },
+  {
+    "id": "v17_fantasy_forge_court",
+    "source_file": 8288858,
+    "rectangles": [
+      [
+        1550,
+        1360,
+        1568,
+        1373
+      ],
+      [
+        1556,
+        1372,
+        1565,
+        1384
+      ]
+    ],
+    "source_floor": 65,
+    "source_top": 86,
+    "source_origin_xz": [
+      1552,
+      1372
+    ],
+    "clockwise_quarter_turns": 1,
+    "final_blocks": 1780,
+    "retained_source_states": 1128,
+    "retained_source_positions": 1655,
+    "source_positions_before_fitting": 1743,
+    "palette": 128,
+    "beds": 3
+  },
+  {
+    "id": "v17_fantasy_cloth_exchange",
+    "source_file": 8288858,
+    "rectangles": [
+      [
+        1540,
+        1311,
+        1551,
+        1323
+      ],
+      [
+        1550,
+        1313,
+        1558,
+        1321
+      ],
+      [
+        1536,
+        1320,
+        1557,
+        1332
+      ],
+      [
+        1539,
+        1330,
+        1553,
+        1341
+      ]
+    ],
+    "source_floor": 66,
+    "source_top": 90,
+    "source_origin_xz": [
+      1539,
+      1326
+    ],
+    "clockwise_quarter_turns": 1,
+    "final_blocks": 3724,
+    "retained_source_states": 2594,
+    "retained_source_positions": 3566,
+    "source_positions_before_fitting": 3720,
+    "palette": 223,
+    "beds": 1
+  },
+  {
+    "id": "v17_fantasy_bell_chapel",
+    "source_file": 8288858,
+    "rectangles": [
+      [
+        1567,
+        1230,
+        1590,
+        1244
+      ],
+      [
+        1566,
+        1234,
+        1570,
+        1240
+      ]
+    ],
+    "source_floor": 67,
+    "source_top": 106,
+    "source_origin_xz": [
+      1567,
+      1237
+    ],
+    "clockwise_quarter_turns": 1,
+    "final_blocks": 1931,
+    "retained_source_states": 1370,
+    "retained_source_positions": 1849,
+    "source_positions_before_fitting": 1893,
+    "palette": 140,
+    "beds": 0
+  }
+]
