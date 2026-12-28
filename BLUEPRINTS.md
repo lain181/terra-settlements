@@ -1,4 +1,21 @@
-# Terra Settlements 0.13.0
+# Terra Settlements 0.14.0
+
+The JAR reads the 148 committed blueprints. This version only changes resource data and the mod version. It preserves the source and license metadata, including the 36 MIT derivatives. No external reference build files are bundled. New streets are optional study scenes for the exporter.
+
+To reproduce the changes, first unpack the **0.13.0** release into a separate directory. Use Python 3.10+ from the checkout root with assertions enabled. The generator overwrites 82 JSON files. Keep the input directory separate. To check without regenerating, skip the craft.py line.
+
+```sh
+python3 -m zipfile -e /path/to/Terra-Settlements-0.13.0-Fabric-26.3.jar /tmp/terra-base-013
+base=/tmp/terra-base-013/assets/terra_settlements/blueprints
+python3 tools/architecture_v14/craft.py "$base"
+python3 tools/architecture_v14/verify.py "$base"
+python3 tools/architecture_v13/audit.py
+python3 tools/architecture_v14/districts.py /tmp/terra-export-014
+```
+
+The new audit compares metadata, retained beds and work blocks, bounds, connected components, supports and reachable spawn and bedside cells against the baseline. Its two-block walk is an approximation. It does not run game physics or check the live block registry. The 0.13 audit still covers the unchanged 66 buildings. The exporter reads back all 148 individual Sponge v2 files and 11 scenes and checks the block states. The old flat 105/6 fixture has the earlier layout with current catalogue models.
+
+## History 0.13
 
 ## Lot plans and skyline
 
