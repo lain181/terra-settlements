@@ -64,10 +64,16 @@ final class SettlementPiece extends StructurePiece {
         return makeBuilding(role,p,x,y,z,w,d,r,seed,resident,modern(role)&&w>=9&&d>=10,false,modern(role)&&w>=9&&d>=10,null,"");
     }
     static SettlementPiece blueprintBuilding(int role,Palette p,int x,int y,int z,int w,int d,int r,long seed,boolean resident,int[] grade,String blueprint){
-        return makeBuilding(role,p,x,y,z,w,d,r,seed,resident,true,true,true,grade,blueprint);
+        return blueprintBuilding(role,p,x,y,z,w,d,r,seed,resident,grade,blueprint,false);
+    }
+    static SettlementPiece blueprintBuilding(int role,Palette p,int x,int y,int z,int w,int d,int r,long seed,boolean resident,int[] grade,String blueprint,boolean row){
+        return makeBuilding(role,p,x,y,z,w,d,r,seed,resident,true,true,true,grade,blueprint,row);
     }
     private static SettlementPiece makeBuilding(int role,Palette p,int x,int y,int z,int w,int d,int r,long seed,boolean resident,boolean detail,boolean graded,boolean crafted,int[] grade,String blueprint){
-        int edge=w/2+(detail||graded||role==MILL?2:1);
+        return makeBuilding(role,p,x,y,z,w,d,r,seed,resident,detail,graded,crafted,grade,blueprint,false);
+    }
+    private static SettlementPiece makeBuilding(int role,Palette p,int x,int y,int z,int w,int d,int r,long seed,boolean resident,boolean detail,boolean graded,boolean crafted,int[] grade,String blueprint,boolean row){
+        int edge=blueprint.startsWith("harbour_")?w/2:row?w/2+1:w/2+(detail||graded||role==MILL?2:1);
         int start=detail||graded?-3:role==COURTYARD?-3:role==MILL?-3:role==LIGHTHOUSE?-1:-2;
         int end=detail||graded?d+1:role==COURTYARD?3:d;
         int minX=Integer.MAX_VALUE,minZ=minX,maxX=Integer.MIN_VALUE,maxZ=maxX;
@@ -221,6 +227,8 @@ final class SettlementPiece extends StructurePiece {
                 footing(x,y,z,6,p.foundation);
                 int pattern=(int)(hash(x,y,z)&7);
                 BlockState s=style==2?(pattern<2?p.foundation:Blocks.STONE_BRICKS.defaultBlockState()):style==1?(pattern<3?p.foundation:Blocks.GRAVEL.defaultBlockState()):pattern<2?p.foundation:pattern<5?Blocks.PACKED_MUD.defaultBlockState():Blocks.COARSE_DIRT.defaultBlockState();
+                if(p==Palette.WHITEPORT && style<=2)
+                    s=style==2?Blocks.POLISHED_DIORITE.defaultBlockState():pattern<2?p.foundation:Blocks.ANDESITE.defaultBlockState();
                 if(p==Palette.DESERT||p==Palette.BADLANDS)s=pattern<2?p.floor:p.foundation;
                 at(x,y,z,s);
                 for(int j=1;j<=4;j++)at(x,y+j,z,AIR);

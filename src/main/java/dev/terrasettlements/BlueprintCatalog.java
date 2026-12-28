@@ -23,7 +23,7 @@ final class BlueprintCatalog {
     record StateSpec(String Name,Map<String,String> Properties){}
     static final class Blueprint {
         String id,source;int[] roles;String[] families,contexts;int w,d,height;int[] spawn;int[][] floor_mask;StateSpec[] palette;int[] blocks;boolean mirror;
-        transient Set<Long> floor;transient Map<Long,int[]> columns;transient Set<Long> floorPresent,lowOccupancy;transient EnumMap<Palette,BlockState[][]> states;transient int beds;
+        transient Set<Long> floor;transient Map<Long,int[]> columns;transient Set<Long> floorPresent,lowOccupancy;transient EnumMap<Palette,BlockState[][]> states;transient int beds;transient boolean rowSafe;
         boolean floor(int u,int v){return floor.contains(key(u,v));}
         int distanceToFloor(int u,int v){
             if(floor(u,v))return 0;
@@ -54,7 +54,33 @@ final class BlueprintCatalog {
         boolean original(){return source.toLowerCase(Locale.ROOT).startsWith("original");}
         boolean architecture07(){return id.startsWith("v07_")&&original();}
         String archetype(){return id.endsWith("_mirrored")?id.substring(0,id.length()-9):id;}
+        boolean terraceHouse(){return id.startsWith("harbour_");}
+        // Keep fittings, axes, stair shape, slab half and block entity types.
+        // Purpose-built terraces already carry the full port palette.
+        private String portMaterial(String name){
+            if(terraceHouse())return name;
+            String material=name.substring(name.indexOf(':')+1);
+            return "minecraft:"+switch(material){
+                case "brick_stairs","mud_brick_stairs","dark_oak_stairs","acacia_stairs",
+                     "smooth_sandstone_stairs","sandstone_stairs" -> "deepslate_tile_stairs";
+                case "brick_slab","mud_brick_slab","dark_oak_slab","acacia_slab",
+                     "smooth_sandstone_slab","sandstone_slab" -> "deepslate_tile_slab";
+                case "red_terracotta","orange_terracotta","white_terracotta","terracotta",
+                     "yellow_terracotta","smooth_sandstone","calcite","red_sandstone","mud_bricks" -> "calcite";
+                case "bricks","cut_sandstone","sandstone","light_gray_terracotta",
+                     "smooth_red_sandstone","cut_red_sandstone" -> "polished_diorite";
+                case "mossy_cobblestone","cobblestone" -> "stone_bricks";
+                case "acacia_planks","birch_planks","oak_planks","mangrove_planks","jungle_planks" -> "spruce_planks";
+                case "acacia_log","oak_log","stripped_acacia_log","stripped_oak_log" -> "stripped_spruce_log";
+                case "acacia_wood","stripped_acacia_wood","oak_wood" -> "stripped_spruce_wood";
+                case "acacia_fence","oak_fence" -> "spruce_fence";
+                case "oak_door","acacia_door","jungle_door" -> "spruce_door";
+                case "oak_trapdoor","acacia_trapdoor" -> "spruce_trapdoor";
+                default -> material;
+            };
+        }
         private String regionalName(String name,Palette target){
+            if(target==Palette.WHITEPORT)return portMaterial(name);
             if(original()||Arrays.asList(families).contains(target.name()))return name;
             String wood=switch(target){
                 case ALPINE,TAIGA,SNOW,HIGHLAND,COAST,ATLANTIC->"spruce";
@@ -105,6 +131,11 @@ final class BlueprintCatalog {
                 if(n.endsWith("_bed")&&palette[idx].Properties()!=null&&"head".equals(palette[idx].Properties().get("part")))beds++;
                 long key=key(u,v);if(h==0)floorPresent.add(key);if(h==1||h==2)lowOccupancy.add(key);int[] range=columns.computeIfAbsent(key,k->new int[]{h,h});range[0]=Math.min(range[0],h);range[1]=Math.max(range[1],h);
             }
+            rowSafe=columns.keySet().stream().allMatch(k->Math.abs((int)(k>>32))<=w/2+1)
+                && floor.stream().allMatch(k->Math.abs((int)(k>>32))<=w/2);
+            if(terraceHouse() && (w!=7 || columns.keySet().stream().anyMatch(k->Math.abs((int)(k>>32))>w/2)
+                    || floor.stream().anyMatch(k->Math.abs((int)(k>>32))>w/2)))
+                throw new IllegalStateException("Terrace exceeds party walls: "+id);
             if(floor.isEmpty()||columns.isEmpty())throw new IllegalStateException("Empty blueprint "+id);
         }
     }
@@ -134,6 +165,17 @@ final class BlueprintCatalog {
         return Collections.unmodifiableMap(all);
     }
     static Blueprint byId(String id){return id==null||id.isEmpty()?null:ALL.get(id);}
+    private static final Map<Integer,List<Blueprint>> ROWS=indexRows();
+    private static Map<Integer,List<Blueprint>> indexRows(){
+        Map<Integer,List<Blueprint>> rows=new HashMap<>();
+        for(var bp:ALL.values())if(bp.terraceHouse())
+            for(int role:bp.roles)rows.computeIfAbsent(role,k->new ArrayList<>()).add(bp);
+        return rows;
+    }
+    static Blueprint rowHouse(int role,long seed){
+        var choices=ROWS.getOrDefault(role,List.of());
+        return choices.isEmpty()?null:choices.get(Math.floorMod(seed,choices.size()));
+    }
     static Collection<Blueprint> all(){return ALL.values();}
     /** Count a full reflected floor plan as the same architectural archetype.
      * Scores still account for physical lot size; novelty cannot force a too

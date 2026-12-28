@@ -21,7 +21,9 @@ enum Palette {
     BIRCH(Blocks.ANDESITE, Blocks.BIRCH_PLANKS, Blocks.STRIPPED_BIRCH_LOG, Blocks.BIRCH_PLANKS, Blocks.SPRUCE_STAIRS, Blocks.SPRUCE_SLAB, Blocks.BIRCH_FENCE, Blocks.BIRCH_DOOR, Blocks.BIRCH_TRAPDOOR, Blocks.SPRUCE_PLANKS, Blocks.BED.white(), Blocks.ANDESITE_WALL),
     CHERRY(Blocks.STONE_BRICKS, Blocks.DYED_TERRACOTTA.white(), Blocks.CHERRY_LOG, Blocks.CHERRY_PLANKS, Blocks.DEEPSLATE_TILE_STAIRS, Blocks.DEEPSLATE_TILE_SLAB, Blocks.CHERRY_FENCE, Blocks.CHERRY_DOOR, Blocks.CHERRY_TRAPDOOR, Blocks.DEEPSLATE_TILES, Blocks.BED.pink(), Blocks.STONE_BRICK_WALL),
     DARKWOOD(Blocks.COBBLED_DEEPSLATE, Blocks.DARK_OAK_PLANKS, Blocks.DARK_OAK_LOG, Blocks.DARK_OAK_PLANKS, Blocks.DEEPSLATE_TILE_STAIRS, Blocks.DEEPSLATE_TILE_SLAB, Blocks.DARK_OAK_FENCE, Blocks.DARK_OAK_DOOR, Blocks.DARK_OAK_TRAPDOOR, Blocks.DEEPSLATE_TILES, Blocks.BED.magenta(), Blocks.COBBLED_DEEPSLATE_WALL),
-    MUSHROOM(Blocks.TUFF, Blocks.DYED_TERRACOTTA.white(), Blocks.STRIPPED_BIRCH_LOG, Blocks.BIRCH_PLANKS, Blocks.RED_NETHER_BRICK_STAIRS, Blocks.RED_NETHER_BRICK_SLAB, Blocks.BIRCH_FENCE, Blocks.BIRCH_DOOR, Blocks.BIRCH_TRAPDOOR, Blocks.RED_NETHER_BRICKS, Blocks.BED.red(), Blocks.TUFF_WALL);
+    MUSHROOM(Blocks.TUFF, Blocks.DYED_TERRACOTTA.white(), Blocks.STRIPPED_BIRCH_LOG, Blocks.BIRCH_PLANKS, Blocks.RED_NETHER_BRICK_STAIRS, Blocks.RED_NETHER_BRICK_SLAB, Blocks.BIRCH_FENCE, Blocks.BIRCH_DOOR, Blocks.BIRCH_TRAPDOOR, Blocks.RED_NETHER_BRICKS, Blocks.BED.red(), Blocks.TUFF_WALL),
+    // Append only: existing saves store the ordinal.
+    WHITEPORT(Blocks.STONE_BRICKS, Blocks.CALCITE, Blocks.STRIPPED_SPRUCE_LOG, Blocks.SPRUCE_PLANKS, Blocks.DEEPSLATE_TILE_STAIRS, Blocks.DEEPSLATE_TILE_SLAB, Blocks.SPRUCE_FENCE, Blocks.SPRUCE_DOOR, Blocks.SPRUCE_TRAPDOOR, Blocks.DEEPSLATE_TILES, Blocks.BED.blue(), Blocks.STONE_BRICK_WALL);
 
     final BlockState foundation,wall,log,floor,stairs,slab,fence,door,shutter,roof,bed,stoneWall;
     Palette(Block foundation,Block wall,Block log,Block floor,Block stairs,Block slab,Block fence,Block door,Block shutter,Block roof,Block bed,Block stoneWall) {

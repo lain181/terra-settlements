@@ -16,7 +16,7 @@ public class BlueprintRuntimeAudit {
   SharedConstants.tryDetectVersion();Bootstrap.bootStrap();CraftAudit.AIR=Blocks.AIR.defaultBlockState();CraftAudit.SOLID=Blocks.STONE.defaultBlockState();
   int count=0,clip=0,door=0,apron=0,bed=0,spawn=0,bad=0;var badIds=new TreeMap<String,Integer>();
   for(var bp:BlueprintCatalog.all()){
-    Palette family=Arrays.stream(Palette.values()).filter(pal->bp.familyPenalty(pal)==0).findFirst().orElse(Palette.VALLEY);
+    Palette family=bp.terraceHouse()?Palette.WHITEPORT:Arrays.stream(Palette.values()).filter(pal->bp.familyPenalty(pal)==0).findFirst().orElse(Palette.VALLEY);
     for(int rot=0;rot<4;rot++){
       var p=SettlementPiece.blueprintBuilding(bp.roles[0],family,15,80,-1,bp.w,bp.d,rot,902413L,false,new int[0],bp.id);
       var a=CraftAudit.construct(p,true);var b=CraftAudit.construct(p,false);

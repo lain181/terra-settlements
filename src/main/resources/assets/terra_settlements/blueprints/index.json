@@ -77,5 +77,14 @@
   "v07_northsea_red_rorbu.json",
   "v07_orkney_harled_crofthouse.json",
   "v07_compact_shop_and_dormer_house.json",
-  "v07_paired_street_houses_merchant_and_tailor.json"
+  "v07_paired_street_houses_merchant_and_tailor.json",
+  "harbour_limehouse.json",
+  "harbour_salt_house.json",
+  "harbour_gable_house.json",
+  "harbour_chandlery.json",
+  "harbour_oven_inn.json",
+  "harbour_smith_and_joiner.json",
+  "harbour_loom_and_kiln.json",
+  "harbour_fishmonger.json",
+  "harbour_bonded_store.json"
 ]

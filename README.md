@@ -1,4 +1,32 @@
-# Terra Settlements 0.7.0
+# Terra Settlements 0.7.4
+
+[Download the Fabric JAR for Minecraft 26.3](https://raw.githubusercontent.com/lain181/terra-settlements/city/white-harbor-074/dist/terra-settlements-0.7.4-mc26.3-fabric.jar) · [SHA-256](dist/SHA256SUMS) · [Compare city plans](docs/white-harbor/Whiteport-plan.png)
+
+This branch is based on 0.7.0. The street design takes inspiration from [White Harbor on WesterosCraft](https://westeroscraft.com/projects/white-harbor). The image below is a simplified block rendering of twelve adjacent buildings in a test plan.
+
+![Twelve buildings along one street](docs/white-harbor/Harbour-Street.png)
+
+New cities use a shared palette of pale masonry, dark steep roofs and stone paving. Nine original seven-block-wide houses, shops and workshops can stand wall to wall along a street. Their entrance aprons remain accessible, with gaps at junctions, changes in grade and larger civic buildings. The smaller settlement tiers keep their own architecture. Existing starts retain their saved layouts and palettes.
+
+City placement samples 25 columns across an 80-block span. At least ten must be dry. The filter uses the height range after trimming the highest and lowest tenth of dry samples. With a range up to seven blocks it keeps every plains, meadow or grassland candidate, 34% of other shoreline candidates and 10% of other inland candidates. At 8–13 blocks it keeps 35% on plains or grassland and 6% elsewhere. Above 13 blocks it keeps 2%. These are deterministic acceptance rates before layout checks. The settlement weights are unchanged, so some regions will see fewer cities overall.
+
+Run `python3 tools/harbour_rows.py --check` to verify the generated assets. Run CitySiteAudit and BlueprintRuntimeAudit on the development classpath. Compare two sets of MorphologyAudit plans using `python3 tools/row_density.py previous/plans current/plans`.
+
+## Street layouts
+
+Towns and cities choose a street layout from local water, relief and the settlement seed. Narrow channels favour a crossing with a second bank street. A broad waterfront favours a quay. High ground with drops on three or more sides favours a hilltop circuit. Slopes favour contour streets. Flatter sites choose between an old town belt, a branching trade route and planned blocks. The earlier planners remain fallbacks for sites where the chosen layout cannot meet the placement checks. Existing saved starts and rural plans keep their previous geometry.
+
+## Layout checks
+
+Build with `bash tools/build.sh` using JDK 25 and the Minecraft 26.3 Fabric development classpath. Compile tools/PlannerAudit.java, tools/MorphologyAudit.java and tools/StreetFormAudit.java together against the build output and that classpath. Include src/main/resources in the runtime classpath. Run dev.terrasettlements.StreetFormAudit with a destination directory to produce 30 city plans. The audit checks form coverage, docks, river crossings, repeated generation, grades, routing and plot bounds. The diagnostic form is reported in test JSON and is not required in saved games.
+
+## Earlier changes
+
+Cities and market towns now sample elevation and water on both sides of candidate streets. On flat land, long straight frontages form blocks. On hills, the planner follows contours in short sections and places connecting streets across the slope. Narrower side clearances apply only where the complete building fits. If the terrain pass fails, the planner retries 0.7.1 before earlier layouts. Existing saved pieces retain their bounds.
+
+Run tools/district_audit.py with the 0.7.1 and current MorphologyAudit output directories. PlannerAudit also checks that blueprint blocks and grading stay within the saved lot.
+
+Cities and market towns prioritize distinct residential, craft and trade streets, a paved market forecourt, and waterfront businesses.
 
 Adds 27 hand-authored architectural archetypes across Alpine/forest,
 Scottish/Atlantic/coastal, and urban settings. New placements prioritize

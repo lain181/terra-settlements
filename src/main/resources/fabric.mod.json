@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "terra_settlements",
-  "version": "0.7.0",
+  "version": "0.7.4",
   "name": "Terra Settlements",
   "description": "Terrain-adaptive villages, market towns and cities with functional urban districts. Standalone and compatible with Terra Alpina.",
   "environment": "*",

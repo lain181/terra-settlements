@@ -6,6 +6,14 @@ import net.minecraft.server.Bootstrap;
 /** Pure planner geometry assertions; no world mutations. */
 public class PlannerAudit {
     static long key(int x,int z){return ((long)x<<32)^(z&0xffffffffL);}
+    static void checkBounds(SettlementPiece p,int[] cells){
+        for(int i=0;i<cells.length;i+=4){
+            int u=cells[i],v=cells[i+2];
+            int x=p.x+SettlementPlan.rx(u,v,p.r),z=p.z+SettlementPlan.rz(u,v,p.r);
+            if(!p.getBoundingBox().isInside(new net.minecraft.core.BlockPos(x,p.y,z)))
+                throw new AssertionError("blueprint clipped: "+p.blueprint+" at "+u+","+v);
+        }
+    }
     static void audit(String name,SettlementPlan.Result r,int tier,SettlementPlan.SiteTerrain terrain){
         var roads=new HashMap<Long,Integer>();var fields=new HashSet<Long>();int bridge=0;var houses=new ArrayList<SettlementPiece>();int civic=0,homes=0,inner=0;var uses=new HashMap<Integer,Integer>();
         for(var p:r.pieces()){
@@ -44,6 +52,15 @@ public class PlannerAudit {
                 long k=key(p.x+SettlementPlan.rx(0,-1,p.r),p.z+SettlementPlan.rz(0,-1,p.r));
                 if(!seen.contains(k)||Math.abs(roads.get(k)-p.y)>1)throw new AssertionError("unlinked house "+p.role);
                 door++;outer=Math.max(outer,Math.max(Math.abs(p.x-r.x()),Math.abs(p.z-r.z())));
+            }
+            if(!p.blueprint.isEmpty()){
+                checkBounds(p,BlueprintCatalog.byId(p.blueprint).blocks);
+                for(int idx=0;idx<p.grade.length;idx+=4){
+                    int u=p.grade[idx],v=p.grade[idx+1];
+                    int x=p.x+SettlementPlan.rx(u,v,p.r),z=p.z+SettlementPlan.rz(u,v,p.r);
+                    if(!p.getBoundingBox().isInside(new net.minecraft.core.BlockPos(x,p.y,z)))
+                        throw new AssertionError("grade outside plot: "+p.blueprint);
+                }
             }
             for(int j=i+1;j<houses.size();j++){
                 var b=p.getBoundingBox();var t=houses.get(j).getBoundingBox();
