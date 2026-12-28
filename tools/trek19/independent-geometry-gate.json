@@ -1,0 +1,126 @@
+{
+  "gate": "SOURCE_GEOMETRY_ONLY",
+  "old_v18_custom_assets": "OWNER_REJECTED_DO_NOT_SHIP",
+  "selection_context": "owner approved source sheets, not native world or third-party licenses",
+  "scope": "All visible authoritative source cells, resolved jigsaw markers, and original orientation properties independently matched; not proof of terrain placement, decoration entities, loot or every newly added property.",
+  "input_archive_sha512": "b26d81168e2d2dcee46bf7662a37515732e3c09be74a0dfcc87ea3c7e3690d56ae3221081019453e83ceb9599f9878d53b0956da72fbe61b798b75f304adfa16",
+  "sources": {
+    "version": "https://modrinth.com/datapack/trek/version/LvAOPa1r",
+    "mit": "https://github.com/hotsu0p/Trek/blob/main/license",
+    "third_party_credits": "https://www.curseforge.com/minecraft/mc-mods/trek-mod"
+  },
+  "license_statement": "Copyright 2024 hotsuop on original Trek material only. Credits specify modified Villages Revamped, qraftyfied and selected Enders Host materials. Preserve notice; separately document basis per selected source. Never credit third-party mirrors as original creators.",
+  "source_cells_total": 22164,
+  "verified": {
+    "v19_trek_church": {
+      "asset_sha256": "7aba14424d11831ed458e1f81c493fad765e0d6167b31a23f4433ea0e1ea4291",
+      "source_sha256": "ef0d0665a06f8e0289abf5e5d04431fdcdd1ae62af38a599765e7f5f5a37f64a",
+      "occupied_cells": 1675,
+      "cw_quarters": 3,
+      "T(0,0,0)": [
+        -6,
+        0,
+        20
+      ],
+      "n_added": 0,
+      "n_removed": 0,
+      "n_material_changes": 0,
+      "n_legacy_property_changes": 0
+    },
+    "v19_trek_explorer_cabin": {
+      "asset_sha256": "ec15e7989d455ba8ebbd258ef181e96071209a12a130e7bd568232c6d1ebb060",
+      "source_sha256": "1e256db0cdbd132b667fa099b7c9fb11e0516ae7fa24b34468689de00d38fee4",
+      "occupied_cells": 3244,
+      "cw_quarters": 2,
+      "T(0,0,0)": [
+        15,
+        0,
+        27
+      ],
+      "n_added": 0,
+      "n_removed": 0,
+      "n_material_changes": 0,
+      "n_legacy_property_changes": 0
+    },
+    "v19_trek_plains_cottage": {
+      "asset_sha256": "f82078aeddd7cc65bec53a5e8fe211b9527d1a136e15c26dc1f0b2da0deadd3d",
+      "source_sha256": "76202b6cea9839c243bbbbb5039e4e7100cd8df0590cd9ee7366b8620f8f67c5",
+      "occupied_cells": 5497,
+      "cw_quarters": 0,
+      "T(0,0,0)": [
+        -18,
+        -1,
+        0
+      ],
+      "n_added": 0,
+      "n_removed": 0,
+      "n_material_changes": 0,
+      "n_legacy_property_changes": 0
+    },
+    "v19_trek_snow_cottage": {
+      "asset_sha256": "c68559a77c93d58252cbbf1e205ba417068424abcfbcf06f2ac53e3b4bdf096d",
+      "source_sha256": "d17219342a6eec6151d5c5027fb5b97302f69bf63679f1cca1ace861b95536c4",
+      "occupied_cells": 633,
+      "cw_quarters": 2,
+      "T(0,0,0)": [
+        4,
+        0,
+        12
+      ],
+      "n_added": 0,
+      "n_removed": 0,
+      "n_material_changes": 0,
+      "n_legacy_property_changes": 0
+    },
+    "v19_trek_spruce_cottage": {
+      "asset_sha256": "861ca398df784354f813648a573605fcbaf82fc30c7addc601eccfb7fa678e5b",
+      "source_sha256": "2e2d9e0f0fad61929b4a5fa795fde21c9074012bfc7a298a9e3c06977c971178",
+      "occupied_cells": 579,
+      "cw_quarters": 1,
+      "T(0,0,0)": [
+        5,
+        0,
+        1
+      ],
+      "n_added": 0,
+      "n_removed": 0,
+      "n_material_changes": 0,
+      "n_legacy_property_changes": 0
+    },
+    "v19_trek_wooden_manor": {
+      "asset_sha256": "03e8b18880218a5d1d70c72c7ef8413caccddfc01ce9b9206906311cbc1828d2",
+      "source_sha256": "e79c6ff2da3137d9c3253eeac27283936a846baea2b5946d59649a461c6d4cdc",
+      "occupied_cells": 10536,
+      "cw_quarters": 2,
+      "T(0,0,0)": [
+        14,
+        0,
+        46
+      ],
+      "n_added": 0,
+      "n_removed": 0,
+      "n_material_changes": 0,
+      "n_legacy_property_changes": 0
+    }
+  },
+  "rendered_secondary_differences": [
+    "wooden_manor: two authored armor stands and their armor omitted",
+    "plains_cottage: one tiny sign text a omitted, all five source banners plain",
+    "church: writable book on lectern not transferred",
+    "original inventories and loot, entity hooks and miscellaneous tile state not copied"
+  ],
+  "independent_evidence": {
+    "positives": {
+      "snow": "626/632 material+position identical to first release (B0.1)",
+      "spruce": "572/578",
+      "plains": "5361/5492"
+    },
+    "negative_only": "Within current known upstream corpora no third-party template shared at least five distinct complex (3×3×3) neighborhoods with any of the six; cannot prove authorship by absence.",
+    "foreign_file_counts": {
+      "qraftyfied.zip": 281,
+      "villages-revamped.zip": 344,
+      "trek.zip": 125
+    }
+  },
+  "does_not_grant_native_or_release": true
+}

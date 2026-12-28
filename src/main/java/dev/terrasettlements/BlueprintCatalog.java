@@ -35,6 +35,8 @@ final class BlueprintCatalog {
             return 3;
         }
         int familyPenalty(Palette p){
+            // Author assets are explicit terrain-ward offers, never generic legacy/fallback choices.
+            if(id.startsWith("v19_trek_"))return 1000;
             if(exactFamily(p))return 0;
             // Imported MIT harbor vernacular is region-specific, not a temperate fallback.
             if(id.startsWith("v16_mit_port_")||id.startsWith("v17_")||id.startsWith("v07_17_"))return 1000;
@@ -109,7 +111,9 @@ final class BlueprintCatalog {
             m.spawn=spawn==null?null:new int[]{-spawn[0],spawn[1],spawn[2]};m.validate();return m;
         }
         private void validate(){
-            if(id==null||!id.matches("[a-z0-9_]+")||source==null||roles==null||families==null||w<5||w>35||(w&1)==0||d<5||d>38||height>50||height<3||palette==null||blocks==null||blocks.length%4!=0||floor_mask==null)throw new IllegalStateException("Invalid blueprint descriptor "+id);
+            int maxW="v19_trek_plains_cottage".equals(id)?37:35;
+            int maxD="v19_trek_plains_cottage".equals(id)?44:"v19_trek_wooden_manor".equals(id)?48:38;
+            if(id==null||!id.matches("[a-z0-9_]+")||source==null||roles==null||families==null||w<5||w>maxW||(w&1)==0||d<5||d>maxD||height>50||height<3||palette==null||blocks==null||blocks.length%4!=0||floor_mask==null)throw new IllegalStateException("Invalid blueprint descriptor "+id);
             floor=new LinkedHashSet<>();columns=new LinkedHashMap<>();floorPresent=new HashSet<>();lowOccupancy=new HashSet<>();beds=0;
             for(int[] f:floor_mask){if(f.length!=2||Math.abs(f[0])>w/2+2||f[1]<-3||f[1]>d+1)throw new IllegalStateException("Bad floor mask "+id);floor.add(key(f[0],f[1]));}
             Set<String> occupied=new HashSet<>();

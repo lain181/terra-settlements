@@ -1,3 +1,9 @@
+# Author-map architecture 0.19.0
+
+The new catalogue admits exactly six source-map Trek candidates by independently checked digest, with unchanged old assets and gate entries. See [exact source paths, MIT attribution, rigid native-state transformation and tests](tools/trek19/README.md). Runtime selection is a distinct terrain-profile gate, not generic or legacy fallback. [Native results](docs/0.19-native-check.md).
+
+---
+
 # Terra Settlements 0.15.0
 
 Seven new layouts occupy existing lots 22, 23, 26, 33, 34, 35 and 109. Their IDs, families, roles, sizes, spawn coordinates and legacy source information are preserved. The six Mint entries retain their attribution and MIT notice. The gallery links are references only. No external build files are imported.

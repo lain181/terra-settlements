@@ -27,9 +27,12 @@ final class ArchitectureReview {
         return Map.copyOf(hashes);
     }
     static boolean approved(String archetype){return HASHES.containsKey(archetype);}
-    static boolean reviewedCollection(String id){return id.startsWith("v07_16_")||id.startsWith("v16_mit_port_")||id.startsWith("v17_")||id.startsWith("v07_17_");}
+    static boolean reviewedCollection(String id){return id.startsWith("v07_16_")||id.startsWith("v16_mit_port_")||id.startsWith("v17_")||id.startsWith("v07_17_")||id.startsWith("v19_trek_");}
     static void validate(String id,byte[] json){
-        String expected=HASHES.get(id);if(expected==null)return;
+        String expected=HASHES.get(id);if(expected==null){
+            if(id.startsWith("v19_trek_"))throw new IllegalStateException("Unapproved author geometry: "+id);
+            return;
+        }
         try {
             String actual=HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(json));
             if(!actual.equals(expected))throw new IllegalStateException("Architecture changed since visual sign-off: "+id);

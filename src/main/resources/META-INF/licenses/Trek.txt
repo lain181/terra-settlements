@@ -1,0 +1,23 @@
+Copyright 2024 hotsuop
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+----- Terra Settlements third-party attribution; this is not part of the MIT text above -----
+
+Six original Trek structure templates: snow_cottage, spruce_cottage,
+explorer_cabin, plains_cottage, wooden_manor, church. Copyright 2024 hotsuop.
+Builder/author: hotsuop (Hotsu0p); main Trek developer: Hugger.
+Original project and credits: https://modrinth.com/datapack/trek and
+https://trek-2.gitbook.io/trek
+Publisher's license: https://github.com/hotsu0p/Trek/blob/main/license
+Exact release used: https://modrinth.com/datapack/trek/version/LvAOPa1r
+Native catalogue conversion/placement for Terra Settlements: rigid rotation and
+translation of block coordinates, Mojang blockstate upgrade, author-specified
+jigsaw final states; no author-placed entities, external functions, loot, or
+arbitrary block entity NBT. Original building geometry, grounds and porches not
+remodeled. This notice applies to these six assets, not all third-party content
+in the wider Trek project.
