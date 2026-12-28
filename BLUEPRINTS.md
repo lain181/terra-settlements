@@ -1,4 +1,21 @@
-# Terra Settlements 0.12.0
+# Terra Settlements 0.13.0
+
+## Lot plans and skyline
+
+The game reads the 148 committed resources. Run the following from the repository root with Python 3.10+ and assertions enabled to reproduce the 0.13 models and export a separate reference set. The input is the 0.12 catalogue. The two build passes are also idempotent on this checkout. Running an older historical generator will overwrite newer files.
+
+```sh
+python3 tools/architecture_v13/build.py
+python3 tools/architecture_v13/skyline.py
+python3 tools/architecture_v13/audit.py
+python3 tools/architecture_v13/export.py /tmp/terra-013
+```
+
+The first pass builds 59 original residential and commercial lots. The second keeps the occupied lower floors of seven existing landmarks and changes their upper architecture. Numeric keys are positions in the stable catalogue index. The geometry checks cover the entrance path, reachable stair landings during generation, paired doors and beds, occupied neighbours of lights, connected components, lot bounds and voxel uniqueness. Checks use an approximate block walker. Native collision shapes, support updates and villager behaviour still require a game test.
+
+The exporter writes gzip-compressed Sponge v2 NBT using DataVersion 5023. It reads each file back with the project's independent NBT parser and compares non-air coordinates and state strings. The four exhibition streets are designed arrangements. For the fifth scene, 105-6.txt captures the local flat fixture from CityAudit, planner seed 105, scenario 6. Rows starting with b give origin, rotation, role, lot size and optional blueprint ID. Rows starting with c give road or field coordinates and material code. The scene uses the actual selected modules, deterministic surface materials and no runtime-only courtyard ornament. It does not include loot, biome substitutions or residents.
+
+## History 0.12
 
 ## Rebuilding the architectural details
 
