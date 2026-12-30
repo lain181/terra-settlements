@@ -1,0 +1,48 @@
+{
+  "0.25": {
+    "houses": 90,
+    "entered_middle": 90,
+    "with_actual_door_crossable": 90,
+    "reachable_bed_houses": 90,
+    "interactions": {
+      "bed": {
+        "reached": 133,
+        "total": 133
+      },
+      "job": {
+        "reached": 484,
+        "total": 484
+      },
+      "interest": {
+        "reached": 137,
+        "total": 137
+      }
+    },
+    "unknown_states": [],
+    "failed": [],
+    "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60×1.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it."
+  },
+  "candidate": {
+    "houses": 107,
+    "entered_middle": 107,
+    "with_actual_door_crossable": 107,
+    "reachable_bed_houses": 107,
+    "interactions": {
+      "bed": {
+        "reached": 146,
+        "total": 146
+      },
+      "job": {
+        "reached": 526,
+        "total": 526
+      },
+      "interest": {
+        "reached": 179,
+        "total": 179
+      }
+    },
+    "unknown_states": [],
+    "failed": [],
+    "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60×1.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it."
+  }
+}

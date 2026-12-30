@@ -1,0 +1,7 @@
+{
+  "jar_sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+  "planned": 5136,
+  "blocked_count": 0,
+  "blocked": [],
+  "limit": "Walkability uses the exact same 0.25 two-air/openable clearance predicate as city_saved. A floor-mask claim is a real overlap in XZ, not attribution of an unrelated leaf/tree to that house."
+}

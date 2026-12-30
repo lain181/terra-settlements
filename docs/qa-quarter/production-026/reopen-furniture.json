@@ -1,0 +1,80 @@
+{
+  "before_jar": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+  "after_jar": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+  "xz": [
+    13784,
+    21784
+  ],
+  "extent_chunks": [
+    [
+      855,
+      1354
+    ],
+    [
+      867,
+      1368
+    ]
+  ],
+  "restricted_to_source_owned_voxels": {
+    "before": 482,
+    "after": 482,
+    "before_sha256": "9aba79ba22d374f9c3951495eda36547c6f1680ff671484024530ff46ab7790f",
+    "after_sha256": "9aba79ba22d374f9c3951495eda36547c6f1680ff671484024530ff46ab7790f",
+    "before_types": {
+      "minecraft:banner": 44,
+      "minecraft:barrel": 344,
+      "minecraft:blast_furnace": 7,
+      "minecraft:brewing_stand": 4,
+      "minecraft:chest": 51,
+      "minecraft:chiseled_bookshelf": 6,
+      "minecraft:furnace": 3,
+      "minecraft:lectern": 4,
+      "minecraft:smoker": 19
+    },
+    "stable_fields_or_position_changed": 0,
+    "examples": []
+  },
+  "all_full_chunks": {
+    "before": 531,
+    "after": 531,
+    "before_sha256": "bb4e816cd150acd776eeb237e8538579bfacc7eec1466a2071497e1b24e1cc79",
+    "after_sha256": "bb4e816cd150acd776eeb237e8538579bfacc7eec1466a2071497e1b24e1cc79",
+    "before_types": {
+      "minecraft:banner": 44,
+      "minecraft:barrel": 352,
+      "minecraft:bell": 2,
+      "minecraft:blast_furnace": 7,
+      "minecraft:brewing_stand": 4,
+      "minecraft:chest": 62,
+      "minecraft:chiseled_bookshelf": 6,
+      "minecraft:furnace": 3,
+      "minecraft:lectern": 11,
+      "minecraft:mob_spawner": 6,
+      "minecraft:potent_sulfur": 12,
+      "minecraft:smoker": 20,
+      "minecraft:trial_spawner": 1,
+      "minecraft:vault": 1
+    },
+    "stable_fields_or_position_changed": 0,
+    "examples": []
+  },
+  "checked_keys": [
+    "id",
+    "Items",
+    "LootTable",
+    "LootTableSeed",
+    "components",
+    "sherds",
+    "patterns",
+    "front_text",
+    "back_text",
+    "is_waxed",
+    "CustomName",
+    "Lock",
+    "Book",
+    "Page",
+    "book",
+    "page"
+  ],
+  "limits": "Checks persisted block entities including sign text, contents/loot table and loot seed. No assertion about mobs, inventories of entities, simulation clocks, random ticks or lighting."
+}

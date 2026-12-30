@@ -1,0 +1,352 @@
+{
+  "note": "Feasibility experiment, not actual in-game roof coverage nor a globally optimal packing: fixed baseline hull, dry/nonpublic OLD denominator, no replanning/moving lots, protected occupied buildings/doors and all decorations unless explicit sensitivity experiment, connected native road/grade-1 access, 1-cell connectors, no roofs predicted outside candidate lots. Interior, eaves, passability and generator collisions still need native QA. 80% is a sensitivity scenario, not measured.",
+  "city": [
+    13784,
+    21784
+  ],
+  "axis": 1,
+  "baseline_jar": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+  "native_survey_sha256": "0c946cc1bf12dcb28f10f2fe147938488ff122486aa04102e2acaa01a417606c",
+  "preserve": "all",
+  "old_land": 11777,
+  "saved_old_roof": 3145,
+  "target_extra_roof": 3333,
+  "protected_extra_uses_old_by_role": {
+    "33": 255,
+    "34": 169,
+    "35": 137,
+    "39": 475,
+    "30": 0,
+    "47": 75
+  },
+  "old_reservations": {
+    "native_footprints": 3176,
+    "healthy_unoccupied_dry": 7507,
+    "old_no_bearing": 3
+  },
+  "results": {
+    "1": {
+      "proposed_lots": 1,
+      "eligible_oriented_poses": 4,
+      "unique_eligible_old_cells": 112,
+      "filled_plot_old_cells": 105,
+      "estimate_if_80pct_of_new_lots_roofed": 27.42,
+      "maximum_if_every_chosen_lot_cell_roofed": 27.6,
+      "layout": [
+        {
+          "xz": [
+            13770,
+            21737
+          ],
+          "rot": 2,
+          "wd": [
+            7,
+            15
+          ],
+          "approach": 0,
+          "grade_span": 1
+        }
+      ]
+    },
+    "4": {
+      "proposed_lots": 3,
+      "eligible_oriented_poses": 30,
+      "unique_eligible_old_cells": 379,
+      "filled_plot_old_cells": 315,
+      "estimate_if_80pct_of_new_lots_roofed": 28.84,
+      "maximum_if_every_chosen_lot_cell_roofed": 29.38,
+      "layout": [
+        {
+          "xz": [
+            13770,
+            21737
+          ],
+          "rot": 2,
+          "wd": [
+            7,
+            15
+          ],
+          "approach": 0,
+          "grade_span": 1
+        },
+        {
+          "xz": [
+            13734,
+            21756
+          ],
+          "rot": 2,
+          "wd": [
+            7,
+            15
+          ],
+          "approach": 3,
+          "grade_span": 1
+        },
+        {
+          "xz": [
+            13777,
+            21791
+          ],
+          "rot": 1,
+          "wd": [
+            7,
+            15
+          ],
+          "approach": 3,
+          "grade_span": 3
+        }
+      ]
+    },
+    "8": {
+      "proposed_lots": 4,
+      "eligible_oriented_poses": 64,
+      "unique_eligible_old_cells": 493,
+      "filled_plot_old_cells": 406,
+      "estimate_if_80pct_of_new_lots_roofed": 29.46,
+      "maximum_if_every_chosen_lot_cell_roofed": 30.15,
+      "layout": [
+        {
+          "xz": [
+            13770,
+            21737
+          ],
+          "rot": 2,
+          "wd": [
+            7,
+            15
+          ],
+          "approach": 0,
+          "grade_span": 1
+        },
+        {
+          "xz": [
+            13734,
+            21756
+          ],
+          "rot": 2,
+          "wd": [
+            7,
+            15
+          ],
+          "approach": 3,
+          "grade_span": 1
+        },
+        {
+          "xz": [
+            13777,
+            21791
+          ],
+          "rot": 1,
+          "wd": [
+            7,
+            15
+          ],
+          "approach": 3,
+          "grade_span": 3
+        },
+        {
+          "xz": [
+            13722,
+            21776
+          ],
+          "rot": 0,
+          "wd": [
+            7,
+            13
+          ],
+          "approach": 6,
+          "grade_span": 2
+        }
+      ]
+    },
+    "12": {
+      "proposed_lots": 6,
+      "eligible_oriented_poses": 128,
+      "unique_eligible_old_cells": 760,
+      "filled_plot_old_cells": 641,
+      "estimate_if_80pct_of_new_lots_roofed": 31.06,
+      "maximum_if_every_chosen_lot_cell_roofed": 32.15,
+      "layout": [
+        {
+          "xz": [
+            13762,
+            21802
+          ],
+          "rot": 0,
+          "wd": [
+            9,
+            16
+          ],
+          "approach": 10,
+          "grade_span": 2
+        },
+        {
+          "xz": [
+            13770,
+            21737
+          ],
+          "rot": 2,
+          "wd": [
+            7,
+            15
+          ],
+          "approach": 0,
+          "grade_span": 1
+        },
+        {
+          "xz": [
+            13734,
+            21756
+          ],
+          "rot": 2,
+          "wd": [
+            7,
+            15
+          ],
+          "approach": 3,
+          "grade_span": 1
+        },
+        {
+          "xz": [
+            13777,
+            21791
+          ],
+          "rot": 1,
+          "wd": [
+            7,
+            15
+          ],
+          "approach": 3,
+          "grade_span": 3
+        },
+        {
+          "xz": [
+            13722,
+            21776
+          ],
+          "rot": 0,
+          "wd": [
+            7,
+            13
+          ],
+          "approach": 6,
+          "grade_span": 2
+        },
+        {
+          "xz": [
+            13746,
+            21690
+          ],
+          "rot": 1,
+          "wd": [
+            7,
+            13
+          ],
+          "approach": 10,
+          "grade_span": 3
+        }
+      ]
+    },
+    "24": {
+      "proposed_lots": 7,
+      "eligible_oriented_poses": 136,
+      "unique_eligible_old_cells": 858,
+      "filled_plot_old_cells": 732,
+      "estimate_if_80pct_of_new_lots_roofed": 31.68,
+      "maximum_if_every_chosen_lot_cell_roofed": 32.92,
+      "layout": [
+        {
+          "xz": [
+            13762,
+            21802
+          ],
+          "rot": 0,
+          "wd": [
+            9,
+            16
+          ],
+          "approach": 10,
+          "grade_span": 2
+        },
+        {
+          "xz": [
+            13770,
+            21737
+          ],
+          "rot": 2,
+          "wd": [
+            7,
+            15
+          ],
+          "approach": 0,
+          "grade_span": 1
+        },
+        {
+          "xz": [
+            13734,
+            21756
+          ],
+          "rot": 2,
+          "wd": [
+            7,
+            15
+          ],
+          "approach": 3,
+          "grade_span": 1
+        },
+        {
+          "xz": [
+            13777,
+            21791
+          ],
+          "rot": 1,
+          "wd": [
+            7,
+            15
+          ],
+          "approach": 3,
+          "grade_span": 3
+        },
+        {
+          "xz": [
+            13722,
+            21776
+          ],
+          "rot": 0,
+          "wd": [
+            7,
+            13
+          ],
+          "approach": 6,
+          "grade_span": 2
+        },
+        {
+          "xz": [
+            13746,
+            21690
+          ],
+          "rot": 1,
+          "wd": [
+            7,
+            13
+          ],
+          "approach": 10,
+          "grade_span": 3
+        },
+        {
+          "xz": [
+            13724,
+            21733
+          ],
+          "rot": 0,
+          "wd": [
+            7,
+            13
+          ],
+          "approach": 14,
+          "grade_span": 1
+        }
+      ]
+    }
+  }
+}

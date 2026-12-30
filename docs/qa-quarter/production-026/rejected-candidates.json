@@ -1,0 +1,47 @@
+{
+  "first_candidate": {
+    "sha256": "147460292a3747342c7ec921ad7449950b2c3b539e14c5c0ffbf1574dc363dca",
+    "new_house_architecture_gate": "rejected before publishing: seven authored merchant stone samples were replaced with native ore/dirt/gravel; see independent-native-frontage-rejected.json"
+  },
+  "second_candidate": {
+    "sha256": "2727deacc88a90557c37039a0e8e3b4580cc271a0d51747ad7870434f65a2f2a",
+    "untouched_saved_cells_instead_of_intended_architecture_direct": 16,
+    "direct": {
+      "id": "v07_24_atelier_cathedral",
+      "source_xyz": [
+        13798,
+        85,
+        21722
+      ],
+      "source_specified": "calcite",
+      "source_saved": [
+        "water",
+        {}
+      ],
+      "actual_fluids_in_15x20x23_sample": {
+        "water": 112
+      },
+      "specified_main_floor_red_carpet": 225,
+      "preserved_main_floor_red_carpet": 210
+    },
+    "reverse": {
+      "id": "v07_24_atelier_cathedral",
+      "source_xyz": [
+        13798,
+        85,
+        21722
+      ],
+      "source_specified": "calcite",
+      "source_saved": [
+        "water",
+        {}
+      ],
+      "actual_fluids_in_15x20x23_sample": {
+        "water": 28
+      },
+      "specified_main_floor_red_carpet": 225,
+      "preserved_main_floor_red_carpet": 225
+    },
+    "classification": "Vanilla spring_water lists calcite among valid host blocks. Both saves contained a real water SOURCE in an authored calcite wall cell at Y85, well above the initial ground at Y65. Spread to the lower carpet depends on simulation timing. No issue was hand-edited out of these worlds; the release must regenerate with the dry variant."
+  }
+}

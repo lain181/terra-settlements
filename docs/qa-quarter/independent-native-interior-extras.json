@@ -1,0 +1,241 @@
+{
+  "center_xz": [
+    13784,
+    21784
+  ],
+  "method": "Read two ordinary saves: record extra blocks, beyond the source nonair-ID gate.\nOnly the four new plans, and only the height interval (floor, uppermost authored\nblock) within their own authored floor masks. Not a generic indoor-room detector.",
+  "runs": [
+    {
+      "native_sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+      "seed": 12345,
+      "input_reverse": false,
+      "expected_empty_cells_checked": 6545,
+      "nonair_extras": {
+        "brown_mushroom": 7
+      },
+      "examples": [
+        {
+          "id": "v26_chartmakers_gable_west_upper",
+          "local": [
+            1,
+            1,
+            4
+          ],
+          "world": [
+            13755,
+            65,
+            21744
+          ],
+          "native": "brown_mushroom",
+          "on": "birch_planks"
+        },
+        {
+          "id": "v26_chartmakers_gable_west_upper",
+          "local": [
+            2,
+            1,
+            2
+          ],
+          "world": [
+            13753,
+            65,
+            21743
+          ],
+          "native": "brown_mushroom",
+          "on": "birch_planks"
+        },
+        {
+          "id": "v26_cloth_factors_house_east_end",
+          "local": [
+            -1,
+            1,
+            3
+          ],
+          "world": [
+            13754,
+            65,
+            21739
+          ],
+          "native": "brown_mushroom",
+          "on": "spruce_planks"
+        },
+        {
+          "id": "v26_cloth_factors_house_east_end",
+          "local": [
+            1,
+            1,
+            1
+          ],
+          "world": [
+            13752,
+            65,
+            21737
+          ],
+          "native": "brown_mushroom",
+          "on": "spruce_planks"
+        },
+        {
+          "id": "v26_cloth_factors_house_east_end",
+          "local": [
+            2,
+            1,
+            1
+          ],
+          "world": [
+            13752,
+            65,
+            21736
+          ],
+          "native": "brown_mushroom",
+          "on": "spruce_planks"
+        },
+        {
+          "id": "v26_cloth_factors_house_east_end",
+          "local": [
+            2,
+            1,
+            3
+          ],
+          "world": [
+            13754,
+            65,
+            21736
+          ],
+          "native": "brown_mushroom",
+          "on": "spruce_planks"
+        },
+        {
+          "id": "v26_printers_court",
+          "local": [
+            1,
+            1,
+            1
+          ],
+          "world": [
+            13744,
+            65,
+            21738
+          ],
+          "native": "brown_mushroom",
+          "on": "oak_planks"
+        }
+      ]
+    },
+    {
+      "native_sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+      "seed": 12345,
+      "input_reverse": true,
+      "expected_empty_cells_checked": 6545,
+      "nonair_extras": {
+        "brown_mushroom": 7
+      },
+      "examples": [
+        {
+          "id": "v26_chartmakers_gable_west_upper",
+          "local": [
+            1,
+            1,
+            4
+          ],
+          "world": [
+            13755,
+            65,
+            21744
+          ],
+          "native": "brown_mushroom",
+          "on": "birch_planks"
+        },
+        {
+          "id": "v26_chartmakers_gable_west_upper",
+          "local": [
+            2,
+            1,
+            2
+          ],
+          "world": [
+            13753,
+            65,
+            21743
+          ],
+          "native": "brown_mushroom",
+          "on": "birch_planks"
+        },
+        {
+          "id": "v26_cloth_factors_house_east_end",
+          "local": [
+            -1,
+            1,
+            3
+          ],
+          "world": [
+            13754,
+            65,
+            21739
+          ],
+          "native": "brown_mushroom",
+          "on": "spruce_planks"
+        },
+        {
+          "id": "v26_cloth_factors_house_east_end",
+          "local": [
+            1,
+            1,
+            1
+          ],
+          "world": [
+            13752,
+            65,
+            21737
+          ],
+          "native": "brown_mushroom",
+          "on": "spruce_planks"
+        },
+        {
+          "id": "v26_cloth_factors_house_east_end",
+          "local": [
+            2,
+            1,
+            1
+          ],
+          "world": [
+            13752,
+            65,
+            21736
+          ],
+          "native": "brown_mushroom",
+          "on": "spruce_planks"
+        },
+        {
+          "id": "v26_cloth_factors_house_east_end",
+          "local": [
+            2,
+            1,
+            3
+          ],
+          "world": [
+            13754,
+            65,
+            21736
+          ],
+          "native": "brown_mushroom",
+          "on": "spruce_planks"
+        },
+        {
+          "id": "v26_printers_court",
+          "local": [
+            1,
+            1,
+            1
+          ],
+          "world": [
+            13744,
+            65,
+            21738
+          ],
+          "native": "brown_mushroom",
+          "on": "oak_planks"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "0.25": [
+    {
+      "name": "01-normal-street",
+      "requested_eye": [
+        13785,
+        21780
+      ],
+      "eye": [
+        13785.5,
+        68.62,
+        21780.5
+      ],
+      "target": [
+        13781.20802,
+        71.26,
+        21758.92262
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1814
+      },
+      "far": 42,
+      "fov": 83,
+      "visible_input_cells": 12038,
+      "drawn_faces": 13847,
+      "elapsed": 3.4,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13785,
+        66,
+        21780
+      ],
+      "fixed_feet_head": [
+        "air",
+        "air"
+      ]
+    },
+    {
+      "name": "02-lane",
+      "requested_eye": [
+        13796,
+        21842
+      ],
+      "eye": [
+        13796.5,
+        69.62,
+        21842.5
+      ],
+      "target": [
+        13818.5,
+        71.82000000000001,
+        21842.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1472
+      },
+      "far": 37,
+      "fov": 83,
+      "visible_input_cells": 10068,
+      "drawn_faces": 13940,
+      "elapsed": 2.34,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13796,
+        67,
+        21842
+      ],
+      "fixed_feet_head": [
+        "air",
+        "air"
+      ]
+    },
+    {
+      "name": "03-cathedral",
+      "requested_eye": [
+        13761,
+        21705
+      ],
+      "eye": [
+        13761.5,
+        68.62,
+        21705.5
+      ],
+      "target": [
+        13800.5,
+        85.0,
+        21714.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 4241
+      },
+      "far": 66,
+      "fov": 83,
+      "visible_input_cells": 36358,
+      "drawn_faces": 42470,
+      "elapsed": 7.29,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13761,
+        66,
+        21705
+      ],
+      "fixed_feet_head": [
+        "air",
+        "air"
+      ]
+    },
+    {
+      "name": "04-old-centre-north",
+      "requested_eye": [
+        13766,
+        21802
+      ],
+      "eye": [
+        13776.5,
+        72.62,
+        21799.5
+      ],
+      "target": [
+        13776.5,
+        74.72,
+        21777.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1619
+      },
+      "far": 40,
+      "fov": 80,
+      "visible_input_cells": 10846,
+      "drawn_faces": 13040,
+      "elapsed": 2.93,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13776,
+        70,
+        21799
+      ],
+      "fixed_feet_head": [
+        "air",
+        "air"
+      ]
+    },
+    {
+      "name": "05-old-west-east",
+      "requested_eye": [
+        13748,
+        21802
+      ],
+      "eye": [
+        13750.5,
+        70.62,
+        21802.5
+      ],
+      "target": [
+        13772.5,
+        72.72,
+        21802.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1619
+      },
+      "far": 40,
+      "fov": 80,
+      "visible_input_cells": 10263,
+      "drawn_faces": 12697,
+      "elapsed": 2.05,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13750,
+        68,
+        21802
+      ],
+      "fixed_feet_head": [
+        "air",
+        "air"
+      ]
+    },
+    {
+      "name": "06-old-south-north",
+      "requested_eye": [
+        13765,
+        21818
+      ],
+      "eye": [
+        13775.5,
+        68.62,
+        21816.5
+      ],
+      "target": [
+        13775.5,
+        70.72,
+        21794.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1619
+      },
+      "far": 40,
+      "fov": 80,
+      "visible_input_cells": 11040,
+      "drawn_faces": 13291,
+      "elapsed": 2.99,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13775,
+        66,
+        21816
+      ],
+      "fixed_feet_head": [
+        "air",
+        "air"
+      ]
+    },
+    {
+      "name": "07-old-street-axis",
+      "requested_eye": [
+        13750,
+        21834
+      ],
+      "eye": [
+        13750.5,
+        68.62,
+        21834.5
+      ],
+      "target": [
+        13772.5,
+        70.12,
+        21834.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1876
+      },
+      "far": 43,
+      "fov": 81,
+      "visible_input_cells": 12342,
+      "drawn_faces": 13237,
+      "elapsed": 2.39,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13750,
+        66,
+        21834
+      ],
+      "fixed_feet_head": [
+        "air",
+        "air"
+      ]
+    },
+    {
+      "name": "08-old-street-axis",
+      "requested_eye": [
+        13737,
+        21811
+      ],
+      "eye": [
+        13737.5,
+        70.62,
+        21811.5
+      ],
+      "target": [
+        13737.5,
+        72.12,
+        21833.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1876
+      },
+      "far": 43,
+      "fov": 81,
+      "visible_input_cells": 15753,
+      "drawn_faces": 15800,
+      "elapsed": 3.58,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13737,
+        68,
+        21811
+      ],
+      "fixed_feet_head": [
+        "air",
+        "air"
+      ]
+    }
+  ],
+  "candidate": [
+    {
+      "name": "01-normal-street",
+      "requested_eye": [
+        13785,
+        21780
+      ],
+      "eye": [
+        13785.5,
+        68.62,
+        21780.5
+      ],
+      "target": [
+        13781.20802,
+        71.26,
+        21758.92262
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1814
+      },
+      "far": 42,
+      "fov": 83,
+      "visible_input_cells": 12547,
+      "drawn_faces": 14694,
+      "elapsed": 3.62,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13785,
+        66,
+        21780
+      ],
+      "fixed_feet_head": [
+        "air",
+        "air"
+      ]
+    },
+    {
+      "name": "02-lane",
+      "requested_eye": [
+        13796,
+        21842
+      ],
+      "eye": [
+        13796.5,
+        69.62,
+        21842.5
+      ],
+      "target": [
+        13818.5,
+        71.82000000000001,
+        21842.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1472
+      },
+      "far": 37,
+      "fov": 83,
+      "visible_input_cells": 10080,
+      "drawn_faces": 13821,
+      "elapsed": 2.42,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13796,
+        67,
+        21842
+      ],
+      "fixed_feet_head": [
+        "air",
+        "air"
+      ]
+    },
+    {
+      "name": "03-cathedral",
+      "requested_eye": [
+        13761,
+        21705
+      ],
+      "eye": [
+        13761.5,
+        68.62,
+        21705.5
+      ],
+      "target": [
+        13800.5,
+        85.0,
+        21714.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 4241
+      },
+      "far": 66,
+      "fov": 83,
+      "visible_input_cells": 36567,
+      "drawn_faces": 43504,
+      "elapsed": 6.88,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13761,
+        66,
+        21706
+      ],
+      "fixed_feet_head": [
+        "spruce_door",
+        "spruce_door"
+      ]
+    },
+    {
+      "name": "04-old-centre-north",
+      "requested_eye": [
+        13766,
+        21802
+      ],
+      "eye": [
+        13776.5,
+        72.62,
+        21799.5
+      ],
+      "target": [
+        13776.5,
+        74.72,
+        21777.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1619
+      },
+      "far": 40,
+      "fov": 80,
+      "visible_input_cells": 10501,
+      "drawn_faces": 12328,
+      "elapsed": 3.02,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13766,
+        67,
+        21797
+      ],
+      "fixed_feet_head": [
+        "air",
+        "air"
+      ]
+    },
+    {
+      "name": "05-old-west-east",
+      "requested_eye": [
+        13748,
+        21802
+      ],
+      "eye": [
+        13750.5,
+        70.62,
+        21802.5
+      ],
+      "target": [
+        13772.5,
+        72.72,
+        21802.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1619
+      },
+      "far": 40,
+      "fov": 80,
+      "visible_input_cells": 10382,
+      "drawn_faces": 12009,
+      "elapsed": 2.07,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13743,
+        70,
+        21800
+      ],
+      "fixed_feet_head": [
+        "short_grass",
+        "air"
+      ]
+    },
+    {
+      "name": "06-old-south-north",
+      "requested_eye": [
+        13765,
+        21818
+      ],
+      "eye": [
+        13775.5,
+        68.62,
+        21816.5
+      ],
+      "target": [
+        13775.5,
+        70.72,
+        21794.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1619
+      },
+      "far": 40,
+      "fov": 80,
+      "visible_input_cells": 10838,
+      "drawn_faces": 11902,
+      "elapsed": 2.6,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13765,
+        66,
+        21818
+      ],
+      "fixed_feet_head": [
+        "air",
+        "air"
+      ]
+    },
+    {
+      "name": "07-old-street-axis",
+      "requested_eye": [
+        13750,
+        21834
+      ],
+      "eye": [
+        13750.5,
+        68.62,
+        21834.5
+      ],
+      "target": [
+        13772.5,
+        70.12,
+        21834.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1876
+      },
+      "far": 43,
+      "fov": 81,
+      "visible_input_cells": 12629,
+      "drawn_faces": 14296,
+      "elapsed": 2.36,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13750,
+        66,
+        21834
+      ],
+      "fixed_feet_head": [
+        "air",
+        "air"
+      ]
+    },
+    {
+      "name": "08-old-street-axis",
+      "requested_eye": [
+        13737,
+        21811
+      ],
+      "eye": [
+        13737.5,
+        70.62,
+        21811.5
+      ],
+      "target": [
+        13737.5,
+        72.12,
+        21833.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1876
+      },
+      "far": 43,
+      "fov": 81,
+      "visible_input_cells": 15740,
+      "drawn_faces": 15881,
+      "elapsed": 3.35,
+      "fixed_world_pose": true,
+      "nearest_connected_road": [
+        13737,
+        68,
+        21811
+      ],
+      "fixed_feet_head": [
+        "air",
+        "air"
+      ]
+    }
+  ]
+}

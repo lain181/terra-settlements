@@ -1,0 +1,452 @@
+{
+  "first_sha": "2727deacc88a90557c37039a0e8e3b4580cc271a0d51747ad7870434f65a2f2a",
+  "revised_sha": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+  "roads": 5136,
+  "piece_count": 145,
+  "pieces_with_changed_id": [
+    {
+      "coordinates": [
+        13794,
+        65,
+        21715,
+        3,
+        23
+      ],
+      "before": "v07_24_atelier_cathedral",
+      "after": "v07_24_atelier_cathedral_dry"
+    }
+  ],
+  "actual_merchant_cells_checked": 20844,
+  "actual_merchant_cell_differences": [
+    {
+      "piece": [
+        13765,
+        65,
+        21769,
+        1,
+        14
+      ],
+      "count": 2,
+      "examples": [
+        [
+          [
+            13756,
+            66,
+            21769
+          ],
+          [
+            "minecraft:birch_door",
+            {
+              "hinge": "left",
+              "half": "lower",
+              "powered": "false",
+              "facing": "west",
+              "open": "false"
+            }
+          ],
+          [
+            "minecraft:birch_door",
+            {
+              "hinge": "left",
+              "half": "lower",
+              "powered": "false",
+              "facing": "west",
+              "open": "true"
+            }
+          ]
+        ],
+        [
+          [
+            13756,
+            67,
+            21769
+          ],
+          [
+            "minecraft:birch_door",
+            {
+              "hinge": "left",
+              "half": "upper",
+              "powered": "false",
+              "facing": "west",
+              "open": "false"
+            }
+          ],
+          [
+            "minecraft:birch_door",
+            {
+              "hinge": "left",
+              "half": "upper",
+              "powered": "false",
+              "facing": "west",
+              "open": "true"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "piece": [
+        13765,
+        65,
+        21776,
+        1,
+        26
+      ],
+      "count": 2,
+      "examples": [
+        [
+          [
+            13765,
+            66,
+            21776
+          ],
+          [
+            "minecraft:spruce_door",
+            {
+              "hinge": "left",
+              "half": "lower",
+              "powered": "false",
+              "facing": "east",
+              "open": "false"
+            }
+          ],
+          [
+            "minecraft:spruce_door",
+            {
+              "hinge": "left",
+              "half": "lower",
+              "powered": "false",
+              "facing": "east",
+              "open": "true"
+            }
+          ]
+        ],
+        [
+          [
+            13765,
+            67,
+            21776
+          ],
+          [
+            "minecraft:spruce_door",
+            {
+              "hinge": "left",
+              "half": "upper",
+              "powered": "false",
+              "facing": "east",
+              "open": "false"
+            }
+          ],
+          [
+            "minecraft:spruce_door",
+            {
+              "hinge": "left",
+              "half": "upper",
+              "powered": "false",
+              "facing": "east",
+              "open": "true"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "piece": [
+        13779,
+        63,
+        21734,
+        2,
+        13
+      ],
+      "count": 2,
+      "examples": [
+        [
+          [
+            13779,
+            64,
+            21725
+          ],
+          [
+            "minecraft:birch_door",
+            {}
+          ],
+          [
+            "minecraft:birch_door",
+            {
+              "hinge": "left",
+              "half": "lower",
+              "powered": "false",
+              "facing": "north",
+              "open": "true"
+            }
+          ]
+        ],
+        [
+          [
+            13779,
+            65,
+            21725
+          ],
+          [
+            "minecraft:birch_door",
+            {
+              "hinge": "left",
+              "half": "upper",
+              "powered": "false",
+              "facing": "north",
+              "open": "false"
+            }
+          ],
+          [
+            "minecraft:birch_door",
+            {
+              "hinge": "left",
+              "half": "upper",
+              "powered": "false",
+              "facing": "north",
+              "open": "true"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "piece": [
+        13761,
+        66,
+        21705,
+        2,
+        13
+      ],
+      "count": 2,
+      "examples": [
+        [
+          [
+            13761,
+            67,
+            21697
+          ],
+          [
+            "minecraft:oak_door",
+            {
+              "hinge": "left",
+              "half": "lower",
+              "powered": "false",
+              "facing": "north",
+              "open": "true"
+            }
+          ],
+          [
+            "minecraft:oak_door",
+            {}
+          ]
+        ],
+        [
+          [
+            13761,
+            68,
+            21697
+          ],
+          [
+            "minecraft:oak_door",
+            {
+              "hinge": "left",
+              "half": "upper",
+              "powered": "false",
+              "facing": "north",
+              "open": "true"
+            }
+          ],
+          [
+            "minecraft:oak_door",
+            {
+              "hinge": "left",
+              "half": "upper",
+              "powered": "false",
+              "facing": "north",
+              "open": "false"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "piece": [
+        13753,
+        66,
+        21705,
+        2,
+        13
+      ],
+      "count": 1,
+      "examples": [
+        [
+          [
+            13750,
+            67,
+            21706
+          ],
+          [
+            "minecraft:air",
+            {}
+          ],
+          [
+            "minecraft:short_grass",
+            {}
+          ]
+        ]
+      ]
+    },
+    {
+      "piece": [
+        13703,
+        69,
+        21792,
+        1,
+        17
+      ],
+      "count": 2,
+      "examples": [
+        [
+          [
+            13703,
+            70,
+            21792
+          ],
+          [
+            "minecraft:oak_door",
+            {
+              "hinge": "left",
+              "half": "lower",
+              "powered": "false",
+              "facing": "east",
+              "open": "false"
+            }
+          ],
+          [
+            "minecraft:oak_door",
+            {
+              "hinge": "left",
+              "half": "lower",
+              "powered": "false",
+              "facing": "east",
+              "open": "true"
+            }
+          ]
+        ],
+        [
+          [
+            13703,
+            71,
+            21792
+          ],
+          [
+            "minecraft:oak_door",
+            {
+              "hinge": "left",
+              "half": "upper",
+              "powered": "false",
+              "facing": "east",
+              "open": "false"
+            }
+          ],
+          [
+            "minecraft:oak_door",
+            {
+              "hinge": "left",
+              "half": "upper",
+              "powered": "false",
+              "facing": "east",
+              "open": "true"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "piece": [
+        13701,
+        65,
+        21766,
+        1,
+        13
+      ],
+      "count": 2,
+      "examples": [
+        [
+          [
+            13701,
+            66,
+            21766
+          ],
+          [
+            "minecraft:oak_door",
+            {
+              "hinge": "left",
+              "half": "lower",
+              "powered": "false",
+              "facing": "east",
+              "open": "false"
+            }
+          ],
+          [
+            "minecraft:oak_door",
+            {
+              "hinge": "left",
+              "half": "lower",
+              "powered": "false",
+              "facing": "east",
+              "open": "true"
+            }
+          ]
+        ],
+        [
+          [
+            13701,
+            67,
+            21766
+          ],
+          [
+            "minecraft:oak_door",
+            {
+              "hinge": "left",
+              "half": "upper",
+              "powered": "false",
+              "facing": "east",
+              "open": "false"
+            }
+          ],
+          [
+            "minecraft:oak_door",
+            {
+              "hinge": "left",
+              "half": "upper",
+              "powered": "false",
+              "facing": "east",
+              "open": "true"
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "cathedral": {
+    "geometry_cells": 27551,
+    "material_swaps": 262,
+    "map": {
+      "minecraft:calcite -> minecraft:smooth_quartz": 262
+    },
+    "target_source": [
+      -7,
+      20,
+      4
+    ],
+    "observed_crack_world": [
+      13798,
+      85,
+      21722
+    ],
+    "observed_crack_before": "water",
+    "observed_crack_after": "smooth_quartz"
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "0.25 fresh": {
+    "jar": "Terra-Settlements-0.25.0-Fabric-26.3.jar",
+    "sha256": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "env": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    },
+    "samples": [
+      {
+        "x": 13784,
+        "z": 21784,
+        "begin": 11.364,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 53.827,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 90,
+        "pieces": 281,
+        "landmarks": {
+          "v07_24_atelier_cathedral": 1
+        },
+        "piece_bounds": [
+          13687,
+          49,
+          21678,
+          13887,
+          149,
+          21896
+        ],
+        "full_bounds": [
+          854,
+          1353,
+          868,
+          1369
+        ],
+        "chunk_counts": {
+          "minecraft:full": 255
+        },
+        "block_entities": 583,
+        "cover_seconds": 15.736999999999995,
+        "located": [
+          13776,
+          21776
+        ],
+        "end": 69.611
+      }
+    ],
+    "startup_seconds": 11.363,
+    "wall_seconds": 72.14,
+    "max_rss_KiB": 1046548,
+    "exitcode": 0,
+    "world_bytes": 12652007,
+    "initial_saved_bytes": 423
+  },
+  "candidate fresh": {
+    "jar": "Terra-Settlements-0.26.0-Fabric-26.3.jar",
+    "sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "env": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    },
+    "samples": [
+      {
+        "x": 13784,
+        "z": 21784,
+        "begin": 13.674,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 59.896,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 107,
+        "pieces": 274,
+        "landmarks": {
+          "v07_24_atelier_cathedral_dry": 1
+        },
+        "piece_bounds": [
+          13679,
+          49,
+          21678,
+          13887,
+          149,
+          21896
+        ],
+        "full_bounds": [
+          853,
+          1353,
+          868,
+          1369
+        ],
+        "chunk_counts": {
+          "minecraft:full": 272
+        },
+        "block_entities": 622,
+        "cover_seconds": 18.009,
+        "located": [
+          13776,
+          21776
+        ],
+        "end": 77.927
+      }
+    ],
+    "startup_seconds": 13.674,
+    "wall_seconds": 80.77,
+    "max_rss_KiB": 1046988,
+    "exitcode": 0,
+    "world_bytes": 12926439,
+    "initial_saved_bytes": 423
+  },
+  "candidate reverse": {
+    "jar": "Terra-Settlements-0.26.0-Fabric-26.3.jar",
+    "sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": true,
+    "prior_world_copy": false,
+    "env": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    },
+    "samples": [
+      {
+        "x": 13784,
+        "z": 21784,
+        "begin": 11.608,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 56.983,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 107,
+        "pieces": 274,
+        "landmarks": {
+          "v07_24_atelier_cathedral_dry": 1
+        },
+        "piece_bounds": [
+          13679,
+          49,
+          21678,
+          13887,
+          149,
+          21896
+        ],
+        "full_bounds": [
+          853,
+          1353,
+          868,
+          1369
+        ],
+        "chunk_counts": {
+          "minecraft:full": 272
+        },
+        "block_entities": 623,
+        "cover_seconds": 21.226000000000006,
+        "located": [
+          13776,
+          21776
+        ],
+        "end": 78.259
+      }
+    ],
+    "startup_seconds": 11.607,
+    "wall_seconds": 80.743,
+    "max_rss_KiB": 1042964,
+    "exitcode": 0,
+    "world_bytes": 12934632,
+    "initial_saved_bytes": 425
+  },
+  "0.25 reopened in candidate": {
+    "jar": "Terra-Settlements-0.26.0-Fabric-26.3.jar",
+    "sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": true,
+    "env": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    },
+    "samples": [
+      {
+        "x": 13784,
+        "z": 21784,
+        "begin": 10.38,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 13.695,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 90,
+        "pieces": 281,
+        "landmarks": {
+          "v07_24_atelier_cathedral": 1
+        },
+        "piece_bounds": [
+          13687,
+          49,
+          21678,
+          13887,
+          149,
+          21896
+        ],
+        "full_bounds": [
+          854,
+          1353,
+          868,
+          1369
+        ],
+        "chunk_counts": {
+          "minecraft:full": 255
+        },
+        "block_entities": 583,
+        "cover_seconds": 9.803999999999998,
+        "located": [
+          13776,
+          21776
+        ],
+        "end": 23.544
+      }
+    ],
+    "startup_seconds": 10.379,
+    "wall_seconds": 24.4,
+    "max_rss_KiB": 817116,
+    "exitcode": 0,
+    "world_bytes": 13004270,
+    "initial_saved_bytes": 12652007
+  }
+}

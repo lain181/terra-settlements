@@ -1,0 +1,3 @@
+{
+  "frames": "Fixed world-space XYZ eye, aim, FOV, draw-distance and width; old #3 is intentionally NOT moved out of a doorway. Both are saved FULL native blocks projected offline with official vanilla textures; not a native client screenshot."
+}

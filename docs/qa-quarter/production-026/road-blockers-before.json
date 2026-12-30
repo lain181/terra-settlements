@@ -1,0 +1,148 @@
+{
+  "jar_sha256": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+  "planned": 5703,
+  "blocked_count": 5,
+  "blocked": [
+    {
+      "road": [
+        13790,
+        62,
+        21732
+      ],
+      "actual_floor_feet_head": [
+        "polished_andesite",
+        "cobblestone",
+        "cobblestone"
+      ],
+      "overlapping_authored_floors": [
+        {
+          "model": "v07_24_atelier_cathedral",
+          "door": [
+            13793,
+            65,
+            21715
+          ],
+          "local_floor_xz": [
+            -17,
+            -3
+          ],
+          "finished_floor": 65,
+          "floor_relation": 3
+        }
+      ]
+    },
+    {
+      "road": [
+        13790,
+        62,
+        21733
+      ],
+      "actual_floor_feet_head": [
+        "polished_andesite",
+        "cobblestone",
+        "cobblestone"
+      ],
+      "overlapping_authored_floors": [
+        {
+          "model": "v07_24_atelier_cathedral",
+          "door": [
+            13793,
+            65,
+            21715
+          ],
+          "local_floor_xz": [
+            -18,
+            -3
+          ],
+          "finished_floor": 65,
+          "floor_relation": 3
+        }
+      ]
+    },
+    {
+      "road": [
+        13790,
+        62,
+        21734
+      ],
+      "actual_floor_feet_head": [
+        "polished_andesite",
+        "cobblestone",
+        "cobblestone"
+      ],
+      "overlapping_authored_floors": [
+        {
+          "model": "v07_24_atelier_cathedral",
+          "door": [
+            13793,
+            65,
+            21715
+          ],
+          "local_floor_xz": [
+            -19,
+            -3
+          ],
+          "finished_floor": 65,
+          "floor_relation": 3
+        }
+      ]
+    },
+    {
+      "road": [
+        13790,
+        62,
+        21735
+      ],
+      "actual_floor_feet_head": [
+        "polished_andesite",
+        "cobblestone",
+        "cobblestone"
+      ],
+      "overlapping_authored_floors": [
+        {
+          "model": "v07_24_atelier_cathedral",
+          "door": [
+            13793,
+            65,
+            21715
+          ],
+          "local_floor_xz": [
+            -20,
+            -3
+          ],
+          "finished_floor": 65,
+          "floor_relation": 3
+        }
+      ]
+    },
+    {
+      "road": [
+        13790,
+        62,
+        21736
+      ],
+      "actual_floor_feet_head": [
+        "polished_andesite",
+        "cobblestone",
+        "cobblestone"
+      ],
+      "overlapping_authored_floors": [
+        {
+          "model": "v07_24_atelier_cathedral",
+          "door": [
+            13793,
+            65,
+            21715
+          ],
+          "local_floor_xz": [
+            -21,
+            -3
+          ],
+          "finished_floor": 65,
+          "floor_relation": 3
+        }
+      ]
+    }
+  ],
+  "limit": "Walkability uses the exact same 0.25 two-air/openable clearance predicate as city_saved. A floor-mask claim is a real overlap in XZ, not attribution of an unrelated leaf/tree to that house."
+}

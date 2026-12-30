@@ -21,7 +21,7 @@ final class BlueprintCatalog {
     private static final Gson GSON=new Gson();
     private static final Rotation[] ROT={Rotation.NONE,Rotation.CLOCKWISE_90,Rotation.CLOCKWISE_180,Rotation.COUNTERCLOCKWISE_90};
     private static final Map<String,Blueprint> ALL=load();
-    private static final List<Blueprint> CHOICES=ALL.values().stream().filter(b->!b.id.startsWith("v07_24_atelier_")).filter(Blueprint::generates).toList();
+    private static final List<Blueprint> CHOICES=ALL.values().stream().filter(b->!b.id.startsWith("v07_24_atelier_")&&!MerchantFrontages.owns(b.id)).filter(Blueprint::generates).toList();
     private static final List<Blueprint> REVIEWED=CHOICES.stream().filter(Blueprint::approved).toList();
     static List<Blueprint> reviewed(){return REVIEWED;}
     static List<Blueprint> choices(){return CHOICES;}

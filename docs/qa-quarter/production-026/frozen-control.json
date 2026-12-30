@@ -1,0 +1,310 @@
+{
+  "seed": 12345,
+  "xz": [
+    13784,
+    21784
+  ],
+  "survey_axis": 1,
+  "before_sha": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+  "after_sha": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+  "official_before": {
+    "whole_land": 11777,
+    "whole_covered": 3145,
+    "whole_pct": 26.7,
+    "anchor_radius32_land": 2093,
+    "anchor_radius32_covered": 529,
+    "anchor_radius32_pct": 25.27,
+    "eligible_small_house_grade_land": 9438,
+    "eligible_small_house_grade_covered": 2808,
+    "eligible_small_house_grade_pct": 29.75
+  },
+  "official_after": {
+    "whole_land": 10999,
+    "whole_covered": 4170,
+    "whole_pct": 37.91,
+    "anchor_radius32_land": 1972,
+    "anchor_radius32_covered": 795,
+    "anchor_radius32_pct": 40.31,
+    "eligible_small_house_grade_land": 9004,
+    "eligible_small_house_grade_covered": 3820,
+    "eligible_small_house_grade_pct": 42.43
+  },
+  "fixed_old_land": {
+    "fixed_land": 11777,
+    "before_roof": 3145,
+    "after_roof": 3464,
+    "before_pct": 26.7,
+    "after_pct": 29.41,
+    "retained": 1728,
+    "lost": 1417,
+    "gained": 1736
+  },
+  "fixed_old_core_r32": {
+    "fixed_land": 2093,
+    "before_roof": 529,
+    "after_roof": 686,
+    "before_pct": 25.27,
+    "after_pct": 32.78,
+    "retained": 290,
+    "lost": 239,
+    "gained": 396
+  },
+  "eligible_fixed_old_land_converted_to_road_or_square": 948,
+  "old_domain_retained": 9332,
+  "old_domain_lost": 2445,
+  "new_domain_added": 1667,
+  "original_floor_mask_and_frontage_before": {
+    "homes": 90,
+    "mask_columns_over_natural_water": 0,
+    "homes_with_floor_over_natural_water": 0,
+    "homes_by_max_original_fill_blocks": {
+      "0": 35,
+      "1": 36,
+      "2": 12,
+      "3": 5,
+      "4": 2
+    },
+    "homes_by_max_original_cut_blocks": {
+      "0": 56,
+      "1": 34
+    },
+    "homes_by_longest_vertical_exposed_edge_stack": {
+      "0": 33,
+      "1": 33,
+      "2": 20,
+      "3": 1,
+      "4": 2,
+      "5": 1
+    },
+    "homes_by_outside_edge_glazing_touching_saved_soil": {
+      "0": 90
+    },
+    "old_same_heading_resident_pairs_with_at_least_three_parallel_lower_wall_columns_by_clear_gap": {
+      "0": 2,
+      "1": 1
+    },
+    "example_qualifying_street_pairs": [
+      {
+        "houses": [
+          [
+            13703,
+            21799
+          ],
+          [
+            13703,
+            21806
+          ]
+        ],
+        "clear_gap": 0,
+        "matching_lower_wall_columns": 9
+      },
+      {
+        "houses": [
+          [
+            13793,
+            21748
+          ],
+          [
+            13795,
+            21755
+          ]
+        ],
+        "clear_gap": 0,
+        "matching_lower_wall_columns": 6
+      },
+      {
+        "houses": [
+          [
+            13764,
+            21767
+          ],
+          [
+            13770,
+            21767
+          ]
+        ],
+        "clear_gap": 1,
+        "matching_lower_wall_columns": 8
+      }
+    ]
+  },
+  "original_floor_mask_and_frontage_after": {
+    "homes": 107,
+    "mask_columns_over_natural_water": 0,
+    "homes_with_floor_over_natural_water": 0,
+    "homes_by_max_original_fill_blocks": {
+      "0": 32,
+      "1": 51,
+      "2": 13,
+      "3": 10,
+      "4": 1
+    },
+    "homes_by_max_original_cut_blocks": {
+      "0": 57,
+      "1": 50
+    },
+    "homes_by_longest_vertical_exposed_edge_stack": {
+      "0": 25,
+      "1": 54,
+      "2": 21,
+      "3": 6,
+      "4": 1
+    },
+    "homes_by_outside_edge_glazing_touching_saved_soil": {
+      "0": 107
+    },
+    "old_same_heading_resident_pairs_with_at_least_three_parallel_lower_wall_columns_by_clear_gap": {
+      "0": 16,
+      "1": 2,
+      "3": 1
+    },
+    "example_qualifying_street_pairs": [
+      {
+        "houses": [
+          [
+            13753,
+            21705
+          ],
+          [
+            13761,
+            21705
+          ]
+        ],
+        "clear_gap": 0,
+        "matching_lower_wall_columns": 15
+      },
+      {
+        "houses": [
+          [
+            13702,
+            21807
+          ],
+          [
+            13703,
+            21800
+          ]
+        ],
+        "clear_gap": 0,
+        "matching_lower_wall_columns": 13
+      },
+      {
+        "houses": [
+          [
+            13751,
+            21738
+          ],
+          [
+            13751,
+            21745
+          ]
+        ],
+        "clear_gap": 0,
+        "matching_lower_wall_columns": 13
+      },
+      {
+        "houses": [
+          [
+            13757,
+            21813
+          ],
+          [
+            13764,
+            21812
+          ]
+        ],
+        "clear_gap": 0,
+        "matching_lower_wall_columns": 13
+      },
+      {
+        "houses": [
+          [
+            13761,
+            21705
+          ],
+          [
+            13768,
+            21705
+          ]
+        ],
+        "clear_gap": 0,
+        "matching_lower_wall_columns": 13
+      },
+      {
+        "houses": [
+          [
+            13765,
+            21769
+          ],
+          [
+            13765,
+            21776
+          ]
+        ],
+        "clear_gap": 0,
+        "matching_lower_wall_columns": 13
+      },
+      {
+        "houses": [
+          [
+            13746,
+            21705
+          ],
+          [
+            13753,
+            21705
+          ]
+        ],
+        "clear_gap": 0,
+        "matching_lower_wall_columns": 8
+      },
+      {
+        "houses": [
+          [
+            13754,
+            21754
+          ],
+          [
+            13754,
+            21759
+          ]
+        ],
+        "clear_gap": 0,
+        "matching_lower_wall_columns": 8
+      },
+      {
+        "houses": [
+          [
+            13773,
+            21732
+          ],
+          [
+            13779,
+            21734
+          ]
+        ],
+        "clear_gap": 0,
+        "matching_lower_wall_columns": 8
+      },
+      {
+        "houses": [
+          [
+            13744,
+            21746
+          ],
+          [
+            13745,
+            21752
+          ]
+        ],
+        "clear_gap": 0,
+        "matching_lower_wall_columns": 7
+      }
+    ]
+  },
+  "limits": [
+    "No rescaling or gate reinterpretation: official OLD density comes from unchanged ward_density.py; fixed control uses literally the same dry non-public cells and absolute coordinates as release A.",
+    "Before/after true raised roof mask, no marker blocks; world data are FULL Anvil from ordinary Fabric structure starts.",
+    "Original cut/fill is difference between finished floor elevation and original native ocean-floor terrain under exact authored floor masks, not a reconstruction of block edits. Upper-terrace, roof and interior windows are not all assessed by the edge-glazing check.",
+    "Lateral pairs require same orientation and finished floor elevation, three distinct matching lateral solid wall columns at y+1,+2; finer staggered rows or open side balconies are deliberately not counted. Collision and reached-bed checks are in the separate city/world audit."
+  ]
+}

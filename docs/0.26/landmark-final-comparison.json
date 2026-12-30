@@ -1,0 +1,264 @@
+{
+  "anchor": [
+    13784,
+    21784
+  ],
+  "frame": [
+    13766,
+    21766,
+    74
+  ],
+  "road_lattice": "(7*(x−13784)+3*(z−21784))%13=0; Chebyshev radius 74 from old anchor; saved support + 2.62, same-elevation intersection for comparisons",
+  "strictness": "Every non-air/plant voxel is treated as opaque; a ray is not a continuous view or proof of attractive or uninterrupted skyline. Approximation, not a client framebuffer.",
+  "control": {
+    "world_targets": {
+      "left": [
+        [
+          13799,
+          132,
+          21729
+        ]
+      ],
+      "right": [
+        [
+          13799,
+          132,
+          21701
+        ]
+      ],
+      "rose": [
+        [
+          13794,
+          91,
+          21717
+        ],
+        [
+          13794,
+          93,
+          21717
+        ],
+        [
+          13794,
+          91,
+          21713
+        ],
+        [
+          13794,
+          93,
+          21713
+        ]
+      ]
+    },
+    "all": {
+      "stations": 303,
+      "hidden": 123,
+      "one_or_both_crowns": 159,
+      "both_crowns": 60,
+      "crown_without_rose": 111,
+      "rose": 69
+    }
+  },
+  "candidate": {
+    "world_targets": {
+      "left": [
+        [
+          13800,
+          132,
+          21729
+        ]
+      ],
+      "right": [
+        [
+          13800,
+          132,
+          21701
+        ]
+      ],
+      "rose": [
+        [
+          13795,
+          91,
+          21717
+        ],
+        [
+          13795,
+          93,
+          21717
+        ],
+        [
+          13795,
+          91,
+          21713
+        ],
+        [
+          13795,
+          93,
+          21713
+        ]
+      ]
+    },
+    "all": {
+      "stations": 270,
+      "hidden": 146,
+      "one_or_both_crowns": 107,
+      "crown_without_rose": 87,
+      "both_crowns": 29,
+      "rose": 37
+    },
+    "samples_near_new_dwellings": {
+      "stations": 86,
+      "hidden": 51,
+      "one_or_both_crowns": 31,
+      "crown_without_rose": 19,
+      "both_crowns": 14,
+      "rose": 16
+    },
+    "examples_near_new_dwellings": [
+      {
+        "x": 13703,
+        "z": 21765,
+        "floor": 65,
+        "towers": 1,
+        "rose": false,
+        "near_merchant": true,
+        "visible_crowns": [
+          "left"
+        ]
+      },
+      {
+        "x": 13704,
+        "z": 21767,
+        "floor": 65,
+        "towers": 2,
+        "rose": false,
+        "near_merchant": true,
+        "visible_crowns": [
+          "left",
+          "right"
+        ]
+      },
+      {
+        "x": 13705,
+        "z": 21782,
+        "floor": 67,
+        "towers": 2,
+        "rose": false,
+        "near_merchant": true,
+        "visible_crowns": [
+          "left",
+          "right"
+        ]
+      },
+      {
+        "x": 13706,
+        "z": 21784,
+        "floor": 67,
+        "towers": 1,
+        "rose": false,
+        "near_merchant": true,
+        "visible_crowns": [
+          "right"
+        ]
+      },
+      {
+        "x": 13709,
+        "z": 21764,
+        "floor": 64,
+        "towers": 1,
+        "rose": false,
+        "near_merchant": true,
+        "visible_crowns": [
+          "left"
+        ]
+      },
+      {
+        "x": 13709,
+        "z": 21777,
+        "floor": 67,
+        "towers": 2,
+        "rose": false,
+        "near_merchant": true,
+        "visible_crowns": [
+          "left",
+          "right"
+        ]
+      },
+      {
+        "x": 13710,
+        "z": 21766,
+        "floor": 64,
+        "towers": 2,
+        "rose": false,
+        "near_merchant": true,
+        "visible_crowns": [
+          "left",
+          "right"
+        ]
+      },
+      {
+        "x": 13710,
+        "z": 21779,
+        "floor": 67,
+        "towers": 2,
+        "rose": false,
+        "near_merchant": true,
+        "visible_crowns": [
+          "left",
+          "right"
+        ]
+      }
+    ]
+  },
+  "same_ground_control": {
+    "stations": 172,
+    "hidden": 74,
+    "one_or_both_crowns": 82,
+    "both_crowns": 27,
+    "rose": 34,
+    "crown_without_rose": 64
+  },
+  "same_ground_candidate": {
+    "stations": 172,
+    "hidden": 86,
+    "one_or_both_crowns": 74,
+    "both_crowns": 19,
+    "crown_without_rose": 61,
+    "rose": 25
+  },
+  "candidate_only_or_changed_ground": {
+    "stations": 98,
+    "hidden": 60,
+    "one_or_both_crowns": 33,
+    "crown_without_rose": 26,
+    "both_crowns": 10,
+    "rose": 12
+  },
+  "transitions": {
+    "at_least_one_crown_gained": 11,
+    "at_least_one_crown_lost": 19
+  },
+  "first_eligible_landmark_view": {
+    "pose": {
+      "name": "crown-from-merchant-lane",
+      "eyeXZ": [
+        13703,
+        21765
+      ],
+      "fixedEye": [
+        13703.5,
+        67.62,
+        21765.5
+      ],
+      "target": [
+        13800.5,
+        97.37672891333347,
+        21729.5
+      ],
+      "far": 111,
+      "height": 88,
+      "fov": 78
+    },
+    "elevation_deg": 32.09,
+    "same_floor_in_control": false
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "jar_sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+  "seed": 12345,
+  "waypoints": {
+    "forward": [
+      {
+        "name": "cloth street",
+        "command": "/tp @s 13711.5 73 21804.5 117 -6",
+        "road_y": 72,
+        "underfoot": "polished_andesite",
+        "feet": "air",
+        "head": "air"
+      },
+      {
+        "name": "bakery",
+        "command": "/tp @s 13711.5 66 21770.5 112 -15",
+        "road_y": 65,
+        "underfoot": "gravel",
+        "feet": "air",
+        "head": "air"
+      },
+      {
+        "name": "fixed camera 07: facing east",
+        "command": "/tp @s 13750.5 67 21834.5 -90 0",
+        "road_y": 66,
+        "underfoot": "gravel",
+        "feet": "air",
+        "head": "air"
+      },
+      {
+        "name": "fixed camera 08: facing south",
+        "command": "/tp @s 13737.5 69 21811.5 0 0",
+        "road_y": 68,
+        "underfoot": "gravel",
+        "feet": "air",
+        "head": "air"
+      }
+    ],
+    "reverse": [
+      {
+        "name": "cloth street",
+        "command": "/tp @s 13711.5 73 21804.5 117 -6",
+        "road_y": 72,
+        "underfoot": "polished_andesite",
+        "feet": "air",
+        "head": "air"
+      },
+      {
+        "name": "bakery",
+        "command": "/tp @s 13711.5 66 21770.5 112 -15",
+        "road_y": 65,
+        "underfoot": "gravel",
+        "feet": "air",
+        "head": "air"
+      },
+      {
+        "name": "fixed camera 07: facing east",
+        "command": "/tp @s 13750.5 67 21834.5 -90 0",
+        "road_y": 66,
+        "underfoot": "gravel",
+        "feet": "air",
+        "head": "air"
+      },
+      {
+        "name": "fixed camera 08: facing south",
+        "command": "/tp @s 13737.5 69 21811.5 0 0",
+        "road_y": 68,
+        "underfoot": "gravel",
+        "feet": "air",
+        "head": "air"
+      }
+    ]
+  },
+  "legacy_material_exception": {
+    "forward": {
+      "xyz": [
+        13825,
+        66,
+        21839
+      ],
+      "model": "v07_16_weavers_jettied_close",
+      "specified": "andesite",
+      "actual": "gravel",
+      "block_below": "cobblestone"
+    },
+    "reverse": {
+      "xyz": [
+        13825,
+        66,
+        21839
+      ],
+      "model": "v07_16_weavers_jettied_close",
+      "specified": "andesite",
+      "actual": "gravel",
+      "block_below": "cobblestone"
+    }
+  }
+}

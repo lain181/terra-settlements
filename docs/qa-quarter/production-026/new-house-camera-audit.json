@@ -1,0 +1,1286 @@
+{
+  "view_request": {
+    "v26_bakers_passage-street": {
+      "model": "v26_bakers_passage",
+      "role": 17,
+      "door": [
+        13703,
+        69,
+        21792
+      ],
+      "found_instances": 1,
+      "probe": "street",
+      "feet_candidate": [
+        13711,
+        71,
+        21795
+      ]
+    },
+    "v26_bakers_passage-side": {
+      "model": "v26_bakers_passage",
+      "role": 17,
+      "door": [
+        13703,
+        69,
+        21792
+      ],
+      "found_instances": 1,
+      "probe": "side",
+      "feet_candidate": [
+        13699,
+        71,
+        21800
+      ]
+    },
+    "v26_bakers_passage-rear": {
+      "model": "v26_bakers_passage",
+      "role": 17,
+      "door": [
+        13703,
+        69,
+        21792
+      ],
+      "found_instances": 1,
+      "probe": "rear",
+      "feet_candidate": [
+        13684,
+        69,
+        21790
+      ]
+    },
+    "v26_bakers_passage-inside": {
+      "model": "v26_bakers_passage",
+      "role": 17,
+      "door": [
+        13703,
+        69,
+        21792
+      ],
+      "found_instances": 1,
+      "probe": "inside",
+      "feet_candidate": [
+        13701,
+        70,
+        21792
+      ]
+    },
+    "v26_bakers_passage_west_end-street": {
+      "model": "v26_bakers_passage_west_end",
+      "role": 17,
+      "door": [
+        13742,
+        65,
+        21728
+      ],
+      "found_instances": 3,
+      "probe": "street",
+      "feet_candidate": [
+        13751,
+        65,
+        21732
+      ]
+    },
+    "v26_bakers_passage_west_end-side": {
+      "model": "v26_bakers_passage_west_end",
+      "role": 17,
+      "door": [
+        13742,
+        65,
+        21728
+      ],
+      "found_instances": 3,
+      "probe": "side",
+      "feet_candidate": [
+        13738,
+        65,
+        21736
+      ]
+    },
+    "v26_bakers_passage_west_end-rear": {
+      "model": "v26_bakers_passage_west_end",
+      "role": 17,
+      "door": [
+        13742,
+        65,
+        21728
+      ],
+      "found_instances": 3,
+      "probe": "rear",
+      "feet_candidate": [
+        13723,
+        66,
+        21726
+      ]
+    },
+    "v26_bakers_passage_west_end-inside": {
+      "model": "v26_bakers_passage_west_end",
+      "role": 17,
+      "door": [
+        13742,
+        65,
+        21728
+      ],
+      "found_instances": 3,
+      "probe": "inside",
+      "feet_candidate": [
+        13740,
+        66,
+        21728
+      ]
+    },
+    "v26_chartmakers_gable-street": {
+      "model": "v26_chartmakers_gable",
+      "role": 14,
+      "door": [
+        13764,
+        67,
+        21812
+      ],
+      "found_instances": 3,
+      "probe": "street",
+      "feet_candidate": [
+        13761,
+        68,
+        21821
+      ]
+    },
+    "v26_chartmakers_gable-side": {
+      "model": "v26_chartmakers_gable",
+      "role": 14,
+      "door": [
+        13764,
+        67,
+        21812
+      ],
+      "found_instances": 3,
+      "probe": "side",
+      "feet_candidate": [
+        13757,
+        68,
+        21808
+      ]
+    },
+    "v26_chartmakers_gable-rear": {
+      "model": "v26_chartmakers_gable",
+      "role": 14,
+      "door": [
+        13764,
+        67,
+        21812
+      ],
+      "found_instances": 3,
+      "probe": "rear",
+      "feet_candidate": [
+        13766,
+        68,
+        21794
+      ]
+    },
+    "v26_chartmakers_gable-inside": {
+      "model": "v26_chartmakers_gable",
+      "role": 14,
+      "door": [
+        13764,
+        67,
+        21812
+      ],
+      "found_instances": 3,
+      "probe": "inside",
+      "feet_candidate": [
+        13764,
+        68,
+        21810
+      ]
+    },
+    "v26_chartmakers_gable_west_end-street": {
+      "model": "v26_chartmakers_gable_west_end",
+      "role": 14,
+      "door": [
+        13765,
+        65,
+        21769
+      ],
+      "found_instances": 2,
+      "probe": "street",
+      "feet_candidate": [
+        13775,
+        66,
+        21772
+      ]
+    },
+    "v26_chartmakers_gable_west_end-side": {
+      "model": "v26_chartmakers_gable_west_end",
+      "role": 14,
+      "door": [
+        13765,
+        65,
+        21769
+      ],
+      "found_instances": 2,
+      "probe": "side",
+      "feet_candidate": [
+        13761,
+        66,
+        21776
+      ]
+    },
+    "v26_chartmakers_gable_west_end-rear": {
+      "model": "v26_chartmakers_gable_west_end",
+      "role": 14,
+      "door": [
+        13765,
+        65,
+        21769
+      ],
+      "found_instances": 2,
+      "probe": "rear",
+      "feet_candidate": [
+        13747,
+        64,
+        21767
+      ]
+    },
+    "v26_chartmakers_gable_west_end-inside": {
+      "model": "v26_chartmakers_gable_west_end",
+      "role": 14,
+      "door": [
+        13765,
+        65,
+        21769
+      ],
+      "found_instances": 2,
+      "probe": "inside",
+      "feet_candidate": [
+        13763,
+        66,
+        21769
+      ]
+    },
+    "v26_chartmakers_gable_west_upper-street": {
+      "model": "v26_chartmakers_gable_west_upper",
+      "role": 13,
+      "door": [
+        13751,
+        64,
+        21745
+      ],
+      "found_instances": 1,
+      "probe": "street",
+      "feet_candidate": [
+        13742,
+        65,
+        21742
+      ]
+    },
+    "v26_chartmakers_gable_west_upper-side": {
+      "model": "v26_chartmakers_gable_west_upper",
+      "role": 13,
+      "door": [
+        13751,
+        64,
+        21745
+      ],
+      "found_instances": 1,
+      "probe": "side",
+      "feet_candidate": [
+        13755,
+        65,
+        21738
+      ]
+    },
+    "v26_chartmakers_gable_west_upper-rear": {
+      "model": "v26_chartmakers_gable_west_upper",
+      "role": 13,
+      "door": [
+        13751,
+        64,
+        21745
+      ],
+      "found_instances": 1,
+      "probe": "rear",
+      "feet_candidate": [
+        13769,
+        66,
+        21747
+      ]
+    },
+    "v26_chartmakers_gable_west_upper-inside": {
+      "model": "v26_chartmakers_gable_west_upper",
+      "role": 13,
+      "door": [
+        13751,
+        64,
+        21745
+      ],
+      "found_instances": 1,
+      "probe": "inside",
+      "feet_candidate": [
+        13753,
+        65,
+        21745
+      ]
+    },
+    "v26_cloth_factors_house-street": {
+      "model": "v26_cloth_factors_house",
+      "role": 26,
+      "door": [
+        13765,
+        65,
+        21776
+      ],
+      "found_instances": 4,
+      "probe": "street",
+      "feet_candidate": [
+        13774,
+        66,
+        21779
+      ]
+    },
+    "v26_cloth_factors_house-side": {
+      "model": "v26_cloth_factors_house",
+      "role": 26,
+      "door": [
+        13765,
+        65,
+        21776
+      ],
+      "found_instances": 4,
+      "probe": "side",
+      "feet_candidate": [
+        13761,
+        67,
+        21782
+      ]
+    },
+    "v26_cloth_factors_house-rear": {
+      "model": "v26_cloth_factors_house",
+      "role": 26,
+      "door": [
+        13765,
+        65,
+        21776
+      ],
+      "found_instances": 4,
+      "probe": "rear",
+      "feet_candidate": [
+        13744,
+        66,
+        21775
+      ]
+    },
+    "v26_cloth_factors_house-inside": {
+      "model": "v26_cloth_factors_house",
+      "role": 26,
+      "door": [
+        13765,
+        65,
+        21776
+      ],
+      "found_instances": 4,
+      "probe": "inside",
+      "feet_candidate": [
+        13763,
+        66,
+        21776
+      ]
+    },
+    "v26_cloth_factors_house_east_end-street": {
+      "model": "v26_cloth_factors_house_east_end",
+      "role": 13,
+      "door": [
+        13751,
+        64,
+        21738
+      ],
+      "found_instances": 1,
+      "probe": "street",
+      "feet_candidate": [
+        13741,
+        65,
+        21735
+      ]
+    },
+    "v26_cloth_factors_house_east_end-side": {
+      "model": "v26_cloth_factors_house_east_end",
+      "role": 13,
+      "door": [
+        13751,
+        64,
+        21738
+      ],
+      "found_instances": 1,
+      "probe": "side",
+      "feet_candidate": [
+        13754,
+        65,
+        21732
+      ]
+    },
+    "v26_cloth_factors_house_east_end-rear": {
+      "model": "v26_cloth_factors_house_east_end",
+      "role": 13,
+      "door": [
+        13751,
+        64,
+        21738
+      ],
+      "found_instances": 1,
+      "probe": "rear",
+      "feet_candidate": [
+        13771,
+        65,
+        21740
+      ]
+    },
+    "v26_cloth_factors_house_east_end-inside": {
+      "model": "v26_cloth_factors_house_east_end",
+      "role": 13,
+      "door": [
+        13751,
+        64,
+        21738
+      ],
+      "found_instances": 1,
+      "probe": "inside",
+      "feet_candidate": [
+        13753,
+        65,
+        21738
+      ]
+    },
+    "v26_printers_court-street": {
+      "model": "v26_printers_court",
+      "role": 18,
+      "door": [
+        13745,
+        64,
+        21737
+      ],
+      "found_instances": 3,
+      "probe": "street",
+      "feet_candidate": [
+        13753,
+        65,
+        21739
+      ]
+    },
+    "v26_printers_court-side": {
+      "model": "v26_printers_court",
+      "role": 18,
+      "door": [
+        13745,
+        64,
+        21737
+      ],
+      "found_instances": 3,
+      "probe": "side",
+      "feet_candidate": [
+        13741,
+        65,
+        21745
+      ]
+    },
+    "v26_printers_court-rear": {
+      "model": "v26_printers_court",
+      "role": 18,
+      "door": [
+        13745,
+        64,
+        21737
+      ],
+      "found_instances": 3,
+      "probe": "rear",
+      "feet_candidate": [
+        13724,
+        66,
+        21735
+      ]
+    },
+    "v26_printers_court-inside": {
+      "model": "v26_printers_court",
+      "role": 18,
+      "door": [
+        13745,
+        64,
+        21737
+      ],
+      "found_instances": 3,
+      "probe": "inside",
+      "feet_candidate": [
+        13743,
+        65,
+        21737
+      ]
+    }
+  },
+  "actual_standing_poses": [
+    {
+      "name": "v26_bakers_passage-street",
+      "feet": [
+        13711,
+        71,
+        21795
+      ],
+      "eye": [
+        13711.5,
+        72.62,
+        21795.5
+      ],
+      "target": [
+        13701.5,
+        73,
+        21792.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 677
+      },
+      "faces": 5983
+    },
+    {
+      "name": "v26_bakers_passage-side",
+      "feet": [
+        13699,
+        71,
+        21800
+      ],
+      "eye": [
+        13699.5,
+        72.62,
+        21800.5
+      ],
+      "target": [
+        13696.5,
+        72,
+        21792.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 679
+      },
+      "faces": 6270
+    },
+    {
+      "name": "v26_bakers_passage-rear",
+      "feet": [
+        13684,
+        69,
+        21790
+      ],
+      "eye": [
+        13684.5,
+        70.62,
+        21790.5
+      ],
+      "target": [
+        13691.5,
+        72,
+        21792.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 682
+      },
+      "faces": 6184
+    },
+    {
+      "name": "v26_bakers_passage-inside",
+      "feet": [
+        13701,
+        70,
+        21792
+      ],
+      "eye": [
+        13701.5,
+        71.62,
+        21792.5
+      ],
+      "target": [
+        13691.5,
+        70.9,
+        21792.5
+      ],
+      "far": 17,
+      "fov": 81,
+      "chunk_columns": {
+        "minecraft:full": 363
+      },
+      "faces": 3009
+    },
+    {
+      "name": "v26_bakers_passage_west_end-street",
+      "feet": [
+        13751,
+        65,
+        21732
+      ],
+      "eye": [
+        13751.5,
+        66.62,
+        21732.5
+      ],
+      "target": [
+        13740.5,
+        69,
+        21728.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 681
+      },
+      "faces": 5788
+    },
+    {
+      "name": "v26_bakers_passage_west_end-side",
+      "feet": [
+        13738,
+        65,
+        21736
+      ],
+      "eye": [
+        13738.5,
+        66.62,
+        21736.5
+      ],
+      "target": [
+        13735.5,
+        68,
+        21728.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 679
+      },
+      "faces": 5901
+    },
+    {
+      "name": "v26_bakers_passage_west_end-rear",
+      "feet": [
+        13723,
+        66,
+        21726
+      ],
+      "eye": [
+        13723.5,
+        67.62,
+        21726.5
+      ],
+      "target": [
+        13730.5,
+        68,
+        21728.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 682
+      },
+      "faces": 6877
+    },
+    {
+      "name": "v26_bakers_passage_west_end-inside",
+      "feet": [
+        13740,
+        66,
+        21728
+      ],
+      "eye": [
+        13740.5,
+        67.62,
+        21728.5
+      ],
+      "target": [
+        13730.5,
+        66.9,
+        21728.5
+      ],
+      "far": 17,
+      "fov": 81,
+      "chunk_columns": {
+        "minecraft:full": 363
+      },
+      "faces": 2777
+    },
+    {
+      "name": "v26_chartmakers_gable-street",
+      "feet": [
+        13761,
+        68,
+        21821
+      ],
+      "eye": [
+        13761.5,
+        69.62,
+        21821.5
+      ],
+      "target": [
+        13764.5,
+        71,
+        21810.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 677
+      },
+      "faces": 6055
+    },
+    {
+      "name": "v26_chartmakers_gable-side",
+      "feet": [
+        13757,
+        68,
+        21808
+      ],
+      "eye": [
+        13757.5,
+        69.62,
+        21808.5
+      ],
+      "target": [
+        13764.5,
+        70,
+        21805.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 678
+      },
+      "faces": 5619
+    },
+    {
+      "name": "v26_chartmakers_gable-rear",
+      "feet": [
+        13766,
+        68,
+        21794
+      ],
+      "eye": [
+        13766.5,
+        69.62,
+        21794.5
+      ],
+      "target": [
+        13764.5,
+        70,
+        21801.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 681
+      },
+      "faces": 6093
+    },
+    {
+      "name": "v26_chartmakers_gable-inside",
+      "feet": [
+        13764,
+        68,
+        21810
+      ],
+      "eye": [
+        13764.5,
+        69.62,
+        21810.5
+      ],
+      "target": [
+        13764.5,
+        68.9,
+        21801.5
+      ],
+      "far": 17,
+      "fov": 81,
+      "chunk_columns": {
+        "minecraft:full": 363
+      },
+      "faces": 2778
+    },
+    {
+      "name": "v26_chartmakers_gable_west_end-street",
+      "feet": [
+        13775,
+        66,
+        21772
+      ],
+      "eye": [
+        13775.5,
+        67.62,
+        21772.5
+      ],
+      "target": [
+        13763.5,
+        69,
+        21769.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 682
+      },
+      "faces": 6631
+    },
+    {
+      "name": "v26_chartmakers_gable_west_end-side",
+      "feet": [
+        13761,
+        66,
+        21776
+      ],
+      "eye": [
+        13761.5,
+        67.62,
+        21776.5
+      ],
+      "target": [
+        13758.5,
+        68,
+        21769.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 678
+      },
+      "faces": 6357
+    },
+    {
+      "name": "v26_chartmakers_gable_west_end-rear",
+      "feet": [
+        13747,
+        64,
+        21767
+      ],
+      "eye": [
+        13747.5,
+        65.62,
+        21767.5
+      ],
+      "target": [
+        13754.5,
+        68,
+        21769.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 682
+      },
+      "faces": 4852
+    },
+    {
+      "name": "v26_chartmakers_gable_west_end-inside",
+      "feet": [
+        13763,
+        66,
+        21769
+      ],
+      "eye": [
+        13763.5,
+        67.62,
+        21769.5
+      ],
+      "target": [
+        13754.5,
+        66.9,
+        21769.5
+      ],
+      "far": 17,
+      "fov": 81,
+      "chunk_columns": {
+        "minecraft:full": 363
+      },
+      "faces": 3232
+    },
+    {
+      "name": "v26_chartmakers_gable_west_upper-street",
+      "feet": [
+        13742,
+        65,
+        21742
+      ],
+      "eye": [
+        13742.5,
+        66.62,
+        21742.5
+      ],
+      "target": [
+        13753.5,
+        68,
+        21745.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 677
+      },
+      "faces": 6232
+    },
+    {
+      "name": "v26_chartmakers_gable_west_upper-side",
+      "feet": [
+        13755,
+        65,
+        21738
+      ],
+      "eye": [
+        13755.5,
+        66.62,
+        21738.5
+      ],
+      "target": [
+        13758.5,
+        67,
+        21745.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 679
+      },
+      "faces": 5026
+    },
+    {
+      "name": "v26_chartmakers_gable_west_upper-rear",
+      "feet": [
+        13769,
+        66,
+        21747
+      ],
+      "eye": [
+        13769.5,
+        67.62,
+        21747.5
+      ],
+      "target": [
+        13762.5,
+        67,
+        21745.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 681
+      },
+      "faces": 6896
+    },
+    {
+      "name": "v26_chartmakers_gable_west_upper-inside",
+      "feet": [
+        13753,
+        65,
+        21745
+      ],
+      "eye": [
+        13753.5,
+        66.62,
+        21745.5
+      ],
+      "target": [
+        13762.5,
+        65.9,
+        21745.5
+      ],
+      "far": 17,
+      "fov": 81,
+      "chunk_columns": {
+        "minecraft:full": 363
+      },
+      "faces": 2541
+    },
+    {
+      "name": "v26_cloth_factors_house-street",
+      "feet": [
+        13774,
+        66,
+        21779
+      ],
+      "eye": [
+        13774.5,
+        67.62,
+        21779.5
+      ],
+      "target": [
+        13763.5,
+        69,
+        21776.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 677
+      },
+      "faces": 6925
+    },
+    {
+      "name": "v26_cloth_factors_house-side",
+      "feet": [
+        13761,
+        67,
+        21782
+      ],
+      "eye": [
+        13761.5,
+        68.62,
+        21782.5
+      ],
+      "target": [
+        13758.5,
+        68,
+        21776.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 683
+      },
+      "faces": 5743
+    },
+    {
+      "name": "v26_cloth_factors_house-rear",
+      "feet": [
+        13744,
+        66,
+        21775
+      ],
+      "eye": [
+        13744.5,
+        67.62,
+        21775.5
+      ],
+      "target": [
+        13752.5,
+        68,
+        21776.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 685
+      },
+      "faces": 5499
+    },
+    {
+      "name": "v26_cloth_factors_house-inside",
+      "feet": [
+        13763,
+        66,
+        21776
+      ],
+      "eye": [
+        13763.5,
+        67.62,
+        21776.5
+      ],
+      "target": [
+        13752.5,
+        66.9,
+        21776.5
+      ],
+      "far": 17,
+      "fov": 81,
+      "chunk_columns": {
+        "minecraft:full": 363
+      },
+      "faces": 3358
+    },
+    {
+      "name": "v26_cloth_factors_house_east_end-street",
+      "feet": [
+        13741,
+        65,
+        21735
+      ],
+      "eye": [
+        13741.5,
+        66.62,
+        21735.5
+      ],
+      "target": [
+        13753.5,
+        68,
+        21738.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 683
+      },
+      "faces": 6391
+    },
+    {
+      "name": "v26_cloth_factors_house_east_end-side",
+      "feet": [
+        13754,
+        65,
+        21732
+      ],
+      "eye": [
+        13754.5,
+        66.62,
+        21732.5
+      ],
+      "target": [
+        13758.5,
+        67,
+        21738.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 683
+      },
+      "faces": 5775
+    },
+    {
+      "name": "v26_cloth_factors_house_east_end-rear",
+      "feet": [
+        13771,
+        65,
+        21740
+      ],
+      "eye": [
+        13771.5,
+        66.62,
+        21740.5
+      ],
+      "target": [
+        13764.5,
+        67,
+        21738.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 681
+      },
+      "faces": 6582
+    },
+    {
+      "name": "v26_cloth_factors_house_east_end-inside",
+      "feet": [
+        13753,
+        65,
+        21738
+      ],
+      "eye": [
+        13753.5,
+        66.62,
+        21738.5
+      ],
+      "target": [
+        13764.5,
+        65.9,
+        21738.5
+      ],
+      "far": 17,
+      "fov": 81,
+      "chunk_columns": {
+        "minecraft:full": 363
+      },
+      "faces": 2714
+    },
+    {
+      "name": "v26_printers_court-street",
+      "feet": [
+        13753,
+        65,
+        21739
+      ],
+      "eye": [
+        13753.5,
+        66.62,
+        21739.5
+      ],
+      "target": [
+        13743.5,
+        68,
+        21737.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 676
+      },
+      "faces": 6067
+    },
+    {
+      "name": "v26_printers_court-side",
+      "feet": [
+        13741,
+        65,
+        21745
+      ],
+      "eye": [
+        13741.5,
+        66.62,
+        21745.5
+      ],
+      "target": [
+        13738.5,
+        67,
+        21737.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 679
+      },
+      "faces": 6031
+    },
+    {
+      "name": "v26_printers_court-rear",
+      "feet": [
+        13724,
+        66,
+        21735
+      ],
+      "eye": [
+        13724.5,
+        67.62,
+        21735.5
+      ],
+      "target": [
+        13731.5,
+        67,
+        21737.5
+      ],
+      "far": 26,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 682
+      },
+      "faces": 6794
+    },
+    {
+      "name": "v26_printers_court-inside",
+      "feet": [
+        13743,
+        65,
+        21737
+      ],
+      "eye": [
+        13743.5,
+        66.62,
+        21737.5
+      ],
+      "target": [
+        13731.5,
+        65.9,
+        21737.5
+      ],
+      "far": 17,
+      "fov": 81,
+      "chunk_columns": {
+        "minecraft:full": 363
+      },
+      "faces": 2839
+    }
+  ]
+}

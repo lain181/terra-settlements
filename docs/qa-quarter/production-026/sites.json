@@ -1,0 +1,47 @@
+{
+  "jar_sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+  "aliases_or_recipes_without_independent_source_mask": [
+    "v07_21_guild_v07_09_civic_courthouse",
+    "v07_21_guild_v07_09_civic_town_hall_mirrored",
+    "v07_21_guild_v07_09_place_covered_market_mirrored"
+  ],
+  "original_ground_under_exact_native_authored_floors": {
+    "nonresident": {
+      "count": 1,
+      "max_fill": 3,
+      "max_cut": 1,
+      "houses_over_preexisting_water": 0
+    },
+    "resident": {
+      "count": 107,
+      "max_fill": 4,
+      "max_cut": 1,
+      "houses_over_preexisting_water": 0
+    }
+  },
+  "largest_sites": [
+    {
+      "xyz_id": [
+        13703,
+        69,
+        21792,
+        "v26_bakers_passage"
+      ],
+      "max_fill": 4,
+      "max_cut": 1,
+      "wet_floor_columns": 0
+    }
+  ],
+  "native_road_surface_minus_original_floor_on_dry_land": {
+    "-3": 41,
+    "-2": 56,
+    "-1": 405,
+    "0": 4096,
+    "1": 469,
+    "2": 63,
+    "3": 6
+  },
+  "serialized_road_cells_above_original_water": 0,
+  "unmeasured_road_columns": 0,
+  "limits": "Nonresident authored floor masks include outlying forecourts/plinths; procedural gardens/parks/recipe lots without authored masks are not scored. A road crossing water is not automatically an artificial fill."
+}

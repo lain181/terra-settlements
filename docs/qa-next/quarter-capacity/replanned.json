@@ -1,0 +1,31 @@
+{
+  "note": "Feasibility scenario, NOT in-game generated coverage or global optimum. Existing 0.25 civic/heritage and paved network retained, generic v22 residential removal charged in full against OLD even if partially intersected; new street area never deducted from denominator. Source structural masks of four new buildings, no fake closed-yard footprint. 2-wide max-grade-one alley anchored to native roads, whole plot dry and bearing, span <=3, native entrance/floor grade <=1. Native roof/passability/collision/repetition plus street-level QA still required. Four structures alone cannot replace a diverse catalogue.",
+  "baseline_jar": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+  "native_survey_sha256": "0c946cc1bf12dcb28f10f2fe147938488ff122486aa04102e2acaa01a417606c",
+  "blueprint_sha256": {
+    "v26_bakers_passage": "c759491f134bcb7313b3209705e14a555c5b84b4510b3364178a225391f22c5b",
+    "v26_chartmakers_gable": "4d062fd6ba3eaa97aed18bc6f660446117355044e8fadce984497be9df9dd362",
+    "v26_cloth_factors_house": "eb919008d801910084be8a21cba5432d91e1662614ca89cf3640cc869dcac7d4",
+    "v26_printers_court": "7b3bf0d0acdfbbe2091e949cbaf1cc06e411c176313b97f7712b07fc2a532ec2"
+  },
+  "old_fixed_dry_land": 11777,
+  "native_roof": 3145,
+  "movable_minor_decor": false,
+  "old_roof_in_replaceable_generic_homes": 2435,
+  "original_reference_roof_by_model": {
+    "v26_bakers_passage": 106,
+    "v26_chartmakers_gable": 75,
+    "v26_cloth_factors_house": 91,
+    "v26_printers_court": 121
+  },
+  "hypothetical_street_replan": false,
+  "original_connected_road_cells": 5703,
+  "retained_road_cells": 5703,
+  "retained_terminal_count": 0,
+  "missing_terminal_origins": [],
+  "candidates": 0,
+  "top": null,
+  "compatible_examples": [],
+  "total_net_new_old_source_roof": 0,
+  "projected_old_pct_fixed_baseline_denominator": 26.7
+}

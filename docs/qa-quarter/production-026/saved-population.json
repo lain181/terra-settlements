@@ -1,0 +1,149 @@
+{
+  "0.25": {
+    "jar_sha256": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+    "xz": [
+      13784,
+      21784
+    ],
+    "extent_chunks": [
+      855,
+      1354,
+      867,
+      1368
+    ],
+    "resident_marked_houses": 90,
+    "villager_entities": 90,
+    "unique_entity_uuids": 90,
+    "living_positive_health": 90,
+    "uuid_set_digest": "664d8a9eafcf6287948a9244fbc5066eefaeff98105ca71bc7ad7fbc6d719be4",
+    "saved_professions": {
+      "minecraft:armorer": 6,
+      "minecraft:butcher": 15,
+      "minecraft:cartographer": 11,
+      "minecraft:cleric": 3,
+      "minecraft:farmer": 10,
+      "minecraft:fisherman": 29,
+      "minecraft:none": 5,
+      "minecraft:shepherd": 11
+    },
+    "saved_brain_memory_counts": {
+      "minecraft:home": 90,
+      "minecraft:job_site": 85,
+      "minecraft:potential_job_site": 5
+    },
+    "registered_pois": {
+      "minecraft:armorer": 7,
+      "minecraft:butcher": 20,
+      "minecraft:cartographer": 12,
+      "minecraft:cleric": 4,
+      "minecraft:farmer": 18,
+      "minecraft:fisherman": 352,
+      "minecraft:home": 133,
+      "minecraft:leatherworker": 4,
+      "minecraft:librarian": 11,
+      "minecraft:lightning_rod": 4,
+      "minecraft:meeting": 2,
+      "minecraft:shepherd": 24
+    },
+    "fully_occupied_tickets": {},
+    "limit": "Real stop-time Anvil entity/POI snapshot, not one-to-one household assignment, walking simulation, autonomous work demonstration or permanent population count."
+  },
+  "candidate": {
+    "jar_sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+    "xz": [
+      13784,
+      21784
+    ],
+    "extent_chunks": [
+      854,
+      1354,
+      867,
+      1368
+    ],
+    "resident_marked_houses": 107,
+    "villager_entities": 107,
+    "unique_entity_uuids": 107,
+    "living_positive_health": 107,
+    "uuid_set_digest": "af167797be5bafe4112e7a025ea7f0c37de326dcec391130dc3596face5cdce3",
+    "saved_professions": {
+      "minecraft:armorer": 6,
+      "minecraft:butcher": 13,
+      "minecraft:cartographer": 14,
+      "minecraft:cleric": 1,
+      "minecraft:farmer": 12,
+      "minecraft:fisherman": 43,
+      "minecraft:none": 4,
+      "minecraft:shepherd": 14
+    },
+    "saved_brain_memory_counts": {
+      "minecraft:home": 107,
+      "minecraft:job_site": 103,
+      "minecraft:potential_job_site": 4
+    },
+    "registered_pois": {
+      "minecraft:armorer": 6,
+      "minecraft:butcher": 25,
+      "minecraft:cartographer": 24,
+      "minecraft:cleric": 5,
+      "minecraft:farmer": 20,
+      "minecraft:fisherman": 349,
+      "minecraft:home": 146,
+      "minecraft:leatherworker": 12,
+      "minecraft:librarian": 34,
+      "minecraft:lightning_rod": 4,
+      "minecraft:meeting": 2,
+      "minecraft:shepherd": 22
+    },
+    "fully_occupied_tickets": {},
+    "limit": "Real stop-time Anvil entity/POI snapshot, not one-to-one household assignment, walking simulation, autonomous work demonstration or permanent population count."
+  },
+  "0.25 reopened": {
+    "jar_sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+    "xz": [
+      13784,
+      21784
+    ],
+    "extent_chunks": [
+      855,
+      1354,
+      867,
+      1368
+    ],
+    "resident_marked_houses": 90,
+    "villager_entities": 90,
+    "unique_entity_uuids": 90,
+    "living_positive_health": 90,
+    "uuid_set_digest": "664d8a9eafcf6287948a9244fbc5066eefaeff98105ca71bc7ad7fbc6d719be4",
+    "saved_professions": {
+      "minecraft:armorer": 6,
+      "minecraft:butcher": 15,
+      "minecraft:cartographer": 11,
+      "minecraft:cleric": 3,
+      "minecraft:farmer": 10,
+      "minecraft:fisherman": 31,
+      "minecraft:none": 2,
+      "minecraft:shepherd": 12
+    },
+    "saved_brain_memory_counts": {
+      "minecraft:home": 90,
+      "minecraft:job_site": 88,
+      "minecraft:potential_job_site": 2
+    },
+    "registered_pois": {
+      "minecraft:armorer": 7,
+      "minecraft:butcher": 20,
+      "minecraft:cartographer": 12,
+      "minecraft:cleric": 4,
+      "minecraft:farmer": 18,
+      "minecraft:fisherman": 352,
+      "minecraft:home": 133,
+      "minecraft:leatherworker": 4,
+      "minecraft:librarian": 11,
+      "minecraft:lightning_rod": 4,
+      "minecraft:meeting": 2,
+      "minecraft:shepherd": 24
+    },
+    "fully_occupied_tickets": {},
+    "limit": "Real stop-time Anvil entity/POI snapshot, not one-to-one household assignment, walking simulation, autonomous work demonstration or permanent population count."
+  }
+}

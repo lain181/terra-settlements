@@ -1,0 +1,460 @@
+{
+  "run_results": [
+    {
+      "native_sha256": "2727deacc88a90557c37039a0e8e3b4580cc271a0d51747ad7870434f65a2f2a",
+      "reversed": false,
+      "seed": 12345,
+      "city": [
+        13784,
+        21784
+      ],
+      "model": "v07_24_atelier_cathedral",
+      "origin": [
+        13794,
+        65,
+        21715
+      ],
+      "source_nonair_block_ids_checked": 27551,
+      "block_id_mismatches": 16,
+      "pairs": [
+        [
+          "red_carpet",
+          "water",
+          15
+        ],
+        [
+          "calcite",
+          "water",
+          1
+        ]
+      ],
+      "examples": [
+        [
+          [
+            13799,
+            66,
+            21717
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13799,
+            66,
+            21716
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13799,
+            66,
+            21715
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13799,
+            66,
+            21714
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13799,
+            66,
+            21713
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13800,
+            66,
+            21717
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13800,
+            66,
+            21716
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13800,
+            66,
+            21715
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13800,
+            66,
+            21714
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13801,
+            66,
+            21717
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13801,
+            66,
+            21716
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13801,
+            66,
+            21715
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13802,
+            66,
+            21717
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13802,
+            66,
+            21716
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13803,
+            66,
+            21717
+          ],
+          "red_carpet",
+          "water"
+        ],
+        [
+          [
+            13798,
+            85,
+            21722
+          ],
+          "calcite",
+          "water"
+        ]
+      ],
+      "authored_red_carpet_result": {
+        "water": 15,
+        "red_carpet": 210
+      },
+      "above_floor_in_authored_envelope_fluid_cells": 104,
+      "fluid_source_blocks": [
+        [
+          13798,
+          85,
+          21722
+        ]
+      ],
+      "fluid_examples": [
+        [
+          [
+            13794,
+            66,
+            21722
+          ],
+          "water",
+          {
+            "level": "7"
+          }
+        ],
+        [
+          [
+            13798,
+            85,
+            21722
+          ],
+          "water",
+          {}
+        ],
+        [
+          [
+            13799,
+            66,
+            21722
+          ],
+          "water",
+          {
+            "level": "4"
+          }
+        ],
+        [
+          [
+            13799,
+            75,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ],
+        [
+          [
+            13799,
+            76,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ],
+        [
+          [
+            13799,
+            77,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ],
+        [
+          [
+            13799,
+            78,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ],
+        [
+          [
+            13799,
+            79,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ],
+        [
+          [
+            13799,
+            80,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ],
+        [
+          [
+            13799,
+            81,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ]
+      ]
+    },
+    {
+      "native_sha256": "2727deacc88a90557c37039a0e8e3b4580cc271a0d51747ad7870434f65a2f2a",
+      "reversed": true,
+      "seed": 12345,
+      "city": [
+        13784,
+        21784
+      ],
+      "model": "v07_24_atelier_cathedral",
+      "origin": [
+        13794,
+        65,
+        21715
+      ],
+      "source_nonair_block_ids_checked": 27551,
+      "block_id_mismatches": 1,
+      "pairs": [
+        [
+          "calcite",
+          "water",
+          1
+        ]
+      ],
+      "examples": [
+        [
+          [
+            13798,
+            85,
+            21722
+          ],
+          "calcite",
+          "water"
+        ]
+      ],
+      "authored_red_carpet_result": {
+        "red_carpet": 225
+      },
+      "above_floor_in_authored_envelope_fluid_cells": 28,
+      "fluid_source_blocks": [
+        [
+          13798,
+          85,
+          21722
+        ]
+      ],
+      "fluid_examples": [
+        [
+          [
+            13798,
+            85,
+            21722
+          ],
+          "water",
+          {}
+        ],
+        [
+          [
+            13799,
+            75,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ],
+        [
+          [
+            13799,
+            76,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ],
+        [
+          [
+            13799,
+            77,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ],
+        [
+          [
+            13799,
+            78,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ],
+        [
+          [
+            13799,
+            79,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ],
+        [
+          [
+            13799,
+            80,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ],
+        [
+          [
+            13799,
+            81,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ],
+        [
+          [
+            13799,
+            82,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ],
+        [
+          [
+            13799,
+            83,
+            21722
+          ],
+          "water",
+          {
+            "level": "8"
+          }
+        ]
+      ]
+    }
+  ],
+  "expect_dry": false,
+  "expected_dry_gate_passed": null,
+  "scope": "All source block names, and every cell from floor+1 to highest authored block in its own authored column. Not a dynamic fluid simulation or a claim about untested worlds."
+}

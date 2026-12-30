@@ -1,0 +1,192 @@
+{
+  "first": {
+    "jar_sha256": "147460292a3747342c7ec921ad7449950b2c3b539e14c5c0ffbf1574dc363dca",
+    "three_flanks": {
+      "chartmaker-72-road-eyes": {
+        "door": [
+          13765,
+          65,
+          21769
+        ],
+        "structural_id": "v26_chartmakers_gable",
+        "local_side": -1,
+        "exterior_upper_states": [
+          "bricks",
+          "bricks",
+          "bricks",
+          "bricks"
+        ],
+        "lower_recessed_or_surface_states": [
+          "flower_pot",
+          "air",
+          "air",
+          "air"
+        ],
+        "exterior_lower_states": [
+          "tuff_bricks",
+          "tuff_bricks",
+          "bricks",
+          "bricks"
+        ],
+        "local_wicket": [
+          "tuff_bricks"
+        ]
+      },
+      "chartmaker-103-road-eyes": {
+        "door": [
+          13779,
+          63,
+          21734
+        ],
+        "structural_id": "v26_chartmakers_gable",
+        "local_side": -1,
+        "exterior_upper_states": [
+          "bricks",
+          "bricks",
+          "bricks",
+          "bricks"
+        ],
+        "lower_recessed_or_surface_states": [
+          "flower_pot",
+          "air",
+          "air",
+          "air"
+        ],
+        "exterior_lower_states": [
+          "tuff_bricks",
+          "tuff_bricks",
+          "bricks",
+          "bricks"
+        ],
+        "local_wicket": [
+          "tuff_bricks"
+        ]
+      },
+      "printer-7-road-eyes": {
+        "door": [
+          13745,
+          64,
+          21737
+        ],
+        "structural_id": "v26_printers_court",
+        "local_side": 1,
+        "exterior_upper_states": [
+          "packed_mud",
+          "packed_mud",
+          "packed_mud",
+          "packed_mud",
+          "packed_mud",
+          "packed_mud",
+          "packed_mud",
+          "packed_mud"
+        ],
+        "lower_recessed_or_surface_states": [
+          "packed_mud",
+          "packed_mud"
+        ],
+        "exterior_lower_states": [
+          "packed_mud",
+          "packed_mud"
+        ],
+        "local_wicket": [
+          "mud_bricks"
+        ]
+      }
+    }
+  },
+  "revised": {
+    "jar_sha256": "2727deacc88a90557c37039a0e8e3b4580cc271a0d51747ad7870434f65a2f2a",
+    "three_flanks": {
+      "chartmaker-72-road-eyes": {
+        "door": [
+          13765,
+          65,
+          21769
+        ],
+        "structural_id": "v26_chartmakers_gable_west_end",
+        "local_side": -1,
+        "exterior_upper_states": [
+          "glass_pane",
+          "glass_pane",
+          "glass_pane",
+          "glass_pane"
+        ],
+        "lower_recessed_or_surface_states": [
+          "glass_pane",
+          "glass_pane",
+          "glass_pane",
+          "glass_pane"
+        ],
+        "exterior_lower_states": [
+          "air",
+          "air",
+          "air",
+          "air"
+        ],
+        "local_wicket": [
+          "spruce_fence_gate"
+        ]
+      },
+      "chartmaker-103-road-eyes": {
+        "door": [
+          13779,
+          63,
+          21734
+        ],
+        "structural_id": "v26_chartmakers_gable_west_end",
+        "local_side": -1,
+        "exterior_upper_states": [
+          "glass_pane",
+          "glass_pane",
+          "glass_pane",
+          "glass_pane"
+        ],
+        "lower_recessed_or_surface_states": [
+          "glass_pane",
+          "glass_pane",
+          "glass_pane",
+          "glass_pane"
+        ],
+        "exterior_lower_states": [
+          "air",
+          "air",
+          "air",
+          "air"
+        ],
+        "local_wicket": [
+          "spruce_fence_gate"
+        ]
+      },
+      "printer-7-road-eyes": {
+        "door": [
+          13745,
+          64,
+          21737
+        ],
+        "structural_id": "v26_printers_court",
+        "local_side": 1,
+        "exterior_upper_states": [
+          "packed_mud",
+          "packed_mud",
+          "packed_mud",
+          "packed_mud",
+          "packed_mud",
+          "packed_mud",
+          "packed_mud",
+          "packed_mud"
+        ],
+        "lower_recessed_or_surface_states": [
+          "packed_mud",
+          "packed_mud"
+        ],
+        "exterior_lower_states": [
+          "packed_mud",
+          "packed_mud"
+        ],
+        "local_wicket": [
+          "mud_bricks"
+        ]
+      }
+    }
+  }
+}

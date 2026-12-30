@@ -1,0 +1,459 @@
+{
+  "frozen_mask": {
+    "seed": 12345,
+    "world_type": "minecraft:normal",
+    "xz": [
+      13784,
+      21784
+    ],
+    "survey_axis": 1,
+    "baseline_jar_sha256": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+    "candidate_jar_sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+    "OLD": {
+      "denominator": 11777,
+      "before": 3145,
+      "after": 3464,
+      "before_pct": 26.7,
+      "after_pct": 29.41,
+      "newly_covered": 1736,
+      "no_longer_covered": 1417,
+      "net": 319
+    },
+    "OLD_R32": {
+      "denominator": 2093,
+      "before": 529,
+      "after": 686,
+      "before_pct": 25.27,
+      "after_pct": 32.78,
+      "newly_covered": 396,
+      "no_longer_covered": 239,
+      "net": 157
+    }
+  },
+  "frontage": {
+    "new_ids_by_lots": {
+      "v26_chartmakers_gable": 3,
+      "v26_cloth_factors_house": 4,
+      "v26_chartmakers_gable_west_end": 2,
+      "v26_chartmakers_gable_west_upper": 1,
+      "v26_cloth_factors_house_east_end": 1,
+      "v26_printers_court": 3,
+      "v26_bakers_passage_west_end": 3,
+      "v26_bakers_passage": 1
+    },
+    "new_originals_by_family": {
+      "v26_chartmakers_gable": 6,
+      "v26_cloth_factors_house": 5,
+      "v26_printers_court": 3,
+      "v26_bakers_passage": 4
+    },
+    "nominal_side_neighbors": 40,
+    "sustained_native_wall_pairs": 40,
+    "checked_flank_window_door_and_gate_voxels": 43,
+    "upper_flank_windows_with_two_column_sightline_checked": 28,
+    "blocked_upper_flank_sightlines": 0,
+    "blocked_upper_flank_examples": [],
+    "land_or_wall_against_new_flank_openings": 0,
+    "outside_new_flank_aperture_examples": [],
+    "blind_unbroken_flanks_with_two_clear_blocks_outside": [
+      [
+        [
+          "v26_printers_court",
+          13745,
+          64,
+          21737
+        ],
+        1,
+        7
+      ],
+      [
+        [
+          "v26_printers_court",
+          13753,
+          66,
+          21705
+        ],
+        1,
+        8
+      ],
+      [
+        [
+          "v26_printers_court",
+          13704,
+          67,
+          21783
+        ],
+        -1,
+        9
+      ],
+      [
+        [
+          "v26_cloth_factors_house",
+          13703,
+          70,
+          21800
+        ],
+        -1,
+        7
+      ]
+    ],
+    "blind_flank_note": "Candidate clue only: an aperture-free flank with >=6 consecutive wall columns and two empty columns outside at levels 2 and 3. May be a legitimate firebreak; not a hard fail.",
+    "sustained_pairs_involving_new": 16,
+    "contact_note": "Count distinct touching houses, not shared voxels. >=3 successive depth columns; >=3/4 low storey levels per column solid on BOTH sides in BOTH original building geometry and native save. Not proof of a structural fire rating.",
+    "contact_pairs_involving_new": [
+      {
+        "lots": [
+          [
+            "v26_chartmakers_gable",
+            13764,
+            67,
+            21812
+          ],
+          [
+            "v26_cloth_factors_house",
+            13757,
+            67,
+            21813
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 13,
+        "length_with_solid_low_wall": 8,
+        "longest_consecutive_solid_low_wall": 8,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_chartmakers_gable",
+            13764,
+            67,
+            21812
+          ],
+          [
+            "v22_row_guild_22",
+            13770,
+            66,
+            21815
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 5,
+        "length_with_solid_low_wall": 5,
+        "longest_consecutive_solid_low_wall": 5,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_cloth_factors_house",
+            13757,
+            67,
+            21813
+          ],
+          [
+            "v22_row_guild_17",
+            13751,
+            68,
+            21812
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 8,
+        "length_with_solid_low_wall": 8,
+        "longest_consecutive_solid_low_wall": 8,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_chartmakers_gable_west_end",
+            13765,
+            65,
+            21769
+          ],
+          [
+            "v26_cloth_factors_house",
+            13765,
+            65,
+            21776
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 13,
+        "length_with_solid_low_wall": 9,
+        "longest_consecutive_solid_low_wall": 9,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_cloth_factors_house",
+            13765,
+            65,
+            21776
+          ],
+          [
+            "v22_row_guild_19",
+            13763,
+            66,
+            21782
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 8,
+        "length_with_solid_low_wall": 7,
+        "longest_consecutive_solid_low_wall": 7,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_chartmakers_gable_west_upper",
+            13751,
+            64,
+            21745
+          ],
+          [
+            "v26_cloth_factors_house_east_end",
+            13751,
+            64,
+            21738
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 13,
+        "length_with_solid_low_wall": 9,
+        "longest_consecutive_solid_low_wall": 9,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_printers_court",
+            13745,
+            64,
+            21737
+          ],
+          [
+            "v26_bakers_passage_west_end",
+            13742,
+            65,
+            21728
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 13,
+        "length_with_solid_low_wall": 8,
+        "longest_consecutive_solid_low_wall": 8,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_chartmakers_gable_west_end",
+            13779,
+            63,
+            21734
+          ],
+          [
+            "v22_row_guild_20",
+            13773,
+            63,
+            21732
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 8,
+        "length_with_solid_low_wall": 8,
+        "longest_consecutive_solid_low_wall": 8,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_bakers_passage_west_end",
+            13776,
+            65,
+            21704
+          ],
+          [
+            "v26_chartmakers_gable",
+            13768,
+            66,
+            21705
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 12,
+        "length_with_solid_low_wall": 8,
+        "longest_consecutive_solid_low_wall": 8,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_chartmakers_gable",
+            13768,
+            66,
+            21705
+          ],
+          [
+            "v26_cloth_factors_house",
+            13761,
+            66,
+            21705
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 13,
+        "length_with_solid_low_wall": 9,
+        "longest_consecutive_solid_low_wall": 9,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_cloth_factors_house",
+            13761,
+            66,
+            21705
+          ],
+          [
+            "v26_printers_court",
+            13753,
+            66,
+            21705
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 15,
+        "length_with_solid_low_wall": 12,
+        "longest_consecutive_solid_low_wall": 9,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_printers_court",
+            13753,
+            66,
+            21705
+          ],
+          [
+            "v22_row_guild_00",
+            13746,
+            66,
+            21705
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 8,
+        "length_with_solid_low_wall": 6,
+        "longest_consecutive_solid_low_wall": 6,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_printers_court",
+            13704,
+            67,
+            21783
+          ],
+          [
+            "v26_bakers_passage",
+            13703,
+            69,
+            21792
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 14,
+        "length_with_solid_low_wall": 10,
+        "longest_consecutive_solid_low_wall": 5,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_bakers_passage",
+            13703,
+            69,
+            21792
+          ],
+          [
+            "v26_cloth_factors_house",
+            13703,
+            70,
+            21800
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 14,
+        "length_with_solid_low_wall": 8,
+        "longest_consecutive_solid_low_wall": 8,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_cloth_factors_house",
+            13703,
+            70,
+            21800
+          ],
+          [
+            "v26_chartmakers_gable",
+            13702,
+            70,
+            21807
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 13,
+        "length_with_solid_low_wall": 8,
+        "longest_consecutive_solid_low_wall": 8,
+        "blocked_flank_window_or_door_voxels": 0
+      },
+      {
+        "lots": [
+          [
+            "v26_bakers_passage_west_end",
+            13701,
+            65,
+            21766
+          ],
+          [
+            "v22_row_guild_09",
+            13706,
+            66,
+            21774
+          ]
+        ],
+        "involves_new": true,
+        "overlapping_front_to_back_extent": 4,
+        "length_with_solid_low_wall": 4,
+        "longest_consecutive_solid_low_wall": 4,
+        "blocked_flank_window_or_door_voxels": 0
+      }
+    ],
+    "blocked_flank_examples_involving_new": [],
+    "structural_block_positions_requiring_two_pieces_involving_new": 0,
+    "overlap_examples": [],
+    "other_grade_operations_touching_authored_structure_involving_new": 0,
+    "grade_examples": [],
+    "new_saved_structure_cells_checked": 7863,
+    "new_source_structure_now_non_structure_cells": 0,
+    "missing_examples": [],
+    "new_nonair_source_block_ids_checked": 10789,
+    "new_exact_block_id_mismatches": 0,
+    "block_id_changes": [],
+    "block_id_change_examples": [],
+    "new_unreachable_bed_or_front_entrances_grid_check": [],
+    "unresolved_asset_identifiers_outside_authored_index": [],
+    "scope": "Contour apron kinds 1/2 and original masonry, timber, stairs and slab voxels. Player door-to-bed test is the legacy 2-block grid verifier; pair with registered collision shapes and reverse chunk-order comparison. Omitted unresolved synthetic palette aliases, non-modelled structures and furniture."
+  },
+  "gate_enabled": true,
+  "failed_checks": []
+}

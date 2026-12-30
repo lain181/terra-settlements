@@ -1,0 +1,506 @@
+{
+  "scope": "Fresh normal Minecraft Java 26.3 / Fabric 0.20.1. Seed 12345; ordinary /forceload start discovery and full generated bounds, /locate confirmation, save and clean server exit. No /place, edits or terrain mocks. See ../normal-town-controls-0.26.md.",
+  "binary_sha256": {
+    "v025": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+    "rough_candidate": "147460292a3747342c7ec921ad7449950b2c3b539e14c5c0ffbf1574dc363dca",
+    "v026_release": "2727deacc88a90557c37039a0e8e3b4580cc271a0d51747ad7870434f65a2f2a",
+    "research_floor_mask_disabled": "0a2f2c8ec5ad7da780fbaf1821f29f76274dab64ef654fbd129907cdfe68a0eb"
+  },
+  "sites": {
+    "coast": {
+      "structure": "terra_settlements:market_town",
+      "start_xz": [
+        8552,
+        9064
+      ],
+      "canonical_children_sha256": {
+        "baseline": "6c703312c0ad2e294e3a85e955b50c82197fa1b1887af6f83b575ee6adf3e518",
+        "frozen": "d7cfe2ed9cdbf3f6fc5a02725a2f3a3b4e711c14ea5aec3cfd5fa0b7915cad3e",
+        "release": "d7cfe2ed9cdbf3f6fc5a02725a2f3a3b4e711c14ea5aec3cfd5fa0b7915cad3e",
+        "no-guard": "6c703312c0ad2e294e3a85e955b50c82197fa1b1887af6f83b575ee6adf3e518"
+      },
+      "runs": {
+        "baseline": {
+          "jar_key": "v025",
+          "houses": 12,
+          "children": 81,
+          "full_chunks": {
+            "minecraft:full": 72
+          },
+          "located_xz": [
+            8544,
+            9056
+          ],
+          "canonical_v26_houses": 0,
+          "public_columns": {
+            "planned_road_columns": 1615,
+            "walkable_road_columns": 1603,
+            "main_connected_road_columns": 1603,
+            "direct_resident_fronts_connected": 12,
+            "total_resident_fronts": 12
+          },
+          "player_walk": {
+            "unknown_states": [],
+            "started": 12,
+            "entered_middle": 12,
+            "total_residents": 12
+          },
+          "unchanged_special_addresses": [
+            {
+              "id": "v25_rombik_dyers_lodging",
+              "xyz": [
+                8572,
+                65,
+                9095
+              ]
+            },
+            {
+              "id": "v25_trek_tidewatch",
+              "xyz": [
+                8566,
+                64,
+                9023
+              ]
+            },
+            {
+              "id": "v25_port_loom_court",
+              "xyz": [
+                8587,
+                65,
+                9089
+              ]
+            }
+          ],
+          "changed_resident_test": [
+            {
+              "id": "v17_rural_hearth_croft",
+              "xyz": [
+                8509,
+                63,
+                9047
+              ],
+              "front_start": true,
+              "reached_middle": true,
+              "targets": {
+                "job": [
+                  3,
+                  3
+                ],
+                "bed": [
+                  2,
+                  2
+                ]
+              }
+            },
+            {
+              "id": "v17_rural_hearth_croft",
+              "xyz": [
+                8560,
+                70,
+                9004
+              ],
+              "front_start": true,
+              "reached_middle": true,
+              "targets": {
+                "job": [
+                  3,
+                  3
+                ],
+                "bed": [
+                  2,
+                  2
+                ]
+              }
+            }
+          ]
+        },
+        "release": {
+          "jar_key": "v026_release",
+          "houses": 12,
+          "children": 82,
+          "full_chunks": {
+            "minecraft:full": 72
+          },
+          "located_xz": [
+            8544,
+            9056
+          ],
+          "canonical_v26_houses": 0,
+          "public_columns": {
+            "planned_road_columns": 1621,
+            "walkable_road_columns": 1610,
+            "main_connected_road_columns": 1610,
+            "direct_resident_fronts_connected": 12,
+            "total_resident_fronts": 12
+          },
+          "player_walk": {
+            "unknown_states": [],
+            "started": 12,
+            "entered_middle": 12,
+            "total_residents": 12
+          },
+          "unchanged_special_addresses": [
+            {
+              "id": "v25_rombik_dyers_lodging",
+              "xyz": [
+                8572,
+                65,
+                9095
+              ]
+            },
+            {
+              "id": "v25_trek_tidewatch",
+              "xyz": [
+                8566,
+                64,
+                9023
+              ]
+            },
+            {
+              "id": "v25_port_loom_court",
+              "xyz": [
+                8587,
+                65,
+                9089
+              ]
+            }
+          ],
+          "changed_resident_test": [
+            {
+              "id": "v17_rural_hearth_croft",
+              "xyz": [
+                8509,
+                63,
+                9047
+              ],
+              "front_start": true,
+              "reached_middle": true,
+              "targets": {
+                "job": [
+                  3,
+                  3
+                ],
+                "bed": [
+                  2,
+                  2
+                ]
+              }
+            },
+            {
+              "id": "v17_rural_hearth_croft",
+              "xyz": [
+                8562,
+                71,
+                9004
+              ],
+              "front_start": true,
+              "reached_middle": true,
+              "targets": {
+                "job": [
+                  3,
+                  3
+                ],
+                "bed": [
+                  2,
+                  2
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "lot_changes_label": "[role id, blueprint id, x, y, z, width, depth, rotation, resident]; those rows do not include serialized pad/road cells, which ARE included in the hashes",
+      "lot_changes": {
+        "removed_025": [
+          [
+            29,
+            "v17_rural_hearth_croft",
+            8560,
+            70,
+            9004,
+            11,
+            9,
+            3,
+            1
+          ],
+          [
+            47,
+            "",
+            8574,
+            69,
+            9002,
+            5,
+            3,
+            3,
+            0
+          ]
+        ],
+        "added_026": [
+          [
+            12,
+            "",
+            8560,
+            71,
+            9003,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            29,
+            "v17_rural_hearth_croft",
+            8562,
+            71,
+            9004,
+            11,
+            9,
+            3,
+            1
+          ],
+          [
+            47,
+            "",
+            8576,
+            68,
+            9002,
+            5,
+            3,
+            3,
+            0
+          ]
+        ]
+      },
+      "saved_block_comparison": {
+        "v025_vs_release": {
+          "same_serialized_children": false,
+          "extent_full_pairs": 72,
+          "missing_or_partial_chunks": [],
+          "full_native_different_blocks": 4424,
+          "source_owned_positions_compared": 10056,
+          "source_owned_differences": 311,
+          "source_owned_material_swaps": 297,
+          "nominal_road_plus_two_clearance_cells": 4845,
+          "road_differences": 11
+        },
+        "rough_candidate_vs_release": {
+          "same_serialized_children": true,
+          "extent_full_pairs": 72,
+          "missing_or_partial_chunks": [],
+          "full_native_different_blocks": 6677,
+          "source_owned_positions_compared": 10056,
+          "source_owned_differences": 11,
+          "source_owned_material_swaps": 0,
+          "nominal_road_plus_two_clearance_cells": 4863,
+          "road_differences": 0
+        }
+      }
+    },
+    "snow": {
+      "structure": "terra_settlements:market_town",
+      "start_xz": [
+        -2968,
+        6520
+      ],
+      "canonical_children_sha256": {
+        "baseline": "1ac87e18ae2c599bc60210027f2342c8efe57dc721833150e66f49573736d650",
+        "frozen": "1405fca8f258701604f20d72a9fdb81be660e4f4dad009372b1e7d0421885b06",
+        "release": "1405fca8f258701604f20d72a9fdb81be660e4f4dad009372b1e7d0421885b06",
+        "no-guard": "1ac87e18ae2c599bc60210027f2342c8efe57dc721833150e66f49573736d650"
+      },
+      "runs": {
+        "baseline": {
+          "jar_key": "v025",
+          "houses": 12,
+          "children": 91,
+          "full_chunks": {
+            "minecraft:full": 80
+          },
+          "located_xz": [
+            -2976,
+            6512
+          ],
+          "canonical_v26_houses": 0,
+          "public_columns": {
+            "planned_road_columns": 1530,
+            "walkable_road_columns": 1516,
+            "main_connected_road_columns": 1516,
+            "direct_resident_fronts_connected": 12,
+            "total_resident_fronts": 12
+          },
+          "player_walk": {
+            "unknown_states": [],
+            "started": 12,
+            "entered_middle": 12,
+            "total_residents": 12
+          },
+          "unchanged_special_addresses": [
+            {
+              "id": "v25_trek_tidewatch",
+              "xyz": [
+                -2962,
+                95,
+                6498
+              ]
+            }
+          ],
+          "changed_resident_test": [
+            {
+              "id": "v07_08_valley_open_forge_mirrored",
+              "xyz": [
+                -2980,
+                102,
+                6544
+              ],
+              "front_start": true,
+              "reached_middle": true,
+              "targets": {
+                "job": [
+                  5,
+                  5
+                ],
+                "bed": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        },
+        "release": {
+          "jar_key": "v026_release",
+          "houses": 12,
+          "children": 91,
+          "full_chunks": {
+            "minecraft:full": 80
+          },
+          "located_xz": [
+            -2976,
+            6512
+          ],
+          "canonical_v26_houses": 0,
+          "public_columns": {
+            "planned_road_columns": 1533,
+            "walkable_road_columns": 1520,
+            "main_connected_road_columns": 1520,
+            "direct_resident_fronts_connected": 12,
+            "total_resident_fronts": 12
+          },
+          "player_walk": {
+            "unknown_states": [],
+            "started": 12,
+            "entered_middle": 12,
+            "total_residents": 12
+          },
+          "unchanged_special_addresses": [
+            {
+              "id": "v25_trek_tidewatch",
+              "xyz": [
+                -2962,
+                95,
+                6498
+              ]
+            }
+          ],
+          "changed_resident_test": [
+            {
+              "id": "mint_plains_armorer_house_1",
+              "xyz": [
+                -2981,
+                102,
+                6544
+              ],
+              "front_start": true,
+              "reached_middle": true,
+              "targets": {
+                "job": [
+                  7,
+                  7
+                ],
+                "bed": [
+                  1,
+                  1
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "lot_changes_label": "[role id, blueprint id, x, y, z, width, depth, rotation, resident]; those rows do not include serialized pad/road cells, which ARE included in the hashes",
+      "lot_changes": {
+        "removed_025": [
+          [
+            12,
+            "",
+            -2979,
+            102,
+            6544,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            16,
+            "v07_08_valley_open_forge_mirrored",
+            -2980,
+            102,
+            6544,
+            9,
+            11,
+            1,
+            1
+          ]
+        ],
+        "added_026": [
+          [
+            12,
+            "",
+            -2980,
+            102,
+            6544,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            16,
+            "mint_plains_armorer_house_1",
+            -2981,
+            102,
+            6544,
+            9,
+            8,
+            1,
+            1
+          ]
+        ]
+      },
+      "saved_block_comparison": {
+        "v025_vs_release": {
+          "same_serialized_children": false,
+          "extent_full_pairs": 80,
+          "missing_or_partial_chunks": [],
+          "full_native_different_blocks": 6171,
+          "source_owned_positions_compared": 13191,
+          "source_owned_differences": 874,
+          "source_owned_material_swaps": 863,
+          "nominal_road_plus_two_clearance_cells": 4590,
+          "road_differences": 34
+        },
+        "rough_candidate_vs_release": {
+          "same_serialized_children": true,
+          "extent_full_pairs": 80,
+          "missing_or_partial_chunks": [],
+          "full_native_different_blocks": 4052,
+          "source_owned_positions_compared": 12873,
+          "source_owned_differences": 7,
+          "source_owned_material_swaps": 0,
+          "nominal_road_plus_two_clearance_cells": 4599,
+          "road_differences": 13
+        }
+      }
+    }
+  }
+}

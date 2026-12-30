@@ -1,0 +1,36 @@
+{
+  "jar_sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+  "xz": [
+    13784,
+    21784
+  ],
+  "above_ground_source_samples": 76853,
+  "fully_replaced_by_fluid": 0,
+  "models": {},
+  "source_blocks_replaced_with_liquid_sources": [],
+  "all_replacements": [],
+  "aliases_without_individual_source": [
+    "v07_21_guild_v07_09_civic_courthouse",
+    "v07_21_guild_v07_09_civic_town_hall_mirrored",
+    "v07_21_guild_v07_09_place_covered_market_mirrored",
+    "v07_21_guild_v07_09_place_fountain_square",
+    "v07_21_guild_v07_09_place_promenade_park_mirrored"
+  ],
+  "limit": "Checks coordinates specified by exact populated authored source models (y>=1); does not claim that every fluid cell in open air is wrong or that every block inside a recipe/garden is mapped.",
+  "cathedral_aisle_sentinel": {
+    "id": "v07_24_atelier_cathedral_dry",
+    "source_xyz": [
+      13798,
+      85,
+      21722
+    ],
+    "source_specified": "smooth_quartz",
+    "source_saved": [
+      "smooth_quartz",
+      {}
+    ],
+    "actual_fluids_in_15x20x23_sample": {},
+    "specified_main_floor_red_carpet": 225,
+    "preserved_main_floor_red_carpet": 225
+  }
+}

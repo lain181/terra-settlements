@@ -1,0 +1,199 @@
+{
+  "0.25": {
+    "archive_sha256": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+    "city": [
+      13784,
+      21784
+    ],
+    "center_y": 66,
+    "roles": {
+      "market": 1,
+      "roads": 97,
+      "townhouse": 50,
+      "merchant": 3,
+      "inn": 3,
+      "smithy": 4,
+      "bakery": 7,
+      "carpenter": 4,
+      "pottery": 1,
+      "chapel": 1,
+      "guildhall": 1,
+      "weaver": 4,
+      "apothecary": 2,
+      "edge_cottage": 12,
+      "field": 17,
+      "courthouse": 1,
+      "park": 1,
+      "fountain": 1,
+      "lamp": 19,
+      "tree": 31,
+      "garden_plot": 21
+    },
+    "building_count": 94,
+    "exact_blueprints": 91,
+    "recipe_lots_unattributed": 3,
+    "roads": {
+      "serialized": 5703,
+      "full_walkable": 5698,
+      "actually_center_connected": 5698,
+      "disconnect_walkable": 0,
+      "saved_floor_materials": {
+        "stone_bricks": 181,
+        "stone_brick_stairs": 73,
+        "andesite": 66,
+        "stone_brick_slab": 7,
+        "polished_andesite": 1096,
+        "polished_andesite_stairs": 143,
+        "cobblestone": 722,
+        "polished_andesite_slab": 8,
+        "gravel": 2689,
+        "cobblestone_stairs": 578,
+        "cobblestone_slab": 30,
+        "packed_mud": 44,
+        "dirt_path": 40,
+        "coarse_dirt": 20,
+        "oak_slab": 6
+      },
+      "headroom_obstructions": {
+        "cobblestone": 10
+      },
+      "model_intrusions": []
+    },
+    "residence_checks": {
+      "missing_full_lots": 0,
+      "residential": 90,
+      "resident_front_road_reachable": 90,
+      "resident_2high_door": 90,
+      "resident_has_reached_2high_door": 90,
+      "resident_door_and_reachable_bed_from_main_road": 90,
+      "resident_has_reachable_bed_inside": 90,
+      "resident_reachable_jobs_count": 165,
+      "resident_total_jobs_count": 165
+    },
+    "failed_residence": [],
+    "above_ground_shared_structure_voxels": [],
+    "core_occupied_lot_xz_overlap": [],
+    "street_and_silhouette": {
+      "residence_roofed_column_height_spread": {
+        "p10": 2.0,
+        "median": 3.0,
+        "p90": 3.0
+      },
+      "cross_street_wall_gap_from_resident_door": {
+        "facing_other_built_edge_within35": 59,
+        "none_within35": 31,
+        "clear_horizontal_blocks": {
+          "p10": 6.8,
+          "median": 11.0,
+          "p90": 25.2
+        },
+        "buildings_6to10_blocks": 24
+      },
+      "roofed_column_count": 7771,
+      "area_inside_outer_building_convex_hull": 32987.5,
+      "mass_coverage_within_hull_pct": 23.6,
+      "resident_distance_to_square": {
+        "p10": 30.36,
+        "median": 79.45,
+        "p90": 98.32
+      }
+    }
+  },
+  "candidate": {
+    "archive_sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+    "city": [
+      13784,
+      21784
+    ],
+    "center_y": 66,
+    "roles": {
+      "market": 1,
+      "roads": 91,
+      "townhouse": 66,
+      "merchant": 3,
+      "inn": 3,
+      "smithy": 4,
+      "bakery": 7,
+      "carpenter": 4,
+      "chapel": 1,
+      "guildhall": 1,
+      "weaver": 5,
+      "apothecary": 2,
+      "edge_cottage": 13,
+      "field": 17,
+      "courthouse": 1,
+      "park": 1,
+      "fountain": 1,
+      "lamp": 17,
+      "tree": 15,
+      "garden_plot": 21
+    },
+    "building_count": 111,
+    "exact_blueprints": 108,
+    "recipe_lots_unattributed": 3,
+    "roads": {
+      "serialized": 5136,
+      "full_walkable": 5136,
+      "actually_center_connected": 5136,
+      "disconnect_walkable": 0,
+      "saved_floor_materials": {
+        "stone_bricks": 202,
+        "stone_brick_stairs": 71,
+        "andesite": 68,
+        "stone_brick_slab": 8,
+        "polished_andesite_stairs": 153,
+        "polished_andesite": 1206,
+        "cobblestone": 684,
+        "gravel": 2148,
+        "cobblestone_stairs": 448,
+        "polished_andesite_slab": 10,
+        "cobblestone_slab": 32,
+        "packed_mud": 40,
+        "oak_slab": 6,
+        "dirt_path": 40,
+        "coarse_dirt": 20
+      },
+      "headroom_obstructions": {},
+      "model_intrusions": []
+    },
+    "residence_checks": {
+      "missing_full_lots": 0,
+      "residential": 107,
+      "resident_front_road_reachable": 107,
+      "resident_2high_door": 104,
+      "resident_has_reached_2high_door": 107,
+      "resident_door_and_reachable_bed_from_main_road": 107,
+      "resident_has_reachable_bed_inside": 107,
+      "resident_reachable_jobs_count": 173,
+      "resident_total_jobs_count": 173
+    },
+    "failed_residence": [],
+    "above_ground_shared_structure_voxels": [],
+    "core_occupied_lot_xz_overlap": [],
+    "street_and_silhouette": {
+      "residence_roofed_column_height_spread": {
+        "p10": 2.0,
+        "median": 3.0,
+        "p90": 4.0
+      },
+      "cross_street_wall_gap_from_resident_door": {
+        "facing_other_built_edge_within35": 81,
+        "none_within35": 26,
+        "clear_horizontal_blocks": {
+          "p10": 6.0,
+          "median": 8.0,
+          "p90": 21.0
+        },
+        "buildings_6to10_blocks": 55
+      },
+      "roofed_column_count": 9068,
+      "area_inside_outer_building_convex_hull": 32131.5,
+      "mass_coverage_within_hull_pct": 28.2,
+      "resident_distance_to_square": {
+        "p10": 30.13,
+        "median": 74.33,
+        "p90": 93.96
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "anchor": [
+    13784,
+    21784
+  ],
+  "frame": [
+    13766,
+    21766,
+    74
+  ],
+  "road_lattice": "(7*(x−13784)+3*(z−21784))%13=0; Chebyshev radius 74 from old anchor; saved support + 2.62, same-elevation intersection for comparisons",
+  "strictness": "Every non-air/plant voxel is treated as opaque; a ray is not a continuous view or proof of attractive or uninterrupted skyline. Approximation, not a client framebuffer.",
+  "control": {
+    "world_targets": {
+      "left": [
+        [
+          13799,
+          132,
+          21729
+        ]
+      ],
+      "right": [
+        [
+          13799,
+          132,
+          21701
+        ]
+      ],
+      "rose": [
+        [
+          13794,
+          91,
+          21717
+        ],
+        [
+          13794,
+          93,
+          21717
+        ],
+        [
+          13794,
+          91,
+          21713
+        ],
+        [
+          13794,
+          93,
+          21713
+        ]
+      ]
+    },
+    "all": {
+      "stations": 303,
+      "hidden": 123,
+      "one_or_both_crowns": 159,
+      "both_crowns": 60,
+      "crown_without_rose": 111,
+      "rose": 69
+    }
+  }
+}

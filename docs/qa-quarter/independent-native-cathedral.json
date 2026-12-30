@@ -1,0 +1,32 @@
+{
+  "run_results": [
+    {
+      "native_sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+      "reversed": false,
+      "seed": 12345,
+      "city": [
+        13784,
+        21784
+      ],
+      "model": "v07_24_atelier_cathedral_dry",
+      "origin": [
+        13794,
+        65,
+        21715
+      ],
+      "source_nonair_block_ids_checked": 27551,
+      "block_id_mismatches": 0,
+      "pairs": [],
+      "examples": [],
+      "authored_red_carpet_result": {
+        "red_carpet": 225
+      },
+      "above_floor_in_authored_envelope_fluid_cells": 0,
+      "fluid_source_blocks": [],
+      "fluid_examples": []
+    }
+  ],
+  "expect_dry": true,
+  "expected_dry_gate_passed": true,
+  "scope": "All source block names, and every cell from floor+1 to highest authored block in its own authored column. Not a dynamic fluid simulation or a claim about untested worlds."
+}

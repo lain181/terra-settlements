@@ -19,7 +19,7 @@ final class InteriorLife {
     }
     enum Trade {
         HOUSE, BAKER, INN, MERCER, SMITH, WEAVER, HERBALIST, WOODWORKER, POTTER, FISHER,
-        CROFTER, STORE, MARKET, NONE;
+        CROFTER, STORE, MARKET, NONE, MAPMAKER, PRINTER;
         String table(){return "life_"+name().toLowerCase(Locale.ROOT);}
     }
     record Room(At pos,String block) {}
@@ -96,12 +96,17 @@ final class InteriorLife {
             case WAREHOUSE->Trade.STORE;case MARKET->Trade.MARKET;
             default->beds>0?Trade.HOUSE:Trade.NONE;
         };
+        // The printer's press and map-seller's desk have their own supplies. A
+        // new catalog ID alone never creates stock without a physically reachable station.
+        if(MerchantFrontages.CHART.equals(MerchantFrontages.base(bp.id)) && names.contains("cartography_table"))use=Trade.MAPMAKER;
+        if(MerchantFrontages.PRINTER.equals(MerchantFrontages.base(bp.id)) && names.contains("crafting_table") && names.contains("lectern"))use=Trade.PRINTER;
+        final Trade stockUse=use;
         // Choose usable storage in the same functional room. A lid trapped
         // under a beam isn't a usable chest. Barrel doors can open in cramped
         // furniture, but still need reachable neighbouring body space.
         var containers=stands.stream().filter(r->adjacent(reached,r.pos))
             .filter(r->!r.block.equals("chest")||clear(blocks,r.pos.add(0,1,0)))
-            .sorted(Comparator.comparingInt((Room q)->cost(q,reachable,use)).thenComparingInt(q->q.pos.u)
+            .sorted(Comparator.comparingInt((Room q)->cost(q,reachable,stockUse)).thenComparingInt(q->q.pos.u)
                 .thenComparingInt(q->q.pos.h).thenComparingInt(q->q.pos.v)).toList();
         return new Profile(use,containers,reachable.size(),beds,reached.size());
     }

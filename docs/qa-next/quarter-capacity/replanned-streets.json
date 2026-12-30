@@ -1,0 +1,449 @@
+{
+  "note": "Feasibility scenario, NOT in-game generated coverage or global optimum. Existing 0.25 civic/heritage and paved network retained, generic v22 residential removal charged in full against OLD even if partially intersected; new street area never deducted from denominator. Source structural masks of four new buildings, no fake closed-yard footprint. 2-wide max-grade-one alley anchored to native roads, whole plot dry and bearing, span <=3, native entrance/floor grade <=1. Native roof/passability/collision/repetition plus street-level QA still required. Four structures alone cannot replace a diverse catalogue.",
+  "baseline_jar": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+  "native_survey_sha256": "0c946cc1bf12dcb28f10f2fe147938488ff122486aa04102e2acaa01a417606c",
+  "blueprint_sha256": {
+    "v26_bakers_passage": "c759491f134bcb7313b3209705e14a555c5b84b4510b3364178a225391f22c5b",
+    "v26_chartmakers_gable": "4d062fd6ba3eaa97aed18bc6f660446117355044e8fadce984497be9df9dd362",
+    "v26_cloth_factors_house": "eb919008d801910084be8a21cba5432d91e1662614ca89cf3640cc869dcac7d4",
+    "v26_printers_court": "7b3bf0d0acdfbbe2091e949cbaf1cc06e411c176313b97f7712b07fc2a532ec2"
+  },
+  "old_fixed_dry_land": 11777,
+  "native_roof": 3145,
+  "movable_minor_decor": true,
+  "old_roof_in_replaceable_generic_homes": 2435,
+  "original_reference_roof_by_model": {
+    "v26_bakers_passage": 106,
+    "v26_chartmakers_gable": 75,
+    "v26_cloth_factors_house": 91,
+    "v26_printers_court": 121
+  },
+  "hypothetical_street_replan": true,
+  "original_connected_road_cells": 5703,
+  "retained_road_cells": 4388,
+  "retained_terminal_count": 97,
+  "missing_terminal_origins": [],
+  "candidates": 107,
+  "top": {
+    "local_reference_area": {
+      "old_fixed_dry_nonpublic": 737,
+      "original_actual_roof": 155,
+      "charged_removed_local_actual_roof": 152,
+      "planned_new_source_roof": 537,
+      "original_native_pct": 21.03,
+      "projected_pct": 73.27
+    },
+    "lane_start": [
+      13739,
+      21743
+    ],
+    "axis": [
+      1,
+      0
+    ],
+    "station_count": 32,
+    "new_lane_ground_cells": 51,
+    "banks": [
+      3,
+      3
+    ],
+    "net_added_old_roof": 385,
+    "removed_saved_old_roof": 152,
+    "replaced": [
+      {
+        "id": "v22_row_guild_23",
+        "door": [
+          13743,
+          21736
+        ],
+        "old_roof": 40
+      },
+      {
+        "id": "v22_guild_25",
+        "door": [
+          13760,
+          21758
+        ],
+        "old_roof": 56
+      },
+      {
+        "id": "v22_guild_02",
+        "door": [
+          13763,
+          21727
+        ],
+        "old_roof": 56
+      }
+    ],
+    "houses": [
+      {
+        "xz": [
+          13747,
+          21742
+        ],
+        "rot": 2,
+        "model": "v26_bakers_passage",
+        "old_source_roof": 106,
+        "grade": 2
+      },
+      {
+        "xz": [
+          13755,
+          21742
+        ],
+        "rot": 2,
+        "model": "v26_chartmakers_gable",
+        "old_source_roof": 56,
+        "grade": 3
+      },
+      {
+        "xz": [
+          13764,
+          21742
+        ],
+        "rot": 2,
+        "model": "v26_printers_court",
+        "old_source_roof": 93,
+        "grade": 2
+      },
+      {
+        "xz": [
+          13746,
+          21745
+        ],
+        "rot": 0,
+        "model": "v26_printers_court",
+        "old_source_roof": 105,
+        "grade": 2
+      },
+      {
+        "xz": [
+          13755,
+          21745
+        ],
+        "rot": 0,
+        "model": "v26_cloth_factors_house",
+        "old_source_roof": 71,
+        "grade": 1
+      },
+      {
+        "xz": [
+          13763,
+          21745
+        ],
+        "rot": 0,
+        "model": "v26_bakers_passage",
+        "old_source_roof": 106,
+        "grade": 2
+      }
+    ]
+  },
+  "compatible_examples": [
+    {
+      "local_reference_area": {
+        "old_fixed_dry_nonpublic": 737,
+        "original_actual_roof": 155,
+        "charged_removed_local_actual_roof": 152,
+        "planned_new_source_roof": 537,
+        "original_native_pct": 21.03,
+        "projected_pct": 73.27
+      },
+      "lane_start": [
+        13739,
+        21743
+      ],
+      "axis": [
+        1,
+        0
+      ],
+      "station_count": 32,
+      "new_lane_ground_cells": 51,
+      "banks": [
+        3,
+        3
+      ],
+      "net_added_old_roof": 385,
+      "removed_saved_old_roof": 152,
+      "replaced": [
+        {
+          "id": "v22_row_guild_23",
+          "door": [
+            13743,
+            21736
+          ],
+          "old_roof": 40
+        },
+        {
+          "id": "v22_guild_25",
+          "door": [
+            13760,
+            21758
+          ],
+          "old_roof": 56
+        },
+        {
+          "id": "v22_guild_02",
+          "door": [
+            13763,
+            21727
+          ],
+          "old_roof": 56
+        }
+      ],
+      "houses": [
+        {
+          "xz": [
+            13747,
+            21742
+          ],
+          "rot": 2,
+          "model": "v26_bakers_passage",
+          "old_source_roof": 106,
+          "grade": 2
+        },
+        {
+          "xz": [
+            13755,
+            21742
+          ],
+          "rot": 2,
+          "model": "v26_chartmakers_gable",
+          "old_source_roof": 56,
+          "grade": 3
+        },
+        {
+          "xz": [
+            13764,
+            21742
+          ],
+          "rot": 2,
+          "model": "v26_printers_court",
+          "old_source_roof": 93,
+          "grade": 2
+        },
+        {
+          "xz": [
+            13746,
+            21745
+          ],
+          "rot": 0,
+          "model": "v26_printers_court",
+          "old_source_roof": 105,
+          "grade": 2
+        },
+        {
+          "xz": [
+            13755,
+            21745
+          ],
+          "rot": 0,
+          "model": "v26_cloth_factors_house",
+          "old_source_roof": 71,
+          "grade": 1
+        },
+        {
+          "xz": [
+            13763,
+            21745
+          ],
+          "rot": 0,
+          "model": "v26_bakers_passage",
+          "old_source_roof": 106,
+          "grade": 2
+        }
+      ]
+    },
+    {
+      "local_reference_area": {
+        "old_fixed_dry_nonpublic": 738,
+        "original_actual_roof": 133,
+        "charged_removed_local_actual_roof": 133,
+        "planned_new_source_roof": 423,
+        "original_native_pct": 18.02,
+        "projected_pct": 57.32
+      },
+      "lane_start": [
+        13754,
+        21717
+      ],
+      "axis": [
+        0,
+        -1
+      ],
+      "station_count": 32,
+      "new_lane_ground_cells": 55,
+      "banks": [
+        3,
+        2
+      ],
+      "net_added_old_roof": 290,
+      "removed_saved_old_roof": 133,
+      "replaced": [
+        {
+          "id": "v22_guild_05",
+          "door": [
+            13762,
+            21702
+          ],
+          "old_roof": 70
+        },
+        {
+          "id": "v22_guild_09",
+          "door": [
+            13751,
+            21699
+          ],
+          "old_roof": 63
+        }
+      ],
+      "houses": [
+        {
+          "xz": [
+            13753,
+            21711
+          ],
+          "rot": 1,
+          "model": "v26_cloth_factors_house",
+          "old_source_roof": 91,
+          "grade": 1
+        },
+        {
+          "xz": [
+            13753,
+            21696
+          ],
+          "rot": 1,
+          "model": "v26_chartmakers_gable",
+          "old_source_roof": 75,
+          "grade": 2
+        },
+        {
+          "xz": [
+            13753,
+            21689
+          ],
+          "rot": 1,
+          "model": "v26_cloth_factors_house",
+          "old_source_roof": 91,
+          "grade": 3
+        },
+        {
+          "xz": [
+            13756,
+            21713
+          ],
+          "rot": 3,
+          "model": "v26_cloth_factors_house",
+          "old_source_roof": 91,
+          "grade": 2
+        },
+        {
+          "xz": [
+            13756,
+            21696
+          ],
+          "rot": 3,
+          "model": "v26_chartmakers_gable",
+          "old_source_roof": 75,
+          "grade": 3
+        }
+      ]
+    },
+    {
+      "local_reference_area": {
+        "old_fixed_dry_nonpublic": 534,
+        "original_actual_roof": 175,
+        "charged_removed_local_actual_roof": 175,
+        "planned_new_source_roof": 344,
+        "original_native_pct": 32.77,
+        "projected_pct": 64.42
+      },
+      "lane_start": [
+        13708,
+        21729
+      ],
+      "axis": [
+        1,
+        0
+      ],
+      "station_count": 32,
+      "new_lane_ground_cells": 46,
+      "banks": [
+        1,
+        3
+      ],
+      "net_added_old_roof": 162,
+      "removed_saved_old_roof": 182,
+      "replaced": [
+        {
+          "id": "v22_row_guild_09",
+          "door": [
+            13736,
+            21736
+          ],
+          "old_roof": 63
+        },
+        {
+          "id": "v22_row_guild_01",
+          "door": [
+            13733,
+            21729
+          ],
+          "old_roof": 63
+        },
+        {
+          "id": "v22_row_guild_02",
+          "door": [
+            13713,
+            21738
+          ],
+          "old_roof": 56
+        }
+      ],
+      "houses": [
+        {
+          "xz": [
+            13723,
+            21728
+          ],
+          "rot": 2,
+          "model": "v26_chartmakers_gable",
+          "old_source_roof": 75,
+          "grade": 0
+        },
+        {
+          "xz": [
+            13717,
+            21731
+          ],
+          "rot": 0,
+          "model": "v26_cloth_factors_house",
+          "old_source_roof": 91,
+          "grade": 0
+        },
+        {
+          "xz": [
+            13724,
+            21731
+          ],
+          "rot": 0,
+          "model": "v26_chartmakers_gable",
+          "old_source_roof": 75,
+          "grade": 1
+        },
+        {
+          "xz": [
+            13732,
+            21731
+          ],
+          "rot": 0,
+          "model": "v26_bakers_passage",
+          "old_source_roof": 103,
+          "grade": 1
+        }
+      ]
+    }
+  ],
+  "total_net_new_old_source_roof": 837,
+  "projected_old_pct_fixed_baseline_denominator": 33.81
+}

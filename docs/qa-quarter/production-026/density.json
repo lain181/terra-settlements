@@ -1,0 +1,316 @@
+{
+  "seed": 12345,
+  "jar_sha256": "5285744e5e7bcdd284a2fa12c8f66c591fb6e3e1ae459d1704f2024d05185fed",
+  "xz": [
+    13784,
+    21784
+  ],
+  "urban_domain": {
+    "convex_lot_envelope": 32667,
+    "wet_inside": 160,
+    "public_road_and_square_cells_inside": 5065,
+    "dry_land_excl_public": 27442,
+    "roofed_dry": 9068,
+    "roofed_pct": 33.04
+  },
+  "areas": {
+    "24": {
+      "denominator_dry_nonpublic": 1115,
+      "roofed": 292,
+      "roofed_pct": 26.19
+    },
+    "32": {
+      "denominator_dry_nonpublic": 2282,
+      "roofed": 826,
+      "roofed_pct": 36.2
+    },
+    "48": {
+      "denominator_dry_nonpublic": 5574,
+      "roofed": 1659,
+      "roofed_pct": 29.76
+    },
+    "64": {
+      "denominator_dry_nonpublic": 10432,
+      "roofed": 3122,
+      "roofed_pct": 29.93
+    }
+  },
+  "historical_ward_projections": [
+    {
+      "survey_axis": 0,
+      "origin": "WAYSIDE",
+      "economy": "GRAIN",
+      "charter": "SEE",
+      "stage": 5,
+      "wet_samples": 0,
+      "anchors": {
+        "OLD": [
+          13766,
+          21766
+        ],
+        "EXCHANGE": [
+          13784,
+          21820
+        ],
+        "YARD": [
+          13838,
+          21802
+        ],
+        "CROFT": [
+          13856,
+          21712
+        ]
+      },
+      "occupancy": {
+        "OLD": {
+          "whole_land": 8889,
+          "whole_covered": 3055,
+          "whole_pct": 34.37,
+          "anchor_radius32_land": 2271,
+          "anchor_radius32_covered": 778,
+          "anchor_radius32_pct": 34.26,
+          "eligible_small_house_grade_land": 7326,
+          "eligible_small_house_grade_covered": 2766,
+          "eligible_small_house_grade_pct": 37.76
+        },
+        "CROFT": {
+          "whole_land": 4229,
+          "whole_covered": 2122,
+          "whole_pct": 50.18,
+          "anchor_radius32_land": 1792,
+          "anchor_radius32_covered": 823,
+          "anchor_radius32_pct": 45.93,
+          "eligible_small_house_grade_land": 4220,
+          "eligible_small_house_grade_covered": 2122,
+          "eligible_small_house_grade_pct": 50.28
+        },
+        "YARD": {
+          "whole_land": 6361,
+          "whole_covered": 1423,
+          "whole_pct": 22.37,
+          "anchor_radius32_land": 2568,
+          "anchor_radius32_covered": 648,
+          "anchor_radius32_pct": 25.23,
+          "eligible_small_house_grade_land": 6147,
+          "eligible_small_house_grade_covered": 1419,
+          "eligible_small_house_grade_pct": 23.08
+        },
+        "EXCHANGE": {
+          "whole_land": 7963,
+          "whole_covered": 2468,
+          "whole_pct": 30.99,
+          "anchor_radius32_land": 2223,
+          "anchor_radius32_covered": 830,
+          "anchor_radius32_pct": 37.34,
+          "eligible_small_house_grade_land": 6264,
+          "eligible_small_house_grade_covered": 2196,
+          "eligible_small_house_grade_pct": 35.06
+        }
+      }
+    },
+    {
+      "survey_axis": 1,
+      "origin": "WAYSIDE",
+      "economy": "GRAIN",
+      "charter": "SEE",
+      "stage": 5,
+      "wet_samples": 0,
+      "anchors": {
+        "OLD": [
+          13766,
+          21802
+        ],
+        "EXCHANGE": [
+          13820,
+          21820
+        ],
+        "YARD": [
+          13784,
+          21838
+        ],
+        "CROFT": [
+          13856,
+          21784
+        ]
+      },
+      "occupancy": {
+        "OLD": {
+          "whole_land": 10999,
+          "whole_covered": 4170,
+          "whole_pct": 37.91,
+          "anchor_radius32_land": 1972,
+          "anchor_radius32_covered": 795,
+          "anchor_radius32_pct": 40.31,
+          "eligible_small_house_grade_land": 9004,
+          "eligible_small_house_grade_covered": 3820,
+          "eligible_small_house_grade_pct": 42.43
+        },
+        "CROFT": {
+          "whole_land": 5340,
+          "whole_covered": 1226,
+          "whole_pct": 22.96,
+          "anchor_radius32_land": 2386,
+          "anchor_radius32_covered": 179,
+          "anchor_radius32_pct": 7.5,
+          "eligible_small_house_grade_land": 5340,
+          "eligible_small_house_grade_covered": 1226,
+          "eligible_small_house_grade_pct": 22.96
+        },
+        "YARD": {
+          "whole_land": 4727,
+          "whole_covered": 1258,
+          "whole_pct": 26.61,
+          "anchor_radius32_land": 1801,
+          "anchor_radius32_covered": 552,
+          "anchor_radius32_pct": 30.65,
+          "eligible_small_house_grade_land": 3669,
+          "eligible_small_house_grade_covered": 1071,
+          "eligible_small_house_grade_pct": 29.19
+        },
+        "EXCHANGE": {
+          "whole_land": 6376,
+          "whole_covered": 2414,
+          "whole_pct": 37.86,
+          "anchor_radius32_land": 2195,
+          "anchor_radius32_covered": 909,
+          "anchor_radius32_pct": 41.41,
+          "eligible_small_house_grade_land": 5944,
+          "eligible_small_house_grade_covered": 2386,
+          "eligible_small_house_grade_pct": 40.14
+        }
+      }
+    }
+  ],
+  "homes": 107,
+  "notes": [
+    "Denominator is dry land inside the convex hull of actual built parcels, excluding serialized public roads and square. It is not a claim that every free cell passes engineering subsoil/window/grade constraints. Sparse outlier lots and empty gardens remain in denominator; we give a second bounded core aperture.",
+    "The additional small-house-grade denominator requires an all-dry 7\u00d79 or 9\u00d77 centered window of the original terrain and <=3 block variation over EVERY column; this is a geometric proxy, not a claim about cave bearing, future streets, doors and allowable cut/fill.",
+    "Ward anchors use the exact build charter evaluated on the native base terrain. They are NOT persisted in Anvil: report both plausible survey axes unless proven separately. Formal ward does not imply the dedicated capital placer honored every ward.",
+    "Roof mask uses verified actual raised architectural columns, *not* full rectangular plot or tree cover. Shape hashes normalize rotation/reflection and omit materials/furniture. Exact structural-top height grids group compatible silhouettes, not similarity judgments. The coarser frontage-outline signature ignores height entirely, so it is only a countercheck and does not claim each group looks identical."
+  ],
+  "residential_repetition": {
+    "model_id": {
+      "distinct": 45,
+      "five_most_common": [
+        [
+          "v22_row_guild_17",
+          5
+        ],
+        [
+          "v22_guild_12",
+          5
+        ],
+        [
+          "v22_guild_21",
+          5
+        ],
+        [
+          "v26_cloth_factors_house",
+          4
+        ],
+        [
+          "v22_row_guild_05",
+          4
+        ]
+      ],
+      "same_family_pairs_within_20_blocks": 0,
+      "closest_repeat": {
+        "entrance_distance": 24.0,
+        "homes": [
+          [
+            13775,
+            21812,
+            "v22_row_guild_17"
+          ],
+          [
+            13751,
+            21812,
+            "v22_row_guild_17"
+          ]
+        ]
+      }
+    },
+    "structural_topography_groups": {
+      "distinct": 43,
+      "five_most_common": [
+        [
+          "a90fea347fa07cca",
+          5
+        ],
+        [
+          "a0044edaf35f03f9",
+          5
+        ],
+        [
+          "316e61e9694da14d",
+          5
+        ],
+        [
+          "e06953ade672b105",
+          4
+        ],
+        [
+          "aa37d74fa3bc04c0",
+          4
+        ]
+      ],
+      "same_family_pairs_within_20_blocks": 0,
+      "closest_repeat": {
+        "entrance_distance": 24.0,
+        "homes": [
+          [
+            13775,
+            21812,
+            "v22_row_guild_17"
+          ],
+          [
+            13751,
+            21812,
+            "v22_row_guild_17"
+          ]
+        ]
+      }
+    },
+    "material_free_footprint_groups": {
+      "distinct": 38,
+      "five_most_common": [
+        [
+          "53694ef48c9706e7",
+          9
+        ],
+        [
+          "3f256cf245b25e1d",
+          6
+        ],
+        [
+          "8f1584f00118a297",
+          6
+        ],
+        [
+          "c860b4cac5f9e6ae",
+          6
+        ],
+        [
+          "898d5198bd692bc0",
+          5
+        ]
+      ],
+      "same_family_pairs_within_20_blocks": 2,
+      "closest_repeat": {
+        "entrance_distance": 8.25,
+        "homes": [
+          [
+            13754,
+            21759,
+            "v22_row_guild_20"
+          ],
+          [
+            13746,
+            21757,
+            "v22_row_guild_16"
+          ]
+        ]
+      }
+    }
+  }
+}
