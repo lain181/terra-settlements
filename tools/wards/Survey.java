@@ -21,7 +21,7 @@ public class Survey{
     for(var b:result.get().pieces()){
      if(b.cells!=null){for(int i=0;i<b.cells.length;i+=4)f.println(b.role+" "+b.cells[i]+" "+b.cells[i+1]+" "+b.cells[i+2]+" "+b.cells[i+3]+" 1 1 false -");continue;}
      f.println(b.role+" "+b.x+" "+b.y+" "+b.z+" "+b.r+" "+b.w+" "+b.d+" "+b.resident+" "+(b.blueprint.isEmpty()?"-":b.blueprint));
-     if(b.resident){homes++;ids.add(b.blueprint);if(b.blueprint.startsWith("v21_"))local++;}else if(!BuildingUse.streetFixture(b.role))other++;
+     if(b.resident){homes++;ids.add(b.blueprint);if(b.blueprint.startsWith("v22_"))local++;}else if(!BuildingUse.streetFixture(b.role))other++;
     }
    }
    System.out.println(arg+" houses "+homes+" local "+local+" distinct "+ids.size()+" public "+other+" gradient "+coreGradient(result.get(),site));

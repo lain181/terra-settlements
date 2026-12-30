@@ -172,7 +172,7 @@ final class BlueprintCatalog {
             {"lagoon","mangrove","white_terracotta","orange_terracotta","dark_prismarine","dark_prismarine","orange_wool"}
         };
         for(Blueprint p:ALL.values()){
-            if(!p.original()||!(p.id.startsWith("v07_09_")||p.id.startsWith("v07_10_")))continue;
+            if(!p.original()||!(p.id.startsWith("v07_09_")||p.id.startsWith("v07_10_")||p.id.startsWith("v07_22_")))continue;
             if(!p.role(SettlementPlan.MARKET)&&!p.role(CHAPEL)&&!p.role(GUILDHALL)&&!p.role(COURT)&&
                !p.role(PARLIAMENT)&&!p.role(PARK)&&!p.role(FOUNTAIN)&&!p.role(WALL)&&!p.role(BASTION)&&
                !p.role(GATE)&&!p.role(CASTLE))continue;
