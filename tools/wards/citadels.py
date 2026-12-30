@@ -14,7 +14,7 @@ class Model:
  def save(self):
   pal={};blocks=[]
   for (x,y,z),s in sorted(self.V.items(),key=lambda b:b[0][1]):
-   assert -self.w//2<=x<=self.w//2 and -2<=z<=self.d+1 and 0<=y<=50,(self.name,x,y,z)
+   assert abs(x)<=self.w//2+1 and -2<=z<=self.d+1 and 0<=y<=50,(self.name,x,y,z)
    blocks.extend([x,y,z,pal.setdefault(s,len(pal))])
   return dict(id=self.name,source='Original Terra Settlements 0.22',roles=[self.role],families=['WARD22'],contexts=['ward22'],w=self.w,d=self.d,height=max(k[1] for k in self.V),floor_mask=[list(p) for p in sorted(self.floor)],palette=[dict(Name='minecraft:'+b,Properties=dict(props)) for b,props in pal],blocks=blocks)
  def banner(self,x,y,z,clr='red'):

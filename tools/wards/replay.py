@@ -18,4 +18,4 @@ with zipfile.ZipFile(sys.argv[1]) as z:
   elif int.from_bytes(raw[6:8],'big')>65:
    raw=raw[:6]+bytes([0,65])+raw[8:]
   f=out/n;f.parent.mkdir(parents=True,exist_ok=True);f.write_bytes(raw)
-sp.run(['java','-Xverify:all','-Xmx2000m','-cp','build/replay:build/wardtest:build/catalogue:' + sys.argv[1],'dev.terrasettlements.Survey',*sys.argv[2:]],check=True)
+sp.run(['java','-Xverify:all','-Xmx2000m','-cp','build/replay:build/wardtest:build/catalogue:' + sys.argv[1],'dev.terrasettlements.CapitalSurvey' if '_' in sys.argv[2] else 'dev.terrasettlements.Survey',*sys.argv[2:]],check=True)
