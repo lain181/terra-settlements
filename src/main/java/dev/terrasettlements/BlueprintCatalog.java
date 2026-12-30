@@ -1,6 +1,7 @@
 package dev.terrasettlements;
 
 import com.google.gson.Gson;
+import static dev.terrasettlements.BuildingUse.*;
 import java.io.*;
 import java.nio.charset.StandardCharsets;
 import java.util.*;
@@ -156,7 +157,63 @@ final class BlueprintCatalog {
         ArchitectureReview.validateCatalogue(all.keySet());
         return Collections.unmodifiableMap(all);
     }
-    static Blueprint byId(String id){return id==null||id.isEmpty()?null:ALL.get(id);}
+    // A saved structure may refer to a regional finish. Keep those IDs separate
+    // from the pool used to select lots and from existing structure starts.
+    private static final Map<String,Blueprint> FINISHES=cityFinishes();
+    private static Map<String,Blueprint> cityFinishes(){
+        var out=new HashMap<String,Blueprint>();
+        // local wood, light infill, stonework, roof stair/slab prefix, roof block, textile
+        String[][] styles={
+            {"quay","dark_oak","white_terracotta","bricks","deepslate_tile","deepslate_tiles","blue_wool"},
+            {"crest","spruce","white_terracotta","cobblestone","dark_oak","dark_oak_planks","red_wool"},
+            {"guild","dark_oak","calcite","stone_bricks","brick","bricks","green_wool"},
+            {"pine","spruce","spruce_planks","stone_bricks","dark_prismarine","dark_prismarine","cyan_wool"},
+            {"sun","acacia","smooth_sandstone","cut_sandstone","red_sandstone","red_sandstone","cyan_wool"},
+            {"lagoon","mangrove","white_terracotta","orange_terracotta","dark_prismarine","dark_prismarine","orange_wool"}
+        };
+        for(Blueprint p:ALL.values()){
+            if(!p.original()||!(p.id.startsWith("v07_09_")||p.id.startsWith("v07_10_")))continue;
+            if(!p.role(SettlementPlan.MARKET)&&!p.role(CHAPEL)&&!p.role(GUILDHALL)&&!p.role(COURT)&&
+               !p.role(PARLIAMENT)&&!p.role(PARK)&&!p.role(FOUNTAIN)&&!p.role(WALL)&&!p.role(BASTION)&&
+               !p.role(GATE)&&!p.role(CASTLE))continue;
+            for(String[] s:styles){
+                Blueprint b=new Blueprint();
+                b.id="v07_21_"+s[0]+"_"+p.id;b.source=p.source;
+                b.w=p.w;b.d=p.d;b.height=p.height;b.beds=p.beds;b.mirror=p.mirror;
+                b.roles=p.roles;b.contexts=p.contexts;b.families=p.families;
+                b.blocks=p.blocks;b.floor_mask=p.floor_mask;b.spawn=p.spawn;
+                b.columns=p.columns;b.floor=p.floor;b.floorPresent=p.floorPresent;b.lowOccupancy=p.lowOccupancy;
+                // Geometry is shared read-only. Each finish owns its own BlockState cache.
+                b.palette=new StateSpec[p.palette.length];
+                for(int i=0;i<p.palette.length;i++){
+                    StateSpec q=p.palette[i];String name=q.Name().substring("minecraft:".length());
+                    String to=switch(name){
+                        case "calcite","white_terracotta" -> s[2];
+                        case "stone_bricks" -> s[3];
+                        case "deepslate_tile_slab","deepslate_brick_slab" -> s[4]+"_slab";
+                        case "deepslate_tile_stairs","deepslate_brick_stairs" -> s[4]+"_stairs";
+                        case "deepslate_tiles","deepslate_bricks" -> s[5];
+                        case "red_wool" -> s[6];
+                        case "stripped_spruce_log","stripped_dark_oak_log" -> "stripped_"+s[1]+"_log";
+                        case "spruce_planks","dark_oak_planks" -> s[1]+"_planks";
+                        case "spruce_door","dark_oak_door" -> s[1]+"_door";
+                        case "spruce_fence","dark_oak_fence" -> s[1]+"_fence";
+                        case "spruce_trapdoor","dark_oak_trapdoor" -> s[1]+"_trapdoor";
+                        case "spruce_stairs","dark_oak_stairs" -> s[1]+"_stairs";
+                        case "spruce_slab","dark_oak_slab" -> s[1]+"_slab";
+                        default -> name;
+                    };
+                    b.palette[i]=to.equals(name)?q:new StateSpec("minecraft:"+to,q.Properties());
+                }
+                out.put(b.id,b);
+            }
+        }
+        return Map.copyOf(out);
+    }
+    static Blueprint byId(String id){
+        if(id==null||id.isEmpty())return null;
+        return id.startsWith("v07_21_")?FINISHES.get(id):ALL.get(id);
+    }
     static Collection<Blueprint> all(){return ALL.values();}
     /** Count a full reflected floor plan as the same architectural archetype.
      * Scores still account for physical lot size; novelty cannot force a too

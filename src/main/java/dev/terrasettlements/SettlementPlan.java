@@ -407,7 +407,7 @@ final class SettlementPlan {
                 int first=(mix(seed^key(n.u,n.v)^role)&1)==0 ? -1:1;
                 for(int side:new int[]{first,-first}) {
                     var exact=BlueprintCatalog.byId(wanted.blueprint);
-                    if(exact!=null && exact.approved()){
+                    if(exact!=null && exact.approved() && !(tier==3 && residential(role))){
                         // A named commission needs its actual workshop, not a cheap
                         // substitute that merely fills the parcel and reports success.
                         if(commissionSite(exact,role,n,reviewedUsage()) && placeLot(n,l.horizontal,side,l.width,wanted,l.district!=TRADE))return true;
@@ -417,10 +417,29 @@ final class SettlementPlan {
             }
             return false;
         }
+        // Follow the observed bank from a connected feeder. The normal trace
+        // still checks the full width, dry land, occupied lots and grades.
+        void quayStreet(){
+            Node anchor=null; int best=10000;
+            for(Lane l:lanes)for(Node n:l.nodes){
+                if(n.v*shoreSide<radius || Math.abs(n.u)>40)continue;
+                int d=bankDistance(n.u,n.v);
+                if(d>12||d<3)continue;
+                int cost=6*Math.abs(d-6)+Math.abs(n.u);
+                if(cost<best){best=cost;anchor=n;}
+            }
+            if(anchor!=null)for(int sign:new int[]{1,-1})
+                trace(anchor.u,anchor.v,sign,0,Math.clamp(62-sign*anchor.u,26,75),1,12,TRADE,0);
+        }
+        int bankDistance(int u,int v){
+            for(int i=1;i<=14;i++)if(local(u,v+shoreSide*i).wet())return i;
+            return 15;
+        }
         void waterside() {
             if (shoreSide==0 || tier==0 || legacyArchitecture)return;
             // Find an actual dry bank along the shore-facing axis. Connect
             // an inland quay street to the village before assigning lots.
+            if(city()&&!conservative)quayStreet();
             if (tier<=2) {
                 int bank=1;
                 while(bank<=52 && !local(0,shoreSide*bank).wet())bank++;
@@ -994,6 +1013,12 @@ final class SettlementPlan {
                     double desired=curvature*t0+sway*Math.sin(2*Math.PI*t0);
                     double q=Math.abs(g.ground-y)*5+Math.abs(y-last)*2+
                         Math.abs(deviation+side-desired)*(curvature==0?.24:2.4)+Math.abs(side)*1.3;
+                    if(city()&&!conservative&&dx!=0){
+                        if(shoreSide!=0 && bend==12 && district==TRADE)
+                            q+=Math.abs(bankDistance(nu,nv)-6)*3.6;
+                        if(palette==Palette.ALPINE||palette==Palette.HIGHLAND||palette==Palette.SNOW)
+                            q+=Math.abs(local(nu+dx*5,nv).ground-last)*1.8+Math.abs(y-last)*1.7;
+                    }
                     if(q<best){best=q;bestSide=side;bestY=y;bestTurnY=turnY;}
                 }
                 if(bestSide==99){
@@ -1149,7 +1174,7 @@ final class SettlementPlan {
             var last=buildings.isEmpty()?null:buildings.getLast();
             if(lastCounted!=last||countedSize!=buildings.size()){
                 reviewUseCache.clear();
-                for(var b:buildings){var bp=BlueprintCatalog.byId(b.blueprint);if(bp!=null&&bp.approved())reviewUseCache.merge(bp.id,1,Integer::sum);}
+                for(var b:buildings){var bp=BlueprintCatalog.byId(b.blueprint);if(bp!=null&&(bp.approved()||bp.id.startsWith("v21_")))reviewUseCache.merge(bp.id,1,Integer::sum);}
                 lastCounted=last;countedSize=buildings.size();
             }
             return reviewUseCache;
@@ -1190,6 +1215,77 @@ final class SettlementPlan {
             for(int extension=0;extension<=3;extension++)if(plotAt(n,horizontal,side,roadWidth,lot,secondary,extension))return true;
             return false;
         }
+        // One material family per city, with seed-stable preferences across layout retries.
+        String vernacular(){
+            if(palette==Palette.DESERT||palette==Palette.BADLANDS)return "sun";
+            if(palette==Palette.JUNGLE||palette==Palette.MARSH||palette==Palette.SAVANNA)return "lagoon";
+            if(palette==Palette.ALPINE||palette==Palette.SNOW||palette==Palette.HIGHLAND)return "crest";
+            if(shoreSide!=0||palette==Palette.COAST||palette==Palette.ATLANTIC)return "quay";
+            if(palette==Palette.TAIGA||palette==Palette.DARKWOOD||palette==Palette.MUSHROOM)return "pine";
+            return "guild";
+        }
+        BlueprintCatalog.Blueprint[] streetSeries;
+        boolean streetHouse(Node n,boolean horizontal,int side,int width,Lot wanted,boolean secondary){
+            int dist=distance(n);
+            boolean dock=shoreSide!=0 && nearWater(n);
+            boolean central=dist<=coreRadius();
+            boolean market=central && (width>=2||dist<=radius+12);
+            if(streetSeries==null){
+                String prefix="v21_"+vernacular()+"_";
+                streetSeries=new BlueprintCatalog.Blueprint[28];
+                for(int j=0;j<streetSeries.length;j++)
+                    streetSeries[j]=Objects.requireNonNull(BlueprintCatalog.byId(prefix+(j<10?"0":"")+j));
+            }
+            var offers=new ArrayList<Offer>();var used=reviewedUsage();
+            long placement=mix(regionalIdentity^key(n.u,n.v)^side);
+            int target=market?9:dist>=65?7:secondary?7:9;
+            int wx=X(n.u,n.v),wz=Z(n.u,n.v);
+            int[] counts=new int[EDGE_COTTAGE+1];
+            for(var b:buildings)if(b.role>=0&&b.role<counts.length)counts[b.role]++;
+            for(int j=0;j<streetSeries.length;j++){
+                var bp=streetSeries[j];
+                int trade=bp.roles[0];
+                if(trade==FISHERY&&!dock)continue;
+                if(trade==EDGE_COTTAGE && market)continue;
+                int role=trade;
+                if(trade!=TOWNHOUSE&&trade!=EDGE_COTTAGE&&counts[trade]>=roleLimit(trade))role=TOWNHOUSE;
+                int copies=used.getOrDefault(bp.id,0);
+                if(copies>=5)continue;
+                int score=copies*13+Math.abs(bp.w-target)*3;
+                if(bp.w==5)score+=central?28:12;
+                if(trade==wanted.role)score-=12;
+                if(dock&&trade==FISHERY)score-=19;
+                if(market)score+=(trade==MERCHANT||trade==INN||trade==BAKERY||trade==WEAVER)?-11:7;
+                if(!central)score+=trade==EDGE_COTTAGE?-10:bp.height>15?10:0;
+                if(secondary&&(trade==CARPENTER||trade==SMITHY||trade==POTTERY))score-=6;
+                // The family defines construction. Civic colours and a preferred
+                // roof profile distinguish two towns in the same climate.
+                if(Math.floorMod(j+regionalIdentity,3)==0)score-=6;
+                if(Math.floorMod(j+j/3+(regionalIdentity>>>8),3)==0)score-=5;
+                if(copies>0)for(var b:buildings)if(bp.id.equals(b.blueprint)&&Math.max(Math.abs(b.x-wx),Math.abs(b.z-wz))<30)score+=52;
+                offers.add(new Offer(bp,role,score,mix(placement^j)));
+            }
+            offers.sort(Comparator.comparingInt(Offer::score).thenComparingLong(Offer::tie));
+            long attempted=0;
+            for(var o:offers){
+                var bp=o.bp;
+                // Equal footprints share the same collision, grade and threshold tests.
+                long bit=1L<<((bp.w-5)*6+bp.d-8);
+                if((attempted&bit)!=0)continue;
+                attempted|=bit;
+                var actual=new Lot(o.role,bp.w,bp.d,bp.w+5,true,bp.id);
+                if(placeLot(n,horizontal,side,width,actual,secondary))return true;
+                if(bp.w>=7 && central && width>0 && !pairing){
+                    for(int shift:new int[]{-2,2}){
+                        int u=n.u+(horizontal?shift:0),v=n.v+(horizontal?0:shift);
+                        Cell link=roadAt(u,v);
+                        if(link!=null && link.style<3 && Math.abs(link.y-n.y)<=1 &&
+                           placeLot(new Node(u,v,link.y),horizontal,side,width,actual,secondary))return true;
+                    }
+                }
+            }
+            return false;
+        }
         boolean plot(Node n,boolean horizontal,int side,int roadWidth,Lot lot,boolean secondary){
             if(lot==null)return false;
             var raw=BlueprintCatalog.byId(lot.blueprint);
@@ -1199,6 +1295,7 @@ final class SettlementPlan {
             // Do not turn the explicitly commissioned capital-scale cathedral
             // into a small chapel just because both buildings have a church role.
             if(!house && raw!=null && (raw.id.startsWith("v07_10_grand_cathedral")||raw.id.startsWith("v07_10_grand_hall")))return placeLot(n,horizontal,side,roadWidth,lot,secondary);
+            if(tier==3 && house) return streetHouse(n,horizontal,side,roadWidth,lot,secondary);
             if(pool.isEmpty())return placeLot(n,horizontal,side,roadWidth,lot,secondary);
             var offers=new ArrayList<Offer>();var used=reviewedUsage();
             long local=mix(seed^key(n.u,n.v)^side^lot.role);
@@ -1276,7 +1373,7 @@ final class SettlementPlan {
                 // Enforce actual separation at the fringe even during infill.
                 // A failed sparse lot must not be retried at every other node.
                 if(!pairing && !conservative && city() && dist>68 && (lot.resident || lot.role==BARN || lot.role==STABLE)) {
-                    int space=Math.min(5,1+(dist-68)/7);
+                    int space=Math.min(6,2+(dist-68)/7);
                     if(ob.intersects(xa-space,za-space,xb+space,zb+space))return false;
                 }
             }
@@ -1462,19 +1559,22 @@ final class SettlementPlan {
                     // before shortening its depth; avoid needless tiny houses.
                     List<Lot> options=new ArrayList<>();options.add(wanted);
                     long variant=mix(seed^key(X(n.u,n.v),Z(n.u,n.v))^side^serial);
-                    var alternative=legacyArchitecture?BlueprintCatalog.smallerOriginalLegacy(wanted.role,palette,wanted.w,wanted.d,wanted.blueprint,variant,context()):exactPrior()?BlueprintCatalog.smallerV09(wanted.role,palette,wanted.w,wanted.d,wanted.blueprint,variant,context(),architectureUsage()):BlueprintCatalog.smallerOriginal(wanted.role,palette,wanted.w,wanted.d,wanted.blueprint,variant,context(),architectureUsage());
-                    if(alternative!=null)options.add(new Lot(wanted.role,alternative.w,alternative.d,alternative.w+5,wanted.resident&&alternative.beds>0,alternative.id));
-                    if(wanted.d>13)options.add(compactLot(wanted.role,wanted.w,13,wanted.step,wanted.resident,variant));
-                    if(wanted.w>9||wanted.d>12)options.add(compactLot(wanted.role,9,12,14,wanted.resident,variant));
-                    if(wanted.blueprint.startsWith("v07_")){
-                        var old=BlueprintCatalog.compactLegacy(wanted.role,palette,wanted.w,wanted.d,wanted.resident,variant,context());
-                        if(old!=null)options.add(new Lot(wanted.role,old.w,old.d,old.w+5,wanted.resident&&old.beds>0,old.id));
+                    // streetHouse already tries every size in the local series.
+                    if(tier!=3 || !(wanted.resident||residential(wanted.role))){
+                        var alternative=legacyArchitecture?BlueprintCatalog.smallerOriginalLegacy(wanted.role,palette,wanted.w,wanted.d,wanted.blueprint,variant,context()):exactPrior()?BlueprintCatalog.smallerV09(wanted.role,palette,wanted.w,wanted.d,wanted.blueprint,variant,context(),architectureUsage()):BlueprintCatalog.smallerOriginal(wanted.role,palette,wanted.w,wanted.d,wanted.blueprint,variant,context(),architectureUsage());
+                        if(alternative!=null)options.add(new Lot(wanted.role,alternative.w,alternative.d,alternative.w+5,wanted.resident&&alternative.beds>0,alternative.id));
+                        if(wanted.d>13)options.add(compactLot(wanted.role,wanted.w,13,wanted.step,wanted.resident,variant));
+                        if(wanted.w>9||wanted.d>12)options.add(compactLot(wanted.role,9,12,14,wanted.resident,variant));
+                        if(wanted.blueprint.startsWith("v07_")){
+                            var old=BlueprintCatalog.compactLegacy(wanted.role,palette,wanted.w,wanted.d,wanted.resident,variant,context());
+                            if(old!=null)options.add(new Lot(wanted.role,old.w,old.d,old.w+5,wanted.resident&&old.beds>0,old.id));
+                        }
+                        // A commercial district still needs occupied houses.
+                        // Failed full-size storefronts may yield to a real compact
+                        // dwelling, not leave every otherwise buildable lot empty.
+                        if(tier>=2&&inner&&(conservative?innerHomes<(tier==3?8:4):city()||innerHomes<4||homes<11))options.add(compactLot(TOWNHOUSE,11,12,16,true,variant));
+                        else if(!inner&&(!conservative&&city()&&dist<coreRadius()+17||homes<(tier==3?18:tier==2?10:4)))options.add(compactLot(EDGE_COTTAGE,9,12,14,true,variant));
                     }
-                    // A commercial district still needs occupied houses.
-                    // Failed full-size storefronts may yield to a real compact
-                    // dwelling, not leave every otherwise buildable lot empty.
-                    if(tier>=2&&inner&&(conservative?innerHomes<(tier==3?8:4):city()||innerHomes<4||homes<11))options.add(compactLot(TOWNHOUSE,11,12,16,true,variant));
-                    else if(!inner&&(!conservative&&city()&&dist<coreRadius()+17||homes<(tier==3?18:tier==2?10:4)))options.add(compactLot(EDGE_COTTAGE,9,12,14,true,variant));
                     tries: for(Lot candidate:options)for(int shift=0;shift<=4&&i+shift<path.size()-1;shift++){
                         Node q=path.get(i+shift);
                         if(isInner(q)!=inner)continue;
@@ -1482,6 +1582,9 @@ final class SettlementPlan {
                     }
                     if(placed){serial++;failures=0;
                         int jitter=Math.floorMod((int)mix(variant^serial),inner?4:7);
+                        if(city() && inner && buildings.getLast().blueprint.startsWith("v21_")){
+                            i+=buildings.getLast().w+5;continue;
+                        }
                         if(city() && (inner||conservative&&business()||!conservative&&dist<69)) {
                             i+=Math.max(9,conservative?wanted.w+3+(business()?0:jitter):wanted.w+4+(dist>36?jitter:0));
                             continue;
@@ -1996,7 +2099,7 @@ final class SettlementPlan {
             var used=architectureUsage();
             for(int i=0;i<buildings.size();i++){
                 var old=buildings.get(i);
-                if(!old.resident||old.grade==null||old.blueprint.isEmpty()||BlueprintCatalog.byId(old.blueprint).approved())continue;
+                if(old.blueprint.startsWith("v21_")||!old.resident||old.grade==null||old.blueprint.isEmpty()||BlueprintCatalog.byId(old.blueprint).approved())continue;
                 var oldModel=BlueprintCatalog.byId(old.blueprint);
                 var options=BlueprintCatalog.choices().stream().filter(bp->bp.id.startsWith("v07_10_")&&
                         bp.role(old.role)&&bp.familyPenalty(palette)<1000&&bp.contextPenalty(context(),old.role)<1000&&
@@ -2031,7 +2134,7 @@ final class SettlementPlan {
             var used=architectureUsage();
             for(int i=0;i<buildings.size();i++){
                 var old=buildings.get(i); var former=BlueprintCatalog.byId(old.blueprint);
-                if(!old.resident||former==null||former.approved()||former.requiresWard()||old.grade==null)continue;
+                if(old.blueprint.startsWith("v21_")||!old.resident||former==null||former.approved()||former.requiresWard()||old.grade==null)continue;
                 var options=BlueprintCatalog.choices().stream().filter(bp->bp.id.startsWith("v07_16_")&&bp.requiresWard()&&bp.role(old.role)&&bp.familyPenalty(palette)<1000&&
                     bp.contextPenalty(context(),old.role)<1000&&bp.beds>=former.beds&&bp.w<=old.w&&bp.d<=old.d&&bp.w*bp.d>=old.w*old.d*.76&&
                     used.getOrDefault(bp.archetype(),0)<2&&(!bp.id.contains("quayside")||shoreSide!=0)&&
@@ -2159,6 +2262,16 @@ final class SettlementPlan {
             streetLights();
             streetTrees();
             if(city()&&(fixtures.stream().noneMatch(f->f.role==LAMP)||fixtures.stream().noneMatch(f->f.role==STREET_TREE)))return Optional.empty();
+            if(tier==3){
+                String prefix="v07_21_"+vernacular()+"_";
+                for(var group:List.of(buildings,fixtures))for(int i=0;i<group.size();i++){
+                    var old=group.get(i);
+                    if(old.resident||!old.blueprint.startsWith("v07_"))continue;
+                    var finish=BlueprintCatalog.byId(prefix+old.blueprint);
+                    if(finish!=null)group.set(i,SettlementPiece.blueprintBuilding(old.role,palette,
+                        old.x,old.y,old.z,old.w,old.d,old.r,old.seed,false,old.grade,finish.id));
+                }
+            }
             buildings.add(SettlementPiece.building(COURTYARD,palette,x,y,z,5,5,axis,seed,false));
             var result=new ArrayList<SettlementPiece>();result.addAll(SettlementPiece.roads(palette,roads.values(),seed));result.addAll(buildings);result.addAll(fixtures);result.addAll(SettlementPiece.fields(palette,fields.values(),seed));
             return Optional.of(new Result(x,y,z,List.copyOf(result)));
