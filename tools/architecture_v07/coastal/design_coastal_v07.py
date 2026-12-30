@@ -6,8 +6,8 @@ Each model has its own sectional profile, useful interior, and road door.
 from pathlib import Path
 import math,json,sys
 # Keep the original House voxel serializer and block state utilities.
-sys.path.insert(0,str(Path(__file__).parent))
-from base_blueprints import House,N,E,S,W
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from authored_blueprints import House,N,E,S,W
 OUT=Path(__file__).parent
 RURAL=['hamlet','village','edge']
 PORT=['village','town','city','edge']
@@ -17,7 +17,7 @@ def model(name,w,d,families,roles,ctx):
 def export(h):
     # House serializer writes beside this imported helper. Context data is
     # consumed by the Java catalog. Keep new assets prefix-restricted.
-    obj=h.export();obj['contexts']=h.contexts;obj['source']='original-v07-vernacular'
+    obj=h.to_dict();obj['contexts']=h.contexts;obj['source']='original-v07-vernacular'
     (OUT/(h.id+'.json')).write_text(json.dumps(obj,separators=(',',':')))
     return obj
 def name(h,x,y,z):return h.b.get((x,y,z),('air',{}))[0]

@@ -1,10 +1,47 @@
-# Author-map architecture 0.19.0
+# Каталог построек Terra Settlements
+
+Версия 0.24.0 загружает 675 моделей из [индекса](src/main/resources/assets/terra_settlements/blueprints/index.json). Префикс в имени файла может обозначать старую версию или семейство моделей. Планировщик и сохранённые поселения используют эти идентификаторы. Для сборки мода достаточно файлов из `src`.
+
+## Архитектура и проверка
+
+| Материал | Что описано |
+| --- | --- |
+| [Соборная площадь](docs/monuments-024.md) | Четыре главных здания, габариты, проверка входов и улиц |
+| [Столицы](docs/capitals-023.md) | Выбор равнины, площадь и застройка на окраинах |
+| [Крепости](docs/citadels-022.md) | Замки, стены, торговые ряды и плотная застройка |
+| [Жилые кварталы](docs/wards-021.md) | Региональные стили и варианты домов |
+| [Уличная сеть](docs/ward-planning.md) | Привязка улиц к рельефу и размещение участков |
+| [Отбор построек](src/main/resources/assets/terra_settlements/architecture-approved.tsv) | Контрольные суммы одобренных моделей из карт |
+
+## Авторы и условия использования
+
+- **LostInMC** разрешил использовать отдельные постройки с указанием авторства. [Канал автора](https://www.youtube.com/channel/UCHg4hrFx6US6yRCp7_1L2DQ/) · [Medieval Castle and Village](https://www.planetminecraft.com/project/medieval-castle-and-village-free-map-download/) · [Abandoned to Restored Village](https://www.patreon.com/posts/135922052)
+- **ForgiaDeiBuilder, Millenniar, sandto55** создали [Medieval Port City](https://www.curseforge.com/minecraft/worlds/medieval-port-city/files/6117736). [Условия MIT и список авторов](src/main/resources/META-INF/licenses/Medieval-Port-City.txt)
+- **rombik / rombik1970 и участники карты** создали [Fantasy Town](https://www.curseforge.com/minecraft/worlds/fantasy-town/files/8288858). [Условия MIT и список авторов](src/main/resources/META-INF/licenses/Fantasy-Town.txt)
+- **hotsuop** создал [Trek](https://modrinth.com/datapack/trek). [Условия MIT](src/main/resources/META-INF/licenses/Trek.txt) · [Шесть отобранных моделей](tools/trek19/README.md)
+- **Chekmate90** создал [Chek’s Mint Structures](https://www.curseforge.com/minecraft/data-packs/cheks-mint-structures/files/9036494). [Условия MIT](src/main/resources/assets/terra_settlements/blueprints/LICENSE-Chekmate90-MIT.txt)
+
+В JAR включены [сведения об авторах и условиях использования](src/main/resources/META-INF/licenses/). Сохраните их при распространении соответствующих моделей.
+
+## Портовые дома White Harbor
+
+Девять узких домов из эксперимента 0.7.4 можно получить командой `python3 tools/harbour_rows.py`. Она создаёт JSON в `build/white-harbor/`. Для проверки планировки, стен и проходов без записи файлов выполните `python3 tools/harbour_rows.py --check`. Образцом для улицы послужил [White Harbor на WesterosCraft](https://westeroscraft.com/projects/white-harbor).
+
+Эти проекты рассчитаны на старые семиблочные участки. В 0.24.0 портовые кварталы используют региональные дома и собственную схему размещения. Экспорт сохраняет текущий каталог и генерацию мира без изменений.
+
+## Архив испытаний и инструментов
+
+Команды ниже относятся к указанным версиям. Для воспроизведения старых результатов используйте отдельную копию соответствующей версии. Некоторые скрипты перезаписывают файлы каталога.
+
+[Проверка 0.19 в мире](docs/0.19-native-check.md) · [Тесты 0.17](docs/0.17-native-check.md) · [Проверка 0.16](docs/native-016-verification.md) · [Архитектурные источники 0.16](docs/reference-study-016.md)
+
+## Author-map architecture 0.19.0
 
 The new catalogue admits exactly six source-map Trek candidates by independently checked digest, with unchanged old assets and gate entries. See [exact source paths, MIT attribution, rigid native-state transformation and tests](tools/trek19/README.md). Runtime selection is a distinct terrain-profile gate, not generic or legacy fallback. [Native results](docs/0.19-native-check.md).
 
 ---
 
-# Terra Settlements 0.15.0
+## Terra Settlements 0.15.0
 
 Seven new layouts occupy existing lots 22, 23, 26, 33, 34, 35 and 109. Their IDs, families, roles, sizes, spawn coordinates and legacy source information are preserved. The six Mint entries retain their attribution and MIT notice. The gallery links are references only. No external build files are imported.
 
@@ -170,9 +207,8 @@ when a feasible previous site cannot accommodate new plans, without
 weakening road, grade, support, capacity or density checks. Previously
 serialized blueprint IDs remain present and unchanged.
 
-Reproduction: authored Python scripts and their helper modules are stored
-under `tools/architecture_v07/{alpine,coastal,urban}/`. Run each local
-`design_*_v07.py` and copy its generated v07 JSONs into the resources
-folder; the exact published asset hashes and role metadata are recorded
-in `tools/architecture_v07/MANIFEST.json`. Build with official supported
-Minecraft 26.3/Fabric inputs via `tools/build.sh`, setting `TERRA_DEPS`.
+The original design scripts live under `tools/architecture_v07/{alpine,coastal,urban}/`.
+They share the serializer in `tools/authored_blueprints.py`. Run each
+`design_*_v07.py` followed by `python3 tools/architecture_v07/blueprint_access.py`
+to inspect routes in all three sets. Historical hashes and role metadata
+are recorded in `tools/architecture_v07/MANIFEST.json`.

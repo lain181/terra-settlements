@@ -125,7 +125,7 @@ class House:
             self.box(x,h+1,v,x,h+3,v,None)
             if i>0:self.box(x,y+1,v,x,h-1,v,wood+'_planks')
     def pot(self,x,y,z,plant='poppy'):self.at(x,y,z,'potted_'+plant)
-    def export(self):
+    def to_dict(self):
         palette=[];index={};blocks=[];a=self.w//2
         for (u,h,v),(name,p) in sorted(self.b.items()):
             assert -a-2<=u<=a+2 and -3<=v<=self.d+1 and -2<=h<=36,(self.id,u,h,v,name)
@@ -138,6 +138,9 @@ class House:
         out=dict(id=self.id,source='original',roles=self.roles,families=self.families,w=self.w,d=self.d,height=max(y for _,y,_ in self.b),spawn=self.spawn,floor_mask=sorted(self.mask),palette=palette,blocks=blocks)
         assert self.b[0,1,0][0].endswith('_door') and self.b[0,2,0][0].endswith('_door')
         assert self.b.get(tuple(self.spawn),('air',))[0]=='air'
+        return out
+    def export(self):
+        out=self.to_dict()
         p=ROOT/(self.id+'.json');p.write_text(json.dumps(out,separators=(',',':'),ensure_ascii=False))
         return out
 def alpine():

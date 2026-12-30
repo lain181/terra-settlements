@@ -32,5 +32,5 @@ def audit(f):
   found=[(u,h,v,n) for (u,h,v),(n,s) in data.items() if h>=1 and abs(u)<=a+1 and -3<=v<=d-1 and check(n,s)]
   return {'total':len(found),'reachable':sum(reaches(*q[:3]) for q in found),'unreachable':[q for q in found if not reaches(*q[:3])]}
  return {'id':x['id'],'door':stand(0,1,0),'spawn':tuple(x['spawn']) in seen,'reachable_positions':len(seen),'beds':scan(lambda n,s:n.endswith('_bed') and s.get('part')=='foot'),'jobs':scan(lambda n,s:n in {'crafting_table','furnace','smoker','barrel','cartography_table','lectern','blast_furnace','smithing_table','grindstone','composter','cauldron','anvil'} and s.get('facing')!=None or n in {'crafting_table','cartography_table','smithing_table','composter','cauldron','anvil'}),'chests':scan(lambda n,s:n=='chest')}
-for f in P.glob('*.json'):
+for f in sorted(P.glob('*/*.json')):
  if isinstance((x:=json.loads(f.read_text())),dict) and 'blocks' in x:print(json.dumps(audit(f),ensure_ascii=False))

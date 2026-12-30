@@ -2,8 +2,10 @@
 """Original Alpine and forest vernacular designs. Coordinates are authored
 from regional morphology, not copied from third-party Minecraft schematics."""
 import json
+import sys
 from pathlib import Path
-from base_blueprints import House,N,E,S,W
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from authored_blueprints import House,N,E,S,W
 ROOT=Path(__file__).parent
 WOOD='spruce'
 FLOOR='spruce_planks'
@@ -18,7 +20,7 @@ class AlpineHouse(House):
     def __init__(self,id,w,d,families,roles,contexts):
         super().__init__(id,w,d,families,roles); self.contexts=contexts
     def export(self):
-        obj=super().export(); obj['contexts']=self.contexts
+        obj=super().to_dict(); obj['contexts']=self.contexts
         obj['source']='original alpine vernacular, Terra Settlements 0.7'
         (ROOT/(self.id+'.json')).write_text(json.dumps(obj,separators=(',',':'),ensure_ascii=False))
         return obj

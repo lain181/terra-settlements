@@ -5,13 +5,13 @@ urban assets fit narrow street frontage with no party-side projections.
 """
 from pathlib import Path
 import json
-from authored_blueprints_v060_base import House,weather_and_plinth,roof_course_variation,shallow_roof,N,E,S,W,planter
+from authored_blueprints import House,weather_and_plinth,roof_course_variation,shallow_roof,N,E,S,W,planter
 ROOT=Path(__file__).parent
 class ContextHouse(House):
     def __init__(self,id,w,d,families,roles,contexts):
         super().__init__(id,w,d,families,roles);self.contexts=contexts
     def export(self):
-        obj=super().export()
+        obj=super().to_dict()
         obj['contexts']=self.contexts
         (ROOT/(self.id+'.json')).write_text(json.dumps(obj,separators=(',',':'),ensure_ascii=False))
         return obj

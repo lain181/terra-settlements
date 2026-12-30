@@ -9,8 +9,8 @@ from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parents[1]
 ASSETS = TOOLS.parent / "src/main/resources/assets/terra_settlements/blueprints"
-sys.path.insert(0, str(TOOLS / "architecture_v07/alpine"))
-from base_blueprints import House, N, E, S, W
+sys.path.insert(0, str(TOOLS))
+from authored_blueprints import House, N, E, S, W
 
 ALPS = ["ALPINE", "TAIGA", "SNOW", "VALLEY"]
 SEA = ["COAST", "ATLANTIC", "HIGHLAND", "MARSH"]

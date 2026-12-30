@@ -4,16 +4,18 @@ All geometry is authored here. No imported schematics, third-party textures,
 or replicas of a particular protected artist build. Coordinates in blocks.
 Street at z=0; each blueprint has central door and accessible occupied rooms.
 """
+import sys
 from pathlib import Path
 import json, math
-from base_blueprints import House,N,E,S,W
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from authored_blueprints import House,N,E,S,W
 OUT=Path(__file__).parent
 FAMILIES=['VALLEY','BIRCH','ALPINE','TAIGA','COAST','CHERRY','DARKWOOD']
 class Urban(House):
  def __init__(self,id,w,d,roles,contexts=('town','city'),families=FAMILIES):
   super().__init__('v07_'+id,w,d,families,roles); self.contexts=list(contexts)
  def export(self):
-  obj=super().export();obj['contexts']=self.contexts;obj['source']='original_reference_urban_v07';(OUT/(self.id+'.json')).write_text(json.dumps(obj,separators=(',',':')));return obj
+  obj=super().to_dict();obj['contexts']=self.contexts;obj['source']='original_reference_urban_v07';(OUT/(self.id+'.json')).write_text(json.dumps(obj,separators=(',',':')));return obj
 
 def floor(h,x0,x1,z0,z1,y=0,wood='spruce_planks',stone='cobblestone'):
  h.floor(x0,x1,z0,z1,wood,stone,y)
