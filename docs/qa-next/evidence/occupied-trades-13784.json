@@ -1,0 +1,407 @@
+{
+  "candidate": {
+    "jar_sha256": "6ee9181e04ac29f4cb796015da2368d5c1eb50235d5b410f5932eeb9d2a5e0e0",
+    "expected_original_residents": 125,
+    "matched_original_residents": 125,
+    "professions": {
+      "armorer": 7,
+      "butcher": 21,
+      "cartographer": 15,
+      "cleric": 5,
+      "farmer": 15,
+      "fisherman": 37,
+      "none": 13,
+      "shepherd": 12
+    },
+    "memories": {
+      "home_block_and_poi_match": 124,
+      "home_in_spawn_building": 123,
+      "home_remembered": 124,
+      "job_site_block_and_poi_match": 112,
+      "job_site_in_spawn_building": 97,
+      "job_site_remembered": 112
+    },
+    "duplicate_claim_addresses": {},
+    "mismatching_memory_records": [],
+    "stock_count": 120,
+    "theoretical_max_items_per_stock": {
+      "baker": 18,
+      "crofter": 15,
+      "fisher": 12,
+      "herbalist": 9,
+      "house": 6,
+      "inn": 9,
+      "market": 9,
+      "mercer": 15,
+      "potter": 15,
+      "smith": 12,
+      "store": 12,
+      "weaver": 15,
+      "woodworker": 21
+    },
+    "examples": [
+      {
+        "trade": "weaver",
+        "id": "v22_row_guild_18",
+        "origin": [
+          13778,
+          64,
+          21769
+        ],
+        "rot": 0,
+        "nominal_role": 26,
+        "source_role": 26,
+        "workplaces": [
+          {
+            "xyz": [
+              13777,
+              65,
+              21771
+            ],
+            "block": "loom",
+            "claimed_by_actual_professions": []
+          }
+        ],
+        "stocks": [
+          {
+            "xyz": [
+              13777,
+              65,
+              21772
+            ],
+            "stock": "weaver",
+            "seed": -6386545573625096016
+          }
+        ]
+      },
+      {
+        "trade": "smith",
+        "id": "v22_row_guild_25",
+        "origin": [
+          13772,
+          65,
+          21768
+        ],
+        "rot": 0,
+        "nominal_role": 16,
+        "source_role": 16,
+        "workplaces": [
+          {
+            "xyz": [
+              13770,
+              66,
+              21770
+            ],
+            "block": "blast_furnace",
+            "claimed_by_actual_professions": []
+          }
+        ],
+        "stocks": [
+          {
+            "xyz": [
+              13770,
+              66,
+              21773
+            ],
+            "stock": "smith",
+            "seed": -1386479979999921169
+          }
+        ]
+      },
+      {
+        "trade": "baker",
+        "id": "v22_row_guild_17",
+        "origin": [
+          13794,
+          68,
+          21787
+        ],
+        "rot": 3,
+        "nominal_role": 17,
+        "source_role": 17,
+        "workplaces": [
+          {
+            "xyz": [
+              13796,
+              69,
+              21788
+            ],
+            "block": "smoker",
+            "claimed_by_actual_professions": [
+              "butcher"
+            ]
+          }
+        ],
+        "stocks": [
+          {
+            "xyz": [
+              13797,
+              69,
+              21788
+            ],
+            "stock": "baker",
+            "seed": -6327457691023579169
+          }
+        ]
+      }
+    ]
+  },
+  "repeat": {
+    "jar_sha256": "919b1259abab775f8ff5024578daf6b9e1c7251284aa43d0e6de5e38701d8917",
+    "expected_original_residents": 125,
+    "matched_original_residents": 125,
+    "professions": {
+      "armorer": 7,
+      "butcher": 21,
+      "cartographer": 18,
+      "cleric": 3,
+      "farmer": 12,
+      "fisherman": 38,
+      "none": 16,
+      "shepherd": 10
+    },
+    "memories": {
+      "home_block_and_poi_match": 125,
+      "home_in_spawn_building": 124,
+      "home_remembered": 125,
+      "job_site_block_and_poi_match": 109,
+      "job_site_in_spawn_building": 94,
+      "job_site_remembered": 109
+    },
+    "duplicate_claim_addresses": {},
+    "mismatching_memory_records": [],
+    "stock_count": 120,
+    "theoretical_max_items_per_stock": {
+      "baker": 18,
+      "crofter": 15,
+      "fisher": 12,
+      "herbalist": 9,
+      "house": 6,
+      "inn": 9,
+      "market": 9,
+      "mercer": 15,
+      "potter": 15,
+      "smith": 12,
+      "store": 12,
+      "weaver": 15,
+      "woodworker": 21
+    },
+    "examples": [
+      {
+        "trade": "weaver",
+        "id": "v22_row_guild_18",
+        "origin": [
+          13778,
+          64,
+          21769
+        ],
+        "rot": 0,
+        "nominal_role": 26,
+        "source_role": 26,
+        "workplaces": [
+          {
+            "xyz": [
+              13777,
+              65,
+              21771
+            ],
+            "block": "loom",
+            "claimed_by_actual_professions": [
+              "shepherd"
+            ]
+          }
+        ],
+        "stocks": [
+          {
+            "xyz": [
+              13777,
+              65,
+              21772
+            ],
+            "stock": "weaver",
+            "seed": -6386545573625096016
+          }
+        ]
+      },
+      {
+        "trade": "smith",
+        "id": "v22_row_guild_25",
+        "origin": [
+          13772,
+          65,
+          21768
+        ],
+        "rot": 0,
+        "nominal_role": 16,
+        "source_role": 16,
+        "workplaces": [
+          {
+            "xyz": [
+              13770,
+              66,
+              21770
+            ],
+            "block": "blast_furnace",
+            "claimed_by_actual_professions": []
+          }
+        ],
+        "stocks": [
+          {
+            "xyz": [
+              13770,
+              66,
+              21773
+            ],
+            "stock": "smith",
+            "seed": -1386479979999921169
+          }
+        ]
+      },
+      {
+        "trade": "baker",
+        "id": "v22_row_guild_17",
+        "origin": [
+          13794,
+          68,
+          21787
+        ],
+        "rot": 3,
+        "nominal_role": 17,
+        "source_role": 17,
+        "workplaces": [
+          {
+            "xyz": [
+              13796,
+              69,
+              21788
+            ],
+            "block": "smoker",
+            "claimed_by_actual_professions": [
+              "butcher"
+            ]
+          }
+        ],
+        "stocks": [
+          {
+            "xyz": [
+              13797,
+              69,
+              21788
+            ],
+            "stock": "baker",
+            "seed": -6327457691023579169
+          }
+        ]
+      }
+    ]
+  },
+  "same_deferred_table_and_seed_at_every_address": true,
+  "control": {
+    "jar_sha256": "9596040e00dc47e3811f8bd99b9aa2db6336acebfd69d6e9caf4a9afb07a1a4b",
+    "expected_original_residents": 125,
+    "matched_original_residents": 125,
+    "professions": {
+      "armorer": 8,
+      "butcher": 25,
+      "cartographer": 19,
+      "cleric": 3,
+      "farmer": 11,
+      "fisherman": 41,
+      "none": 5,
+      "shepherd": 13
+    },
+    "memories": {
+      "home_block_and_poi_match": 125,
+      "home_in_spawn_building": 125,
+      "home_remembered": 125,
+      "job_site_block_and_poi_match": 120,
+      "job_site_in_spawn_building": 104,
+      "job_site_remembered": 120
+    },
+    "duplicate_claim_addresses": {},
+    "mismatching_memory_records": [],
+    "stock_count": 0,
+    "theoretical_max_items_per_stock": {},
+    "examples": [
+      {
+        "trade": "weaver",
+        "id": "v22_row_guild_18",
+        "origin": [
+          13778,
+          64,
+          21769
+        ],
+        "rot": 0,
+        "nominal_role": 26,
+        "source_role": 26,
+        "workplaces": [
+          {
+            "xyz": [
+              13777,
+              65,
+              21771
+            ],
+            "block": "loom",
+            "claimed_by_actual_professions": [
+              "shepherd"
+            ]
+          }
+        ],
+        "stocks": []
+      },
+      {
+        "trade": "smith",
+        "id": "v22_row_guild_25",
+        "origin": [
+          13772,
+          65,
+          21768
+        ],
+        "rot": 0,
+        "nominal_role": 16,
+        "source_role": 16,
+        "workplaces": [
+          {
+            "xyz": [
+              13770,
+              66,
+              21770
+            ],
+            "block": "blast_furnace",
+            "claimed_by_actual_professions": [
+              "armorer"
+            ]
+          }
+        ],
+        "stocks": []
+      },
+      {
+        "trade": "baker",
+        "id": "v22_row_guild_17",
+        "origin": [
+          13794,
+          68,
+          21787
+        ],
+        "rot": 3,
+        "nominal_role": 17,
+        "source_role": 17,
+        "workplaces": [
+          {
+            "xyz": [
+              13796,
+              69,
+              21788
+            ],
+            "block": "smoker",
+            "claimed_by_actual_professions": [
+              "butcher"
+            ]
+          }
+        ],
+        "stocks": []
+      }
+    ]
+  },
+  "same_origin_resident_ids_in_compared_runs": true
+}

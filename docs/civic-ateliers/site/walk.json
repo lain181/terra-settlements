@@ -1,0 +1,179 @@
+{
+  "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60\u00d71.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it.",
+  "unknown_states": [],
+  "lots": [
+    {
+      "id": "v07_24_atelier_abbey",
+      "at": [
+        -3012,
+        -61,
+        2173
+      ],
+      "rot": 3,
+      "res": false,
+      "role": 23,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        3.5
+      ],
+      "crossable_door_tiles": 2,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 3,
+          "total": 3,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 9,
+          "total": 16,
+          "unreached_examples": [
+            [
+              -2986,
+              -34,
+              2187,
+              "bell"
+            ],
+            [
+              -3008,
+              -47,
+              2175,
+              "bell"
+            ],
+            [
+              -3007,
+              -47,
+              2175,
+              "bell"
+            ]
+          ]
+        }
+      },
+      "route_nodes": 2466,
+      "cautions": {
+        "ladder_blocks": 32
+      }
+    },
+    {
+      "id": "v07_24_atelier_fondaco",
+      "at": [
+        -2995,
+        -61,
+        2214
+      ],
+      "rot": 0,
+      "res": false,
+      "role": 24,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        11.0
+      ],
+      "crossable_door_tiles": 13,
+      "interactions": {
+        "bed": {
+          "reached": 1,
+          "total": 1,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 32,
+          "total": 35,
+          "unreached_examples": [
+            [
+              -3008,
+              -57,
+              2239,
+              "barrel"
+            ],
+            [
+              -3008,
+              -57,
+              2240,
+              "barrel"
+            ],
+            [
+              -2989,
+              -46,
+              2233,
+              "grindstone"
+            ]
+          ]
+        },
+        "interest": {
+          "reached": 22,
+          "total": 25,
+          "unreached_examples": [
+            [
+              -2975,
+              -49,
+              2237,
+              "bookshelf"
+            ],
+            [
+              -2975,
+              -49,
+              2238,
+              "bookshelf"
+            ],
+            [
+              -2975,
+              -49,
+              2239,
+              "bookshelf"
+            ]
+          ]
+        }
+      },
+      "route_nodes": 1869,
+      "cautions": {
+        "ladder_blocks": 12,
+        "dynamic_caution": 4
+      }
+    },
+    {
+      "id": "v07_24_atelier_palace",
+      "at": [
+        -3076,
+        -61,
+        2193
+      ],
+      "rot": 2,
+      "res": false,
+      "role": 32,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        17.0
+      ],
+      "crossable_door_tiles": 0,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 11,
+          "total": 11,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 63,
+          "total": 63,
+          "unreached_examples": []
+        }
+      },
+      "route_nodes": 4019,
+      "cautions": {}
+    }
+  ]
+}

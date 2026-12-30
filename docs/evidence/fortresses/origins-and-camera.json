@@ -1,0 +1,298 @@
+{
+  "base-pair": [
+    {
+      "name": "gate-comparison",
+      "feet": [
+        -1009,
+        -60,
+        728
+      ],
+      "eye": [
+        -1008.5,
+        -58.38,
+        728.5
+      ],
+      "target": [
+        -1026,
+        -53,
+        728
+      ],
+      "far": 42,
+      "fov": 75,
+      "chunk_columns": {
+        "minecraft:full": 1574
+      },
+      "faces": 9412
+    }
+  ],
+  "new-pair": [
+    {
+      "name": "gate-comparison",
+      "feet": [
+        -1009,
+        -60,
+        728
+      ],
+      "eye": [
+        -1008.5,
+        -58.38,
+        728.5
+      ],
+      "target": [
+        -1026,
+        -53,
+        728
+      ],
+      "far": 42,
+      "fov": 75,
+      "chunk_columns": {
+        "minecraft:full": 1574
+      },
+      "faces": 10047
+    }
+  ],
+  "flat-shipped-views": [
+    {
+      "name": "01-inner-gate-stair",
+      "feet": [
+        -1015,
+        -60,
+        723
+      ],
+      "eye": [
+        -1014.5,
+        -58.38,
+        723.5
+      ],
+      "target": [
+        -1024,
+        -52,
+        724
+      ],
+      "far": 24,
+      "fov": 79,
+      "chunk_columns": {
+        "minecraft:full": 605
+      },
+      "faces": 4284
+    },
+    {
+      "name": "02-upper-gallery-to-walk",
+      "feet": [
+        -1022,
+        -52,
+        726
+      ],
+      "eye": [
+        -1021.5,
+        -50.38,
+        726.5
+      ],
+      "target": [
+        -1024,
+        -53,
+        748
+      ],
+      "far": 39,
+      "fov": 80,
+      "chunk_columns": {
+        "minecraft:full": 1490
+      },
+      "faces": 9709
+    },
+    {
+      "name": "03-market-gate-street",
+      "feet": [
+        -1029,
+        -60,
+        728
+      ],
+      "eye": [
+        -1028.5,
+        -58.38,
+        728.5
+      ],
+      "target": [
+        -1002,
+        -57,
+        730
+      ],
+      "far": 36,
+      "fov": 76,
+      "chunk_columns": {
+        "minecraft:full": 1206
+      },
+      "faces": 8835
+    },
+    {
+      "name": "04-working-wall-from-lane",
+      "feet": [
+        -1017,
+        -60,
+        716
+      ],
+      "eye": [
+        -1016.5,
+        -58.38,
+        716.5
+      ],
+      "target": [
+        -1024,
+        -58,
+        715
+      ],
+      "far": 22,
+      "fov": 79,
+      "chunk_columns": {
+        "minecraft:full": 524
+      },
+      "faces": 3215
+    },
+    {
+      "name": "05-facing-inner-counter",
+      "feet": [
+        -1018,
+        -60,
+        713
+      ],
+      "eye": [
+        -1017.5,
+        -58.38,
+        713.5
+      ],
+      "target": [
+        -1024,
+        -58,
+        715
+      ],
+      "far": 20,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 431
+      },
+      "faces": 2667
+    }
+  ],
+  "natural-shipped-views": [
+    {
+      "name": "01-road-silhouette",
+      "feet": [
+        32448,
+        75,
+        -19353
+      ],
+      "eye": [
+        32448.5,
+        76.62,
+        -19352.5
+      ],
+      "target": [
+        32496,
+        87,
+        -19338
+      ],
+      "far": 67,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 3925
+      },
+      "faces": 39338
+    },
+    {
+      "name": "02-forest-town-on-slope",
+      "feet": [
+        32460,
+        71,
+        -19371
+      ],
+      "eye": [
+        32460.5,
+        72.62,
+        -19370.5
+      ],
+      "target": [
+        32494,
+        85,
+        -19336
+      ],
+      "far": 68,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 4039
+      },
+      "faces": 38667
+    },
+    {
+      "name": "03-from-working-street",
+      "feet": [
+        32507,
+        71,
+        -19353
+      ],
+      "eye": [
+        32507.5,
+        72.62,
+        -19352.5
+      ],
+      "target": [
+        32499,
+        74,
+        -19340
+      ],
+      "far": 29,
+      "fov": 80,
+      "chunk_columns": {
+        "minecraft:full": 864
+      },
+      "faces": 10377
+    },
+    {
+      "name": "04-walk-into-court",
+      "feet": [
+        32500,
+        70,
+        -19343
+      ],
+      "eye": [
+        32500.5,
+        71.62,
+        -19342.5
+      ],
+      "target": [
+        32496,
+        74,
+        -19330
+      ],
+      "far": 31,
+      "fov": 78,
+      "chunk_columns": {
+        "minecraft:full": 948
+      },
+      "faces": 8995
+    },
+    {
+      "name": "05-facing-quarters",
+      "feet": [
+        32497,
+        70,
+        -19335
+      ],
+      "eye": [
+        32497.5,
+        71.62,
+        -19334.5
+      ],
+      "target": [
+        32508,
+        75,
+        -19341
+      ],
+      "far": 30,
+      "fov": 82,
+      "chunk_columns": {
+        "minecraft:full": 949
+      },
+      "faces": 10546
+    }
+  ]
+}

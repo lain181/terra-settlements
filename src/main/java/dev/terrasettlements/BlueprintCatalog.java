@@ -21,7 +21,7 @@ final class BlueprintCatalog {
     private static final Gson GSON=new Gson();
     private static final Rotation[] ROT={Rotation.NONE,Rotation.CLOCKWISE_90,Rotation.CLOCKWISE_180,Rotation.COUNTERCLOCKWISE_90};
     private static final Map<String,Blueprint> ALL=load();
-    private static final List<Blueprint> CHOICES=ALL.values().stream().filter(Blueprint::generates).toList();
+    private static final List<Blueprint> CHOICES=ALL.values().stream().filter(b->!b.id.startsWith("v07_24_atelier_")).filter(Blueprint::generates).toList();
     private static final List<Blueprint> REVIEWED=CHOICES.stream().filter(Blueprint::approved).toList();
     static List<Blueprint> reviewed(){return REVIEWED;}
     static List<Blueprint> choices(){return CHOICES;}
@@ -177,7 +177,7 @@ final class BlueprintCatalog {
             {"lagoon","mangrove","white_terracotta","orange_terracotta","dark_prismarine","dark_prismarine","orange_wool"}
         };
         for(Blueprint p:ALL.values()){
-            if(!p.original()||!(p.id.startsWith("v07_09_")||p.id.startsWith("v07_10_")||p.id.startsWith("v07_22_")))continue;
+            if(!p.original()||!(p.id.startsWith("v07_09_")||p.id.startsWith("v07_10_")||p.id.startsWith("v07_22_")||p.id.startsWith("v07_25_fort_")))continue;
             if(!p.role(SettlementPlan.MARKET)&&!p.role(CHAPEL)&&!p.role(GUILDHALL)&&!p.role(COURT)&&
                !p.role(PARLIAMENT)&&!p.role(PARK)&&!p.role(FOUNTAIN)&&!p.role(WALL)&&!p.role(BASTION)&&
                !p.role(GATE)&&!p.role(CASTLE))continue;

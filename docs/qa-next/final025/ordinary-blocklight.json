@@ -1,0 +1,156 @@
+{
+  "sample": [
+    13784,
+    21784
+  ],
+  "jar_sha256": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+  "connected_walkable_roads": 5698,
+  "vertical_offsets": {
+    "1": {
+      "counts": [
+        [
+          0,
+          328
+        ],
+        [
+          1,
+          129
+        ],
+        [
+          2,
+          188
+        ],
+        [
+          3,
+          261
+        ],
+        [
+          4,
+          349
+        ],
+        [
+          5,
+          410
+        ],
+        [
+          6,
+          502
+        ],
+        [
+          7,
+          610
+        ],
+        [
+          8,
+          643
+        ],
+        [
+          9,
+          655
+        ],
+        [
+          10,
+          639
+        ],
+        [
+          11,
+          536
+        ],
+        [
+          12,
+          310
+        ],
+        [
+          13,
+          138
+        ]
+      ],
+      "verified": 5698,
+      "dark": 328,
+      "fraction_light_at_least_1": 0.9424,
+      "fraction_light_at_least_4": 0.841,
+      "median": 8.0,
+      "dark_example_xyz": [
+        13790,
+        66,
+        21714
+      ]
+    },
+    "2": {
+      "counts": [
+        [
+          0,
+          273
+        ],
+        [
+          1,
+          104
+        ],
+        [
+          2,
+          142
+        ],
+        [
+          3,
+          236
+        ],
+        [
+          4,
+          306
+        ],
+        [
+          5,
+          362
+        ],
+        [
+          6,
+          458
+        ],
+        [
+          7,
+          537
+        ],
+        [
+          8,
+          609
+        ],
+        [
+          9,
+          618
+        ],
+        [
+          10,
+          600
+        ],
+        [
+          11,
+          561
+        ],
+        [
+          12,
+          475
+        ],
+        [
+          13,
+          284
+        ],
+        [
+          14,
+          133
+        ]
+      ],
+      "verified": 5698,
+      "dark": 273,
+      "fraction_light_at_least_1": 0.9521,
+      "fraction_light_at_least_4": 0.8675,
+      "median": 8.0,
+      "dark_example_xyz": [
+        13855,
+        65,
+        21794
+      ]
+    }
+  },
+  "uninitialized_or_partial": {},
+  "limits": "Only native static block light on connected, walkable saved roads, with initialized FULL chunks. Does not represent sky/weather, GPU images, mob spawn rules, intervening lights or interior rooms."
+}

@@ -1,0 +1,45 @@
+{
+  "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60\u00d71.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it.",
+  "unknown_states": [],
+  "lots": [
+    {
+      "id": "v07_24_atelier_cathedral",
+      "at": [
+        13793,
+        65,
+        21715
+      ],
+      "rot": 3,
+      "res": false,
+      "role": 23,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        44.0
+      ],
+      "crossable_door_tiles": 0,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 3,
+          "total": 3,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 3,
+          "total": 3,
+          "unreached_examples": []
+        }
+      },
+      "route_nodes": 4739,
+      "cautions": {
+        "ladder_blocks": 39
+      }
+    }
+  ]
+}

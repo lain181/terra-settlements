@@ -1,0 +1,236 @@
+{
+  "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60\u00d71.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it.",
+  "unknown_states": [],
+  "lots": [
+    {
+      "id": "v25_rombik_dyers_lodging",
+      "at": [
+        8572,
+        65,
+        9095
+      ],
+      "rot": 0,
+      "res": true,
+      "role": 26,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        7.0
+      ],
+      "crossable_door_tiles": 9,
+      "interactions": {
+        "bed": {
+          "reached": 3,
+          "total": 3,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 3,
+          "total": 5,
+          "unreached_examples": [
+            [
+              8576,
+              66,
+              9106,
+              "smoker"
+            ],
+            [
+              8577,
+              66,
+              9106,
+              "loom"
+            ]
+          ]
+        },
+        "interest": {
+          "reached": 8,
+          "total": 10,
+          "unreached_examples": [
+            [
+              8566,
+              70,
+              9101,
+              "bookshelf"
+            ],
+            [
+              8574,
+              73,
+              9106,
+              "bookshelf"
+            ]
+          ]
+        }
+      },
+      "route_nodes": 374,
+      "cautions": {}
+    },
+    {
+      "id": "v25_trek_tidewatch",
+      "at": [
+        8566,
+        64,
+        9023
+      ],
+      "rot": 3,
+      "res": true,
+      "role": 29,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        -1.0,
+        6.0
+      ],
+      "crossable_door_tiles": 4,
+      "interactions": {
+        "bed": {
+          "reached": 1,
+          "total": 1,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 15,
+          "total": 42,
+          "unreached_examples": [
+            [
+              8573,
+              72,
+              9030,
+              "barrel"
+            ],
+            [
+              8569,
+              68,
+              9029,
+              "barrel"
+            ],
+            [
+              8573,
+              68,
+              9029,
+              "barrel"
+            ]
+          ]
+        },
+        "interest": {
+          "reached": 23,
+          "total": 27,
+          "unreached_examples": [
+            [
+              8575,
+              73,
+              9030,
+              "bookshelf"
+            ],
+            [
+              8572,
+              77,
+              9028,
+              "chest"
+            ],
+            [
+              8574,
+              73,
+              9021,
+              "chest"
+            ]
+          ]
+        }
+      },
+      "route_nodes": 363,
+      "cautions": {
+        "ladder_blocks": 9
+      }
+    },
+    {
+      "id": "v25_port_loom_court",
+      "at": [
+        8587,
+        65,
+        9089
+      ],
+      "rot": 3,
+      "res": true,
+      "role": 26,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        0.0,
+        4.56
+      ],
+      "crossable_door_tiles": 3,
+      "interactions": {
+        "bed": {
+          "reached": 2,
+          "total": 4,
+          "unreached_examples": [
+            [
+              8600,
+              66,
+              9090,
+              "brown_bed"
+            ],
+            [
+              8599,
+              68,
+              9088,
+              "brown_bed"
+            ]
+          ]
+        },
+        "job": {
+          "reached": 14,
+          "total": 27,
+          "unreached_examples": [
+            [
+              8595,
+              68,
+              9096,
+              "barrel"
+            ],
+            [
+              8595,
+              69,
+              9096,
+              "barrel"
+            ],
+            [
+              8596,
+              68,
+              9096,
+              "barrel"
+            ]
+          ]
+        },
+        "interest": {
+          "reached": 5,
+          "total": 16,
+          "unreached_examples": [
+            [
+              8594,
+              68,
+              9096,
+              "chest"
+            ],
+            [
+              8596,
+              70,
+              9096,
+              "chest"
+            ],
+            [
+              8597,
+              69,
+              9094,
+              "chest"
+            ]
+          ]
+        }
+      },
+      "route_nodes": 312,
+      "cautions": {
+        "ladder_blocks": 1
+      }
+    }
+  ]
+}

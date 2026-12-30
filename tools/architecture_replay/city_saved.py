@@ -10,8 +10,8 @@ W=Q.parent
 sys.path.insert(0,str(Q))
 import native_close_audit as A
 from mca_reader import block,chunk
-ROLES=('cottage longhouse workshop hall farm mill watchtower market dock lighthouse barn square roads townhouse merchant inn smithy bakery carpenter pottery fishery warehouse stable chapel guildhall bathhouse weaver apothecary granary edge_cottage field courthouse parliament park fountain lamp curtain_wall bastion gate tree castle').split()
-OMIT={4,8,11,12,30,33,34,35,36,37,38,39} # cultivated/open/circulation/fortification, reported separately.
+ROLES=('cottage longhouse workshop hall farm mill watchtower market dock lighthouse barn square roads townhouse merchant inn smithy bakery carpenter pottery fishery warehouse stable chapel guildhall bathhouse weaver apothecary granary edge_cottage field courthouse parliament park fountain lamp curtain_wall bastion gate tree castle reserved41 reserved42 reserved43 reserved44 reserved45 reserved46 garden_plot').split()
+OMIT={4,8,11,12,30,33,34,35,36,37,38,39,47} # cultivated/open/circulation/fortification, reported separately.
 AIR={'air','cave_air','void_air','structure_void'}
 CHANGED15={'mint_plains_armorer_house_1','mint_plains_big_house_1','mint_plains_cartographer_1','mint_plains_shepherds_house_1','mint_plains_small_house_8','mint_plains_stable_1','v07_09_place_windmill'}
 N4=((1,0),(0,1),(-1,0),(0,-1))
@@ -140,8 +140,19 @@ def make_plan(reg,ps,walk,roads,city,rings,structures,roof,src,bld,save):
   x,z=pp(c[0],c[1]);rad=r1*S
   for theta in range(0,360,12):d.arc((x-rad,z-rad,x+rad,z+rad),start=theta,end=theta+7,fill=(180,109,52),width=2)
  I.save(save)
+def native_center(pieces,roads,xz):
+ # 0.24 monumental plazas have no COURTYARD piece. Their fountain has a
+ # facade anchor displaced from the geographic center: never mistake it for
+ # the city center. Use the actual, known start anchor and a saved road height.
+ sq=next((p for p in pieces if p['Role']==11),None)
+ if sq is not None:return sq
+ x,z=xz
+ if not roads or not any(p.get('BlueprintId','').startswith('v07_24_') for p in pieces):raise ValueError('No verified plaza marker or monumental plaza')
+ q=min(roads,key=lambda pt:((pt[0]-x)**2+(pt[1]-z)**2,pt))
+ return dict(X=x,Y=roads[q],Z=z)
+
 def analyse(run,src,save,typ='city',x=None,z=None):
- reg,pieces,roads,where=A.load(run,typ,x,z);center=next(p for p in pieces if p['Role']==11);C=(center['X'],center['Z'])
+ reg,pieces,roads,where=A.load(run,typ,x,z);center=native_center(pieces,roads,where);C=(center['X'],center['Z'])
  walk={a:y for a,y in roads.items() if walkable(reg,*[a[0],y,a[1]])};conn=flood_road(walk,C)
  bld=[p for p in pieces if p['Role'] not in OMIT];res=[p for p in bld if p.get('Resident')]
  cache={};occupied={};ex={};claimed={};approx={};camera_points=[]
@@ -232,8 +243,8 @@ def render_views(run,save,typ='city',x=None,z=None,custom=None,width=800):
  fallback=(Q/'vanilla-defaults.json')
  if not fallback.exists():raise FileNotFoundError('First run VanillaDefaults.java in the target game runtime.')
  defaults=json.loads(fallback.read_text())
- reg,ps,roads,_=A.load(run,typ,x,z)
- city=next(p for p in ps if p['Role']==11);cx,cz=city['X'],city['Z'];k={q:y for q,y in roads.items() if walkable(reg,q[0],y,q[1])};connected=flood_road(k,(cx,cz))
+ reg,ps,roads,where=A.load(run,typ,x,z)
+ city=native_center(ps,roads,where);cx,cz=city['X'],city['Z'];k={q:y for q,y in roads.items() if walkable(reg,q[0],y,q[1])};connected=flood_road(k,(cx,cz))
  # Same requested anchor/azimuth for both generations. Snap only if no saved traversable street at exact anchor. Record displacement; not an identical XYZ unless displacement=0 both.
  views=custom or [('north-trades',-3,-52,-0.83,-.30,0.16,32,85),('civic-lane',0,7,-.91,.35,.17,42,87)]
  records=[]

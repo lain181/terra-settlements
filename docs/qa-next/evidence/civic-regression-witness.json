@@ -1,0 +1,390 @@
+{
+  "native-flat-civic": {
+    "jar": "civic-a45a724ecfa884e3b4a3a2c35b2b2db772b218fbd2dcb6ed6facb15b57898ea3.jar",
+    "sha256": "a45a724ecfa884e3b4a3a2c35b2b2db772b218fbd2dcb6ed6facb15b57898ea3",
+    "seed": 12345,
+    "type": "minecraft:flat",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "env": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    },
+    "samples": [
+      {
+        "x": -3032,
+        "z": 2200,
+        "begin": 15.075,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 24.383,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 132,
+        "pieces": 311,
+        "landmarks": {},
+        "piece_bounds": [
+          -3131,
+          -74,
+          2101,
+          -2933,
+          -11,
+          2299
+        ],
+        "full_bounds": [
+          -196,
+          131,
+          -184,
+          143
+        ],
+        "chunk_counts": {
+          "minecraft:full": 169
+        },
+        "block_entities": 721,
+        "cover_seconds": 9.34,
+        "located": [
+          -3040,
+          2192
+        ],
+        "end": 33.814
+      }
+    ],
+    "startup_seconds": 15.075,
+    "wall_seconds": 37.318,
+    "max_rss_KiB": 1116092,
+    "exitcode": 0,
+    "world_bytes": 9616891,
+    "initial_saved_bytes": 424
+  },
+  "native-normal-civic": {
+    "jar": "civic-a45a724ecfa884e3b4a3a2c35b2b2db772b218fbd2dcb6ed6facb15b57898ea3.jar",
+    "sha256": "a45a724ecfa884e3b4a3a2c35b2b2db772b218fbd2dcb6ed6facb15b57898ea3",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "env": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    },
+    "samples": [
+      {
+        "x": 13784,
+        "z": 21784,
+        "begin": 19.022,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 68.229,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 96,
+        "pieces": 254,
+        "landmarks": {},
+        "piece_bounds": [
+          13697,
+          49,
+          21685,
+          13883,
+          127,
+          21884
+        ],
+        "full_bounds": [
+          856,
+          1355,
+          867,
+          1367
+        ],
+        "chunk_counts": {
+          "minecraft:full": 156
+        },
+        "block_entities": 581,
+        "cover_seconds": 17.662000000000006,
+        "located": [
+          13776,
+          21776
+        ],
+        "end": 85.91
+      }
+    ],
+    "startup_seconds": 19.021,
+    "wall_seconds": 90.219,
+    "max_rss_KiB": 1007148,
+    "exitcode": 0,
+    "world_bytes": 10829262,
+    "initial_saved_bytes": 423
+  },
+  "native-flat-correct": {
+    "jar": "correct-6ee9181e04ac29f4cb796015da2368d5c1eb50235d5b410f5932eeb9d2a5e0e0.jar",
+    "sha256": "6ee9181e04ac29f4cb796015da2368d5c1eb50235d5b410f5932eeb9d2a5e0e0",
+    "seed": 12345,
+    "type": "minecraft:flat",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "env": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    },
+    "samples": [
+      {
+        "x": -3032,
+        "z": 2200,
+        "begin": 25.775,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 37.474,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 131,
+        "pieces": 298,
+        "landmarks": {
+          "v07_24_atelier_cathedral": 1,
+          "v07_24_atelier_exchange": 1,
+          "v07_24_atelier_palace": 1
+        },
+        "piece_bounds": [
+          -3138,
+          -74,
+          2108,
+          -2920,
+          23,
+          2298
+        ],
+        "full_bounds": [
+          -197,
+          131,
+          -183,
+          143
+        ],
+        "chunk_counts": {
+          "minecraft:full": 195
+        },
+        "block_entities": 816,
+        "cover_seconds": 10.011000000000003,
+        "located": [
+          -3040,
+          2192
+        ],
+        "end": 47.581
+      }
+    ],
+    "startup_seconds": 25.775,
+    "wall_seconds": 49.882,
+    "max_rss_KiB": 1205276,
+    "exitcode": 0,
+    "world_bytes": 9911804,
+    "initial_saved_bytes": 421
+  },
+  "native-normal-correct": {
+    "jar": "correct-6ee9181e04ac29f4cb796015da2368d5c1eb50235d5b410f5932eeb9d2a5e0e0.jar",
+    "sha256": "6ee9181e04ac29f4cb796015da2368d5c1eb50235d5b410f5932eeb9d2a5e0e0",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "env": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    },
+    "samples": [
+      {
+        "x": 13784,
+        "z": 21784,
+        "begin": 34.676,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 115.693,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 125,
+        "pieces": 288,
+        "landmarks": {
+          "v07_24_atelier_cathedral": 1
+        },
+        "piece_bounds": [
+          13692,
+          49,
+          21674,
+          13875,
+          148,
+          21900
+        ],
+        "full_bounds": [
+          855,
+          1354,
+          867,
+          1368
+        ],
+        "chunk_counts": {
+          "minecraft:full": 195
+        },
+        "block_entities": 748,
+        "cover_seconds": 17.198999999999998,
+        "located": [
+          13776,
+          21776
+        ],
+        "end": 132.916
+      }
+    ],
+    "startup_seconds": 34.676,
+    "wall_seconds": 136.915,
+    "max_rss_KiB": 1380228,
+    "exitcode": 0,
+    "world_bytes": 11689418,
+    "initial_saved_bytes": 422
+  },
+  "alpha18-candidate-native": {
+    "jar": "terra-settlements.jar",
+    "sha256": "9596040e00dc47e3811f8bd99b9aa2db6336acebfd69d6e9caf4a9afb07a1a4b",
+    "seed": 12345,
+    "type": "terra_alpina:alpine",
+    "companion_jars": {
+      "Terra-Alpina-Alpha18-Fabric-26.3.jar": "2c899288f528ba122f8354c3eb1723f049627341f4b8d70396f1c0b0ed17acf1"
+    },
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "env": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    },
+    "samples": [],
+    "wall_seconds": 290.927,
+    "max_rss_KiB": 824832
+  },
+  "flat-correct-actual-interactions": [
+    {
+      "id": "v07_24_atelier_cathedral",
+      "at": [
+        -3010,
+        -61,
+        2173
+      ],
+      "entered_middle": true,
+      "crossable_door_tiles": 0,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 3,
+          "total": 3,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 3,
+          "total": 3,
+          "unreached_examples": []
+        }
+      }
+    },
+    {
+      "id": "v07_24_atelier_exchange",
+      "at": [
+        -2995,
+        -61,
+        2214
+      ],
+      "entered_middle": true,
+      "crossable_door_tiles": 0,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 62,
+          "total": 62,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 39,
+          "total": 39,
+          "unreached_examples": []
+        }
+      }
+    },
+    {
+      "id": "v07_24_atelier_palace",
+      "at": [
+        -3076,
+        -61,
+        2193
+      ],
+      "entered_middle": true,
+      "crossable_door_tiles": 0,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 11,
+          "total": 11,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 63,
+          "total": 63,
+          "unreached_examples": []
+        }
+      }
+    }
+  ],
+  "normal-correct-actual-interactions": [
+    {
+      "id": "v07_24_atelier_cathedral",
+      "at": [
+        13850,
+        64,
+        21802
+      ],
+      "entered_middle": true,
+      "crossable_door_tiles": 0,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 3,
+          "total": 3,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 3,
+          "total": 3,
+          "unreached_examples": []
+        }
+      }
+    }
+  ],
+  "scope": "Headless generated worlds, old and new SHA not interchangeable; natural flat != normal terrain; Alpha18 samples empty means NO compatibility pass."
+}

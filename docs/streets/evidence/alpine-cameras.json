@@ -1,0 +1,77 @@
+[
+  {
+    "name": "climbing-lane",
+    "requested_eye": [
+      -2973,
+      6531
+    ],
+    "eye": [
+      -2972.5,
+      99.62,
+      6531.5
+    ],
+    "target": [
+      -2973,
+      103.0,
+      6548
+    ],
+    "chunk_column_status": {
+      "minecraft:full": 1995
+    },
+    "far": 47,
+    "fov": 76,
+    "visible_input_cells": 27719,
+    "drawn_faces": 12745,
+    "elapsed": 4.31
+  },
+  {
+    "name": "hall-step-repair",
+    "requested_eye": [
+      -2994,
+      6510
+    ],
+    "eye": [
+      -2993.5,
+      96.62,
+      6510.5
+    ],
+    "target": [
+      -2997.4,
+      94.0,
+      6506.2
+    ],
+    "chunk_column_status": {
+      "minecraft:full": 854
+    },
+    "far": 30,
+    "fov": 74,
+    "visible_input_cells": 6971,
+    "drawn_faces": 8817,
+    "elapsed": 2.57
+  },
+  {
+    "name": "weavers-threshold",
+    "requested_eye": [
+      -2967,
+      6508
+    ],
+    "eye": [
+      -2966.5,
+      97.62,
+      6508.5
+    ],
+    "target": [
+      -2974.5,
+      97.0,
+      6507.4
+    ],
+    "chunk_column_status": {
+      "minecraft:full": 1061
+    },
+    "far": 33,
+    "fov": 77,
+    "visible_input_cells": 7468,
+    "drawn_faces": 7585,
+    "elapsed": 2.41
+  }
+]

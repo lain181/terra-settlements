@@ -1,0 +1,152 @@
+{
+  "bell_chapel": {
+    "upstream_cut_source_floor": 67,
+    "source_xyz_bounds_incl_turf": [
+      1566,
+      67,
+      1230,
+      1590,
+      106,
+      1244
+    ],
+    "source_nonair_in_union_incl_turf": 2152,
+    "unique_nonair_materials_incl_turf": 69,
+    "windows_by_source_y": {
+      "2": 12,
+      "3": 14,
+      "4": 14,
+      "5": 2,
+      "6": 2,
+      "7": 6,
+      "8": 2,
+      "9": 3,
+      "10": 5,
+      "11": 7,
+      "12": 3,
+      "13": 1,
+      "15": 5,
+      "16": 7,
+      "17": 5
+    },
+    "door_lower_halves": [
+      [
+        1567,
+        68,
+        1237
+      ]
+    ],
+    "work_blocks": {
+      "lectern": 1,
+      "bell": 6
+    },
+    "this_compound": "v07_24_atelier_abbey",
+    "licensed_cut_positions": 1931,
+    "compound_retained_cut_positions": 1931,
+    "compound_retained_exact_rotated_cut_states": 1907,
+    "prior_cut_source_data": "v17_fantasy_bell_chapel"
+  },
+  "cloth_exchange": {
+    "upstream_cut_source_floor": 66,
+    "source_xyz_bounds_incl_turf": [
+      1536,
+      66,
+      1311,
+      1558,
+      90,
+      1341
+    ],
+    "source_nonair_in_union_incl_turf": 4392,
+    "unique_nonair_materials_incl_turf": 116,
+    "windows_by_source_y": {
+      "2": 11,
+      "3": 11,
+      "6": 8,
+      "8": 5,
+      "9": 7,
+      "10": 6,
+      "11": 3,
+      "12": 2,
+      "13": 3,
+      "14": 3
+    },
+    "door_lower_halves": [
+      [
+        1541,
+        67,
+        1326
+      ],
+      [
+        1545,
+        67,
+        1322
+      ],
+      [
+        1546,
+        67,
+        1313
+      ],
+      [
+        1546,
+        67,
+        1335
+      ],
+      [
+        1546,
+        71,
+        1335
+      ],
+      [
+        1546,
+        73,
+        1314
+      ],
+      [
+        1546,
+        73,
+        1320
+      ],
+      [
+        1548,
+        71,
+        1330
+      ],
+      [
+        1549,
+        67,
+        1318
+      ],
+      [
+        1549,
+        67,
+        1330
+      ],
+      [
+        1549,
+        71,
+        1330
+      ],
+      [
+        1550,
+        73,
+        1318
+      ],
+      [
+        1551,
+        67,
+        1335
+      ]
+    ],
+    "work_blocks": {
+      "lectern": 2,
+      "loom": 7,
+      "barrel": 10,
+      "cartography_table": 1,
+      "cauldron": 1
+    },
+    "this_compound": "v07_24_atelier_fondaco",
+    "licensed_cut_positions": 3724,
+    "compound_retained_cut_positions": 3724,
+    "compound_retained_exact_rotated_cut_states": 3718,
+    "prior_cut_source_data": "v17_fantasy_cloth_exchange"
+  }
+}

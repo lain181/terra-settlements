@@ -1,0 +1,245 @@
+{
+  "map": "port",
+  "query_world_bounds_xz": [
+    -390,
+    -150,
+    -245,
+    -16
+  ],
+  "source_y_range": [
+    58,
+    120
+  ],
+  "groups": [
+    {
+      "bed_heads": 2,
+      "bbox_beds_xyz": [
+        [
+          -288,
+          64,
+          -21
+        ],
+        [
+          -288,
+          66,
+          -19
+        ]
+      ],
+      "doors_near_6": 2,
+      "jobs_near_6": {
+        "furnace": 1,
+        "crafting_table": 1,
+        "smoker": 1,
+        "grindstone": 1
+      }
+    },
+    {
+      "bed_heads": 2,
+      "bbox_beds_xyz": [
+        [
+          -352,
+          70,
+          -26
+        ],
+        [
+          -352,
+          72,
+          -26
+        ]
+      ],
+      "doors_near_6": 3,
+      "jobs_near_6": {
+        "crafting_table": 3,
+        "smoker": 6,
+        "loom": 2,
+        "cartography_table": 1
+      }
+    },
+    {
+      "bed_heads": 4,
+      "bbox_beds_xyz": [
+        [
+          -347,
+          68,
+          -35
+        ],
+        [
+          -342,
+          71,
+          -29
+        ]
+      ],
+      "doors_near_6": 3,
+      "jobs_near_6": {
+        "crafting_table": 2,
+        "smoker": 7,
+        "loom": 4,
+        "cartography_table": 2,
+        "smithing_table": 1
+      }
+    },
+    {
+      "bed_heads": 8,
+      "bbox_beds_xyz": [
+        [
+          -371,
+          62,
+          -26
+        ],
+        [
+          -364,
+          74,
+          -17
+        ]
+      ],
+      "doors_near_6": 14,
+      "jobs_near_6": {
+        "furnace": 3,
+        "crafting_table": 5,
+        "smoker": 4,
+        "loom": 2,
+        "cartography_table": 2,
+        "lectern": 6
+      }
+    },
+    {
+      "bed_heads": 3,
+      "bbox_beds_xyz": [
+        [
+          -327,
+          64,
+          -41
+        ],
+        [
+          -321,
+          65,
+          -41
+        ]
+      ],
+      "doors_near_6": 1,
+      "jobs_near_6": {
+        "crafting_table": 3,
+        "smoker": 1,
+        "grindstone": 1,
+        "brewing_stand": 2
+      }
+    },
+    {
+      "bed_heads": 2,
+      "bbox_beds_xyz": [
+        [
+          -354,
+          69,
+          -33
+        ],
+        [
+          -354,
+          71,
+          -33
+        ]
+      ],
+      "doors_near_6": 3,
+      "jobs_near_6": {
+        "crafting_table": 2,
+        "smoker": 4,
+        "loom": 2,
+        "cartography_table": 2,
+        "grindstone": 1,
+        "smithing_table": 1
+      }
+    },
+    {
+      "bed_heads": 1,
+      "bbox_beds_xyz": [
+        [
+          -335,
+          67,
+          -90
+        ],
+        [
+          -335,
+          67,
+          -90
+        ]
+      ],
+      "doors_near_6": 1,
+      "jobs_near_6": {
+        "crafting_table": 1,
+        "smoker": 2,
+        "composter": 1,
+        "loom": 1,
+        "cartography_table": 1
+      }
+    },
+    {
+      "bed_heads": 1,
+      "bbox_beds_xyz": [
+        [
+          -321,
+          64,
+          -95
+        ],
+        [
+          -321,
+          64,
+          -95
+        ]
+      ],
+      "doors_near_6": 1,
+      "jobs_near_6": {
+        "crafting_table": 7,
+        "smoker": 2,
+        "composter": 5,
+        "loom": 1,
+        "cartography_table": 1,
+        "grindstone": 1
+      }
+    },
+    {
+      "bed_heads": 1,
+      "bbox_beds_xyz": [
+        [
+          -297,
+          64,
+          -111
+        ],
+        [
+          -297,
+          64,
+          -111
+        ]
+      ],
+      "doors_near_6": 1,
+      "jobs_near_6": {
+        "crafting_table": 1,
+        "blast_furnace": 2,
+        "composter": 1,
+        "cartography_table": 1
+      }
+    },
+    {
+      "bed_heads": 1,
+      "bbox_beds_xyz": [
+        [
+          -309,
+          64,
+          -105
+        ],
+        [
+          -309,
+          64,
+          -105
+        ]
+      ],
+      "doors_near_6": 1,
+      "jobs_near_6": {
+        "crafting_table": 1,
+        "smoker": 2,
+        "composter": 1,
+        "loom": 1,
+        "cartography_table": 1,
+        "grindstone": 1
+      }
+    }
+  ]
+}

@@ -21,3 +21,15 @@ jigsaw final states; no author-placed entities, external functions, loot, or
 arbitrary block entity NBT. Original building geometry, grounds and porches not
 remodeled. This notice applies to these six assets, not all third-party content
 in the wider Trek project.
+
+Additional Terra Settlements castle adaptation: villager_fortress, by hotsuop
+(with Hugger credited for Trek development), from Trek 26.3 B0.6.2.1 / LvAOPa1r:
+data/trek/structure/overworld/rare/villager_fortress.nbt.
+Official: https://modrinth.com/datapack/trek/version/LvAOPa1r
+Individual work credit: https://schemkit.com/gallery/trek-villager-fortress
+This adaptation faces an existing town road, omits entity data, inventories
+and configured loot, and replaces TNT, lava and infested masonry with inert
+blocks. A small, explicitly recorded strip of grass/path at the main gate is
+refinished to meet the procedural road; the original architecture is retained.
+The individual source and generated asset hashes and exact
+substitutions are documented in tools/forts/trek-keep-manifest.json.

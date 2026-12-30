@@ -1,0 +1,690 @@
+{
+  "ordinary": {
+    "jar": "Terra-Settlements-0.25.0-Fabric-26.3.jar",
+    "sha256": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "samples": [
+      {
+        "x": 13784,
+        "z": 21784,
+        "begin": 13.865,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 59.57,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 90,
+        "pieces": 281,
+        "landmarks": {
+          "v07_24_atelier_cathedral": 1
+        },
+        "piece_bounds": [
+          13687,
+          49,
+          21678,
+          13887,
+          149,
+          21896
+        ],
+        "full_bounds": [
+          855,
+          1354,
+          867,
+          1368
+        ],
+        "chunk_counts": {
+          "minecraft:full": 195
+        },
+        "block_entities": 531,
+        "cover_seconds": 15.610999999999997,
+        "located": [
+          13776,
+          21776
+        ],
+        "end": 75.208
+      },
+      {
+        "x": -2968,
+        "z": 6520,
+        "begin": 75.238,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 103.202,
+        "structures": [
+          "terra_settlements:market_town"
+        ],
+        "type": "terra_settlements:market_town",
+        "homes": 12,
+        "pieces": 91,
+        "landmarks": {},
+        "piece_bounds": [
+          -3030,
+          78,
+          6460,
+          -2895,
+          154,
+          6561
+        ],
+        "full_bounds": [
+          -190,
+          403,
+          -181,
+          410
+        ],
+        "chunk_counts": {
+          "minecraft:full": 80
+        },
+        "block_entities": 155,
+        "cover_seconds": 5.5190000000000055,
+        "located": [
+          -2976,
+          6512
+        ],
+        "end": 108.783
+      }
+    ],
+    "startup_seconds": 13.864,
+    "wall_seconds": 111.658,
+    "max_rss_KiB": 1266308,
+    "exitcode": 0,
+    "world_bytes": 18255373,
+    "initial_saved_bytes": 422,
+    "actual_world_generator": "minecraft:noise",
+    "actual_world_seed": 12345,
+    "actual_biome_source": {
+      "preset": "minecraft:overworld",
+      "type": "minecraft:multi_noise"
+    },
+    "runtime": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    }
+  },
+  "coast-and-forest": {
+    "jar": "3b0a1ac7-0.25.0.jar",
+    "sha256": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "samples": [
+      {
+        "x": 8552,
+        "z": 9064,
+        "begin": 19.903,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 39.941,
+        "structures": [
+          "terra_settlements:market_town"
+        ],
+        "type": "terra_settlements:market_town",
+        "homes": 12,
+        "pieces": 81,
+        "landmarks": {},
+        "piece_bounds": [
+          8493,
+          49,
+          8997,
+          8619,
+          120,
+          9119
+        ],
+        "full_bounds": [
+          528,
+          560,
+          540,
+          571
+        ],
+        "chunk_counts": {
+          "minecraft:full": 156
+        },
+        "block_entities": 188,
+        "cover_seconds": 17.855999999999995,
+        "located": [
+          8544,
+          9056
+        ],
+        "end": 57.834
+      },
+      {
+        "x": 32472,
+        "z": -19352,
+        "begin": 57.882,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 93.1,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 38,
+        "pieces": 153,
+        "landmarks": {},
+        "piece_bounds": [
+          32403,
+          52,
+          -19450,
+          32571,
+          125,
+          -19285
+        ],
+        "full_bounds": [
+          2023,
+          -1218,
+          2037,
+          -1204
+        ],
+        "chunk_counts": {
+          "minecraft:full": 225
+        },
+        "block_entities": 488,
+        "cover_seconds": 14.979,
+        "located": [
+          32464,
+          -19360
+        ],
+        "end": 108.239
+      }
+    ],
+    "startup_seconds": 19.903,
+    "wall_seconds": 110.678,
+    "max_rss_KiB": 1117708,
+    "exitcode": 0,
+    "world_bytes": 20426131,
+    "initial_saved_bytes": 423,
+    "actual_world_generator": "minecraft:noise",
+    "actual_world_seed": 12345,
+    "actual_biome_source": {
+      "preset": "minecraft:overworld",
+      "type": "minecraft:multi_noise"
+    },
+    "runtime": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    }
+  },
+  "flat": {
+    "jar": "3b0a1ac7-0.25.0.jar",
+    "sha256": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+    "seed": 12345,
+    "type": "minecraft:flat",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "samples": [
+      {
+        "x": -3032,
+        "z": 2200,
+        "begin": 16.282,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 23.086,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 187,
+        "pieces": 628,
+        "landmarks": {
+          "v07_24_atelier_cathedral": 1,
+          "v07_24_atelier_palace": 1,
+          "v07_24_atelier_court": 1,
+          "v07_24_atelier_exchange": 1
+        },
+        "piece_bounds": [
+          -3164,
+          -74,
+          2068,
+          -2900,
+          23,
+          2332
+        ],
+        "full_bounds": [
+          -198,
+          129,
+          -182,
+          145
+        ],
+        "chunk_counts": {
+          "minecraft:full": 289
+        },
+        "block_entities": 1106,
+        "cover_seconds": 13.502000000000002,
+        "located": [
+          -3040,
+          2192
+        ],
+        "end": 36.62
+      },
+      {
+        "x": -936,
+        "z": 728,
+        "begin": 36.654,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 43.836,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 45,
+        "pieces": 195,
+        "landmarks": {},
+        "piece_bounds": [
+          -1034,
+          -74,
+          649,
+          -838,
+          -11,
+          826
+        ],
+        "full_bounds": [
+          -65,
+          40,
+          -53,
+          51
+        ],
+        "chunk_counts": {
+          "minecraft:full": 156
+        },
+        "block_entities": 391,
+        "cover_seconds": 3.478999999999999,
+        "located": [
+          -944,
+          720
+        ],
+        "end": 47.339
+      }
+    ],
+    "startup_seconds": 16.281,
+    "wall_seconds": 50.536,
+    "max_rss_KiB": 1016340,
+    "exitcode": 0,
+    "world_bytes": 18103800,
+    "initial_saved_bytes": 421,
+    "actual_world_generator": "minecraft:flat",
+    "actual_world_seed": 12345,
+    "actual_biome_source": {},
+    "runtime": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    }
+  },
+  "alpina": {
+    "jar": "3b0a1ac7-0.25.0.jar",
+    "sha256": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+    "seed": 12345,
+    "type": "terra_alpina:alpine",
+    "companion_jars": {
+      "Terra-Alpina-Alpha18-Fabric-26.3.jar": "2c899288f528ba122f8354c3eb1723f049627341f4b8d70396f1c0b0ed17acf1"
+    },
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": true,
+    "samples": [
+      {
+        "x": 2792,
+        "z": 1864,
+        "begin": 13.775,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 258.691,
+        "structures": [
+          "terra_settlements:village"
+        ],
+        "type": "terra_settlements:village",
+        "homes": 5,
+        "pieces": 52,
+        "landmarks": {},
+        "piece_bounds": [
+          2755,
+          129,
+          1806,
+          2822,
+          206,
+          1915
+        ],
+        "full_bounds": [
+          172,
+          112,
+          176,
+          119
+        ],
+        "chunk_counts": {
+          "minecraft:full": 40
+        },
+        "block_entities": 89,
+        "cover_seconds": 3.451999999999998,
+        "located": [
+          2784,
+          1856
+        ],
+        "end": 262.203
+      }
+    ],
+    "startup_seconds": 13.774,
+    "wall_seconds": 264.093,
+    "max_rss_KiB": 1046956,
+    "exitcode": 0,
+    "world_bytes": 5550257,
+    "initial_saved_bytes": 1930,
+    "actual_world_generator": "terra_alpina:alpine",
+    "actual_world_seed": 12345,
+    "actual_biome_source": {
+      "generation": 28,
+      "forest": "minecraft:forest",
+      "lake_bands": {
+        "deep": "terra_alpina:lake_deep",
+        "shallows": "terra_alpina:lake_shallows",
+        "basin": "terra_alpina:lake_basin",
+        "open": "terra_alpina:lake_open",
+        "shelf": "terra_alpina:lake_shelf"
+      },
+      "regions": {
+        "surface": {
+          "flowers": "minecraft:flower_forest",
+          "windswept": "minecraft:windswept_forest",
+          "old_growth": "minecraft:old_growth_pine_taiga",
+          "snowfield": "minecraft:snowy_slopes",
+          "variety": {
+            "cherry": "minecraft:cherry_grove",
+            "scree": "minecraft:windswept_gravelly_hills",
+            "mature_birch": "minecraft:old_growth_birch_forest"
+          },
+          "birch": "minecraft:birch_forest"
+        },
+        "underground": {
+          "sunken_dunes": "terra_alpina:sunken_dunes",
+          "amethyst_faults": "terra_alpina:amethyst_faults",
+          "moss_terraces": "terra_alpina:moss_terraces",
+          "variety": {
+            "fungal": "terra_alpina:glowing_fungal_grottos",
+            "basalt": "terra_alpina:basalt_reaches",
+            "ice": "terra_alpina:frost_vaults"
+          },
+          "deep_dark": "minecraft:deep_dark",
+          "magma_calderas": "terra_alpina:magma_calderas",
+          "underground_lakes": "terra_alpina:underground_lakes"
+        }
+      },
+      "taiga": "minecraft:taiga",
+      "cache_regions": 128,
+      "summit": "minecraft:jagged_peaks",
+      "rock": "minecraft:stony_peaks",
+      "grove": "minecraft:grove",
+      "plains": "minecraft:plains",
+      "scottish_highlands": "terra_alpina:scottish_highlands",
+      "lake": "minecraft:river",
+      "meadow": "minecraft:meadow",
+      "landscape_biomes": {
+        "deep_sea": "minecraft:deep_cold_ocean",
+        "rocky_shore": "minecraft:stony_shore",
+        "river": "minecraft:river",
+        "volcanic": "terra_alpina:volcanic_uplands",
+        "sea": "minecraft:cold_ocean"
+      }
+    },
+    "runtime": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    }
+  },
+  "copy-0.24": {
+    "jar": "3b0a1ac7-0.25.0.jar",
+    "sha256": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": true,
+    "samples": [
+      {
+        "x": 13784,
+        "z": 21784,
+        "begin": 14.656,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 18.067,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 103,
+        "pieces": 265,
+        "landmarks": {},
+        "piece_bounds": [
+          13698,
+          49,
+          21684,
+          13883,
+          127,
+          21881
+        ],
+        "full_bounds": [
+          856,
+          1355,
+          867,
+          1367
+        ],
+        "chunk_counts": {
+          "minecraft:full": 156
+        },
+        "block_entities": 628,
+        "cover_seconds": 5.364000000000001,
+        "located": [
+          13776,
+          21776
+        ],
+        "end": 23.459
+      }
+    ],
+    "startup_seconds": 14.655,
+    "wall_seconds": 24.232,
+    "max_rss_KiB": 794964,
+    "exitcode": 0,
+    "world_bytes": 11173323,
+    "initial_saved_bytes": 10857930,
+    "actual_world_generator": "minecraft:noise",
+    "actual_world_seed": 12345,
+    "actual_biome_source": {
+      "preset": "minecraft:overworld",
+      "type": "minecraft:multi_noise"
+    },
+    "runtime": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    }
+  },
+  "reverse-order": {
+    "jar": "3b0a1ac7-0.25.0.jar",
+    "sha256": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": true,
+    "prior_world_copy": false,
+    "samples": [
+      {
+        "x": 13784,
+        "z": 21784,
+        "begin": 20.445,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 66.36,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 90,
+        "pieces": 281,
+        "landmarks": {
+          "v07_24_atelier_cathedral": 1
+        },
+        "piece_bounds": [
+          13687,
+          49,
+          21678,
+          13887,
+          149,
+          21896
+        ],
+        "full_bounds": [
+          855,
+          1354,
+          867,
+          1368
+        ],
+        "chunk_counts": {
+          "minecraft:full": 195
+        },
+        "block_entities": 531,
+        "cover_seconds": 14.415999999999997,
+        "located": [
+          13776,
+          21776
+        ],
+        "end": 80.79
+      }
+    ],
+    "startup_seconds": 20.444,
+    "wall_seconds": 82.862,
+    "max_rss_KiB": 1032584,
+    "exitcode": 0,
+    "world_bytes": 11619782,
+    "initial_saved_bytes": 420,
+    "actual_world_generator": "minecraft:noise",
+    "actual_world_seed": 12345,
+    "actual_biome_source": {
+      "preset": "minecraft:overworld",
+      "type": "minecraft:multi_noise"
+    },
+    "runtime": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    }
+  },
+  "four-place-demo": {
+    "jar": "3b0a1ac7-0.25.0.jar",
+    "sha256": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": true,
+    "samples": [
+      {
+        "x": 13784,
+        "z": 21784,
+        "begin": 11.03,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 56.868,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 90,
+        "pieces": 281,
+        "landmarks": {
+          "v07_24_atelier_cathedral": 1
+        },
+        "piece_bounds": [
+          13687,
+          49,
+          21678,
+          13887,
+          149,
+          21896
+        ],
+        "full_bounds": [
+          854,
+          1353,
+          868,
+          1369
+        ],
+        "chunk_counts": {
+          "minecraft:full": 255
+        },
+        "block_entities": 583,
+        "cover_seconds": 14.594000000000001,
+        "located": [
+          13776,
+          21776
+        ],
+        "end": 71.508
+      },
+      {
+        "x": -2968,
+        "z": 6520,
+        "begin": 71.559,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 90.631,
+        "structures": [
+          "terra_settlements:market_town"
+        ],
+        "type": "terra_settlements:market_town",
+        "homes": 12,
+        "pieces": 91,
+        "landmarks": {},
+        "piece_bounds": [
+          -3030,
+          78,
+          6460,
+          -2895,
+          154,
+          6561
+        ],
+        "full_bounds": [
+          -191,
+          402,
+          -180,
+          411
+        ],
+        "chunk_counts": {
+          "minecraft:full": 120
+        },
+        "block_entities": 204,
+        "cover_seconds": 11.671000000000006,
+        "located": [
+          -2976,
+          6512
+        ],
+        "end": 102.34
+      }
+    ],
+    "startup_seconds": 11.029,
+    "wall_seconds": 104.122,
+    "max_rss_KiB": 1516372,
+    "exitcode": 0,
+    "world_bytes": 38501867,
+    "initial_saved_bytes": 20425973,
+    "actual_world_generator": "minecraft:noise",
+    "actual_world_seed": 12345,
+    "actual_biome_source": {
+      "preset": "minecraft:overworld",
+      "type": "minecraft:multi_noise"
+    },
+    "runtime": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    }
+  }
+}

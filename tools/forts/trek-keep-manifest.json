@@ -1,0 +1,43 @@
+{
+  "source": "https://modrinth.com/datapack/trek/version/LvAOPa1r",
+  "licensed_individual_attribution": "https://schemkit.com/gallery/trek-villager-fortress",
+  "sha512": "b26d81168e2d2dcee46bf7662a37515732e3c09be74a0dfcc87ea3c7e3690d56ae3221081019453e83ceb9599f9878d53b0956da72fbe61b798b75f304adfa16",
+  "entry": "data/trek/structure/overworld/rare/villager_fortress.nbt",
+  "source_sha256": "45889a056fb370d612e202e6b9e1d678159486576b8cb54713e6f983ee874a83",
+  "source_size_xyz": [
+    25,
+    43,
+    30
+  ],
+  "bbox_occupied_xyz": [
+    25,
+    41,
+    30
+  ],
+  "origin_xyz": [
+    0,
+    0,
+    15
+  ],
+  "rotation": "CW90: local = (15−sourceZ,sourceY,sourceX)",
+  "floor_mask_column_count": 702,
+  "occupied": 4661,
+  "changes": {
+    "threshold: grass_block → andesite": 2,
+    "threshold: grass_block → coarse_dirt": 6,
+    "threshold: grass_block → gravel": 4,
+    "infested_cobblestone → cobblestone": 22,
+    "infested_chiseled_stone_bricks → chiseled_stone_bricks": 20,
+    "tnt → packed_mud": 6,
+    "threshold: dirt_path → gravel": 5,
+    "threshold: dirt_path → andesite": 2,
+    "threshold: dirt_path → coarse_dirt": 1,
+    "lava → waxed_weathered_copper": 4,
+    "jigsaw → spruce_planks": 3,
+    "jigsaw → grass_block": 1,
+    "jigsaw → stone": 5,
+    "jigsaw → stripped_spruce_wood": 3
+  },
+  "discarded_all_entity_and_block_entity_payloads": true,
+  "output_sha256": "2694b9c48ec5864a01589cbe8b324366fbd7823abdc4168fd6d082ecfcc51ff3"
+}

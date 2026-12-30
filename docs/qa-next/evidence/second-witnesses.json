@@ -1,0 +1,1055 @@
+{
+  "native-flat-forum": {
+    "jar": "forum-219c2061b893380180ea7c8533f9c45d7fb5eccb08771b1a28ed0bbea1494831.jar",
+    "sha256": "219c2061b893380180ea7c8533f9c45d7fb5eccb08771b1a28ed0bbea1494831",
+    "seed": 12345,
+    "type": "minecraft:flat",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "env": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    },
+    "samples": [
+      {
+        "x": -3032,
+        "z": 2200,
+        "begin": 22.24,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 59.063,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 187,
+        "pieces": 596,
+        "landmarks": {
+          "v07_24_atelier_cathedral": 1,
+          "v07_24_atelier_palace": 1,
+          "v07_24_atelier_court": 1,
+          "v07_24_atelier_exchange": 1
+        },
+        "piece_bounds": [
+          -3164,
+          -74,
+          2068,
+          -2900,
+          23,
+          2332
+        ],
+        "full_bounds": [
+          -198,
+          129,
+          -182,
+          145
+        ],
+        "chunk_counts": {
+          "minecraft:full": 289
+        },
+        "block_entities": 1106,
+        "cover_seconds": 21.01599999999999,
+        "located": [
+          -3040,
+          2192
+        ],
+        "end": 80.109
+      }
+    ],
+    "startup_seconds": 22.24,
+    "wall_seconds": 87.085,
+    "max_rss_KiB": 1189996,
+    "exitcode": 0,
+    "world_bytes": 11369971,
+    "initial_saved_bytes": 424
+  },
+  "native-normal-forum": {
+    "jar": "forum-219c2061b893380180ea7c8533f9c45d7fb5eccb08771b1a28ed0bbea1494831.jar",
+    "sha256": "219c2061b893380180ea7c8533f9c45d7fb5eccb08771b1a28ed0bbea1494831",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "env": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    },
+    "samples": [
+      {
+        "x": 13784,
+        "z": 21784,
+        "begin": 58.056,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 123.476,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 104,
+        "pieces": 257,
+        "landmarks": {
+          "v07_24_atelier_cathedral": 1
+        },
+        "piece_bounds": [
+          13690,
+          49,
+          21678,
+          13879,
+          148,
+          21896
+        ],
+        "full_bounds": [
+          855,
+          1354,
+          867,
+          1368
+        ],
+        "chunk_counts": {
+          "minecraft:full": 195
+        },
+        "block_entities": 615,
+        "cover_seconds": 21.610000000000014,
+        "located": [
+          13776,
+          21776
+        ],
+        "end": 145.097
+      }
+    ],
+    "startup_seconds": 58.055,
+    "wall_seconds": 152.764,
+    "max_rss_KiB": 1215060,
+    "exitcode": 0,
+    "world_bytes": 11660753,
+    "initial_saved_bytes": 422
+  },
+  "native-coast-forum": {
+    "jar": "forum-219c2061b893380180ea7c8533f9c45d7fb5eccb08771b1a28ed0bbea1494831.jar",
+    "sha256": "219c2061b893380180ea7c8533f9c45d7fb5eccb08771b1a28ed0bbea1494831",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "env": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    },
+    "samples": [
+      {
+        "x": -6824,
+        "z": -6264,
+        "begin": 15.398,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 30.715,
+        "structures": [
+          "terra_settlements:market_town"
+        ],
+        "type": "terra_settlements:market_town",
+        "homes": 8,
+        "pieces": 51,
+        "landmarks": {},
+        "piece_bounds": [
+          -6843,
+          49,
+          -6297,
+          -6755,
+          117,
+          -6200
+        ],
+        "full_bounds": [
+          -430,
+          -396,
+          -421,
+          -386
+        ],
+        "chunk_counts": {
+          "minecraft:full": 110
+        },
+        "block_entities": 134,
+        "cover_seconds": 8.689000000000004,
+        "located": [
+          -6832,
+          -6272
+        ],
+        "end": 39.488
+      }
+    ],
+    "startup_seconds": 15.397,
+    "wall_seconds": 45.924,
+    "max_rss_KiB": 992712,
+    "exitcode": 0,
+    "world_bytes": 9182610,
+    "initial_saved_bytes": 424
+  },
+  "native-all-three-houses": {
+    "jar": "forum-219c2061b893380180ea7c8533f9c45d7fb5eccb08771b1a28ed0bbea1494831.jar",
+    "sha256": "219c2061b893380180ea7c8533f9c45d7fb5eccb08771b1a28ed0bbea1494831",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "companion_jars": {},
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "env": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    },
+    "samples": [
+      {
+        "x": 8552,
+        "z": 9064,
+        "begin": 18.684,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 35.967,
+        "structures": [
+          "terra_settlements:market_town"
+        ],
+        "type": "terra_settlements:market_town",
+        "homes": 12,
+        "pieces": 72,
+        "landmarks": {},
+        "piece_bounds": [
+          8499,
+          49,
+          8997,
+          8619,
+          120,
+          9113
+        ],
+        "full_bounds": [
+          529,
+          560,
+          540,
+          571
+        ],
+        "chunk_counts": {
+          "minecraft:full": 144
+        },
+        "block_entities": 187,
+        "cover_seconds": 18.056000000000004,
+        "located": [
+          8544,
+          9056
+        ],
+        "end": 54.052
+      }
+    ],
+    "startup_seconds": 18.684,
+    "wall_seconds": 56.586,
+    "max_rss_KiB": 894584,
+    "exitcode": 0,
+    "world_bytes": 10034568,
+    "initial_saved_bytes": 424
+  },
+  "alpha18-correct-long": {
+    "jar": "correct-6ee9181e04ac29f4cb796015da2368d5c1eb50235d5b410f5932eeb9d2a5e0e0.jar",
+    "sha256": "6ee9181e04ac29f4cb796015da2368d5c1eb50235d5b410f5932eeb9d2a5e0e0",
+    "seed": 12345,
+    "type": "terra_alpina:alpine",
+    "companion_jars": {
+      "Terra-Alpina-Alpha18-Fabric-26.3.jar": "2c899288f528ba122f8354c3eb1723f049627341f4b8d70396f1c0b0ed17acf1"
+    },
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "env": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    },
+    "samples": [
+      {
+        "x": 2792,
+        "z": 1864,
+        "begin": 352.369,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 372.602,
+        "structures": [
+          "terra_settlements:village"
+        ],
+        "type": "terra_settlements:village",
+        "homes": 5,
+        "pieces": 47,
+        "landmarks": {},
+        "piece_bounds": [
+          2755,
+          129,
+          1806,
+          2819,
+          206,
+          1914
+        ],
+        "full_bounds": [
+          172,
+          112,
+          176,
+          119
+        ],
+        "chunk_counts": {
+          "minecraft:full": 40
+        },
+        "block_entities": 89,
+        "cover_seconds": 5.281000000000006,
+        "located": [
+          2784,
+          1856
+        ],
+        "end": 377.909
+      }
+    ],
+    "startup_seconds": 352.369,
+    "wall_seconds": 381.503,
+    "max_rss_KiB": 1180748,
+    "exitcode": 0,
+    "world_bytes": 7762108,
+    "initial_saved_bytes": 683
+  },
+  "coast-forum-housing-collision": {
+    "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60\u00d71.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it.",
+    "unknown_states": [],
+    "lots": [
+      {
+        "id": "v25_rombik_dyers_lodging",
+        "at": [
+          -6831,
+          65,
+          -6228
+        ],
+        "rot": 0,
+        "res": true,
+        "role": 26,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          -1.0,
+          7.0
+        ],
+        "crossable_door_tiles": 9,
+        "interactions": {
+          "bed": {
+            "reached": 3,
+            "total": 3,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 3,
+            "total": 5,
+            "unreached_examples": [
+              [
+                -6827,
+                66,
+                -6217,
+                "smoker"
+              ],
+              [
+                -6826,
+                66,
+                -6217,
+                "loom"
+              ]
+            ]
+          },
+          "interest": {
+            "reached": 8,
+            "total": 10,
+            "unreached_examples": [
+              [
+                -6837,
+                70,
+                -6222,
+                "bookshelf"
+              ],
+              [
+                -6829,
+                73,
+                -6217,
+                "bookshelf"
+              ]
+            ]
+          }
+        },
+        "route_nodes": 369,
+        "cautions": {}
+      },
+      {
+        "id": "v25_trek_tidewatch",
+        "at": [
+          -6766,
+          65,
+          -6265
+        ],
+        "rot": 0,
+        "res": true,
+        "role": 29,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          0.0,
+          6.0
+        ],
+        "crossable_door_tiles": 4,
+        "interactions": {
+          "bed": {
+            "reached": 1,
+            "total": 1,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 15,
+            "total": 42,
+            "unreached_examples": [
+              [
+                -6773,
+                73,
+                -6258,
+                "barrel"
+              ],
+              [
+                -6772,
+                69,
+                -6262,
+                "barrel"
+              ],
+              [
+                -6772,
+                69,
+                -6258,
+                "barrel"
+              ]
+            ]
+          },
+          "interest": {
+            "reached": 23,
+            "total": 27,
+            "unreached_examples": [
+              [
+                -6773,
+                74,
+                -6256,
+                "bookshelf"
+              ],
+              [
+                -6771,
+                78,
+                -6259,
+                "chest"
+              ],
+              [
+                -6764,
+                74,
+                -6257,
+                "chest"
+              ]
+            ]
+          }
+        },
+        "route_nodes": 389,
+        "cautions": {
+          "ladder_blocks": 9
+        }
+      }
+    ]
+  },
+  "loom-native-collision": {
+    "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60\u00d71.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it.",
+    "unknown_states": [],
+    "lots": [
+      {
+        "id": "v25_rombik_dyers_lodging",
+        "at": [
+          8572,
+          65,
+          9095
+        ],
+        "rot": 0,
+        "res": true,
+        "role": 26,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          1.0,
+          7.0
+        ],
+        "crossable_door_tiles": 9,
+        "interactions": {
+          "bed": {
+            "reached": 3,
+            "total": 3,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 3,
+            "total": 5,
+            "unreached_examples": [
+              [
+                8576,
+                66,
+                9106,
+                "smoker"
+              ],
+              [
+                8577,
+                66,
+                9106,
+                "loom"
+              ]
+            ]
+          },
+          "interest": {
+            "reached": 8,
+            "total": 10,
+            "unreached_examples": [
+              [
+                8566,
+                70,
+                9101,
+                "bookshelf"
+              ],
+              [
+                8574,
+                73,
+                9106,
+                "bookshelf"
+              ]
+            ]
+          }
+        },
+        "route_nodes": 374,
+        "cautions": {}
+      },
+      {
+        "id": "v25_trek_tidewatch",
+        "at": [
+          8566,
+          64,
+          9023
+        ],
+        "rot": 3,
+        "res": true,
+        "role": 29,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          -1.0,
+          6.0
+        ],
+        "crossable_door_tiles": 4,
+        "interactions": {
+          "bed": {
+            "reached": 1,
+            "total": 1,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 15,
+            "total": 42,
+            "unreached_examples": [
+              [
+                8573,
+                72,
+                9030,
+                "barrel"
+              ],
+              [
+                8569,
+                68,
+                9029,
+                "barrel"
+              ],
+              [
+                8573,
+                68,
+                9029,
+                "barrel"
+              ]
+            ]
+          },
+          "interest": {
+            "reached": 23,
+            "total": 27,
+            "unreached_examples": [
+              [
+                8575,
+                73,
+                9030,
+                "bookshelf"
+              ],
+              [
+                8572,
+                77,
+                9028,
+                "chest"
+              ],
+              [
+                8574,
+                73,
+                9021,
+                "chest"
+              ]
+            ]
+          }
+        },
+        "route_nodes": 363,
+        "cautions": {
+          "ladder_blocks": 9
+        }
+      },
+      {
+        "id": "v25_port_loom_court",
+        "at": [
+          8587,
+          65,
+          9089
+        ],
+        "rot": 3,
+        "res": true,
+        "role": 26,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          0.0,
+          4.56
+        ],
+        "crossable_door_tiles": 3,
+        "interactions": {
+          "bed": {
+            "reached": 2,
+            "total": 4,
+            "unreached_examples": [
+              [
+                8600,
+                66,
+                9090,
+                "brown_bed"
+              ],
+              [
+                8599,
+                68,
+                9088,
+                "brown_bed"
+              ]
+            ]
+          },
+          "job": {
+            "reached": 14,
+            "total": 27,
+            "unreached_examples": [
+              [
+                8595,
+                68,
+                9096,
+                "barrel"
+              ],
+              [
+                8595,
+                69,
+                9096,
+                "barrel"
+              ],
+              [
+                8596,
+                68,
+                9096,
+                "barrel"
+              ]
+            ]
+          },
+          "interest": {
+            "reached": 5,
+            "total": 16,
+            "unreached_examples": [
+              [
+                8594,
+                68,
+                9096,
+                "chest"
+              ],
+              [
+                8596,
+                70,
+                9096,
+                "chest"
+              ],
+              [
+                8597,
+                69,
+                9094,
+                "chest"
+              ]
+            ]
+          }
+        },
+        "route_nodes": 313,
+        "cautions": {
+          "ladder_blocks": 1
+        }
+      }
+    ]
+  },
+  "alpine-native-collision": {
+    "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60\u00d71.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it.",
+    "unknown_states": [],
+    "lots": [
+      {
+        "id": "v25_trek_tidewatch",
+        "at": [
+          2766,
+          147,
+          1848
+        ],
+        "rot": 2,
+        "res": true,
+        "role": 29,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          -1.0,
+          6.0
+        ],
+        "crossable_door_tiles": 4,
+        "interactions": {
+          "bed": {
+            "reached": 1,
+            "total": 1,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 15,
+            "total": 42,
+            "unreached_examples": [
+              [
+                2773,
+                155,
+                1841,
+                "barrel"
+              ],
+              [
+                2772,
+                151,
+                1845,
+                "barrel"
+              ],
+              [
+                2772,
+                151,
+                1841,
+                "barrel"
+              ]
+            ]
+          },
+          "interest": {
+            "reached": 23,
+            "total": 27,
+            "unreached_examples": [
+              [
+                2773,
+                156,
+                1839,
+                "bookshelf"
+              ],
+              [
+                2771,
+                160,
+                1842,
+                "chest"
+              ],
+              [
+                2764,
+                156,
+                1840,
+                "chest"
+              ]
+            ]
+          }
+        },
+        "route_nodes": 383,
+        "cautions": {
+          "ladder_blocks": 9
+        }
+      },
+      {
+        "id": "v19_trek_church",
+        "at": [
+          2794,
+          142,
+          1828
+        ],
+        "rot": 2,
+        "res": false,
+        "role": 23,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          1.0,
+          2.88
+        ],
+        "crossable_door_tiles": 1,
+        "interactions": {
+          "bed": {
+            "reached": 0,
+            "total": 0,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 1,
+            "total": 1,
+            "unreached_examples": []
+          },
+          "interest": {
+            "reached": 1,
+            "total": 1,
+            "unreached_examples": []
+          }
+        },
+        "route_nodes": 260,
+        "cautions": {}
+      },
+      {
+        "id": "v19_trek_spruce_cottage",
+        "at": [
+          2798,
+          148,
+          1871
+        ],
+        "rot": 3,
+        "res": true,
+        "role": 29,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          1.0,
+          3.0
+        ],
+        "crossable_door_tiles": 1,
+        "interactions": {
+          "bed": {
+            "reached": 1,
+            "total": 1,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 2,
+            "total": 3,
+            "unreached_examples": [
+              [
+                2806,
+                155,
+                1872,
+                "barrel"
+              ]
+            ]
+          },
+          "interest": {
+            "reached": 5,
+            "total": 8,
+            "unreached_examples": [
+              [
+                2805,
+                153,
+                1872,
+                "bookshelf"
+              ],
+              [
+                2803,
+                155,
+                1871,
+                "chest"
+              ],
+              [
+                2805,
+                153,
+                1871,
+                "bookshelf"
+              ]
+            ]
+          }
+        },
+        "route_nodes": 160,
+        "cautions": {
+          "ladder_blocks": 4
+        }
+      },
+      {
+        "id": "v07_16_weavers_jettied_close",
+        "at": [
+          2801,
+          150,
+          1886
+        ],
+        "rot": 3,
+        "res": true,
+        "role": 13,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          1.0,
+          6.0
+        ],
+        "crossable_door_tiles": 2,
+        "interactions": {
+          "bed": {
+            "reached": 1,
+            "total": 1,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 5,
+            "total": 5,
+            "unreached_examples": []
+          },
+          "interest": {
+            "reached": 2,
+            "total": 2,
+            "unreached_examples": []
+          }
+        },
+        "route_nodes": 124,
+        "cautions": {}
+      },
+      {
+        "id": "v19_trek_spruce_cottage",
+        "at": [
+          2786,
+          156,
+          1895
+        ],
+        "rot": 0,
+        "res": true,
+        "role": 29,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          1.0,
+          3.0
+        ],
+        "crossable_door_tiles": 1,
+        "interactions": {
+          "bed": {
+            "reached": 1,
+            "total": 1,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 2,
+            "total": 3,
+            "unreached_examples": [
+              [
+                2785,
+                163,
+                1903,
+                "barrel"
+              ]
+            ]
+          },
+          "interest": {
+            "reached": 5,
+            "total": 8,
+            "unreached_examples": [
+              [
+                2785,
+                161,
+                1902,
+                "bookshelf"
+              ],
+              [
+                2786,
+                163,
+                1900,
+                "chest"
+              ],
+              [
+                2786,
+                161,
+                1902,
+                "bookshelf"
+              ]
+            ]
+          }
+        },
+        "route_nodes": 159,
+        "cautions": {
+          "ladder_blocks": 4
+        }
+      },
+      {
+        "id": "v19_trek_spruce_cottage",
+        "at": [
+          2806,
+          144,
+          1847
+        ],
+        "rot": 0,
+        "res": true,
+        "role": 29,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          1.0,
+          3.0
+        ],
+        "crossable_door_tiles": 1,
+        "interactions": {
+          "bed": {
+            "reached": 1,
+            "total": 1,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 2,
+            "total": 3,
+            "unreached_examples": [
+              [
+                2805,
+                151,
+                1855,
+                "barrel"
+              ]
+            ]
+          },
+          "interest": {
+            "reached": 5,
+            "total": 8,
+            "unreached_examples": [
+              [
+                2805,
+                149,
+                1854,
+                "bookshelf"
+              ],
+              [
+                2806,
+                151,
+                1852,
+                "chest"
+              ],
+              [
+                2806,
+                149,
+                1854,
+                "bookshelf"
+              ]
+            ]
+          }
+        },
+        "route_nodes": 167,
+        "cautions": {
+          "ladder_blocks": 4
+        }
+      }
+    ]
+  }
+}

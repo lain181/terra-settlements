@@ -18,6 +18,35 @@ final class TerrainWorks {
         var p=new BlockPos(x,y,z);
         if(clip.isInside(p)&&box.isInside(p)&&!level.isOutsideBuildHeight(p))level.setBlock(p,s,FLAGS);
     }
+    /** Material, real stored rail connections and both accessible bank ramps
+     * come from the complete survey (not neighbour reads during chunk writes).
+     * Only the two shore bearings may descend through the water. */
+    static void bridge(WorldGenLevel level,BoundingBox clip,BoundingBox box,Palette p,int x,int y,int z,int style,int mark){
+        boolean stone=(mark&32)!=0;
+        BlockState deck=stone?Blocks.STONE_BRICKS.defaultBlockState():Blocks.SPRUCE_PLANKS.defaultBlockState();
+        int ramp=mark&7;
+        if(style==BRIDGE&&ramp>=1&&ramp<=4)deck=StreetWorks.facing((stone?Blocks.STONE_BRICK_STAIRS:Blocks.SPRUCE_STAIRS).defaultBlockState(),ramp-1);
+        at(level,clip,box,x,y,z,deck);
+        for(int j=1;j<=4;j++)at(level,clip,box,x,y+j,z,Blocks.AIR.defaultBlockState());
+        if(style==RAIL){
+            // Low masonry parapet on the stone footbridge; explicitly connected
+            // rails on the timber bridge because worldgen skips shape updates.
+            if(stone){at(level,clip,box,x,y+1,z,(mark&16)!=0?Blocks.CHISELED_STONE_BRICKS.defaultBlockState():Blocks.STONE_BRICKS.defaultBlockState());}
+            else {var fence=Blocks.SPRUCE_FENCE.defaultBlockState()
+                    .setValue(BlockStateProperties.EAST,(mark&1)!=0).setValue(BlockStateProperties.SOUTH,(mark&2)!=0)
+                    .setValue(BlockStateProperties.WEST,(mark&4)!=0).setValue(BlockStateProperties.NORTH,(mark&8)!=0);
+                at(level,clip,box,x,y+1,z,fence);}
+            if((mark&16)!=0)for(int j=1;j<=10;j++){
+                var q=new BlockPos(x,y-j,z);
+                if(!clip.isInside(q)||!box.isInside(q)||level.isOutsideBuildHeight(q)||level.getBlockState(q).isSolid())break;
+                at(level,clip,box,x,y-j,z,stone?Blocks.STONE_BRICKS.defaultBlockState():Blocks.STRIPPED_SPRUCE_LOG.defaultBlockState());
+            }
+            // Within one cell of the bearing only: shallow corbel over water,
+            // never a beam/wall across the channel or into the riverbed.
+            if((mark&64)!=0){var q=new BlockPos(x,y-1,z);if(clip.isInside(q)&&box.isInside(q)&&!level.isOutsideBuildHeight(q)&&level.getBlockState(q).isAir())
+                at(level,clip,box,x,y-1,z,Blocks.STONE_BRICK_SLAB.defaultBlockState().setValue(BlockStateProperties.SLAB_TYPE,net.minecraft.world.level.block.state.properties.SlabType.TOP));}
+        }
+    }
     static void place(WorldGenLevel level,BoundingBox clip,BoundingBox box,Palette p,long seed,int x,int y,int z,int style){
         var air=Blocks.AIR.defaultBlockState();
         if(style==BRIDGE||style==RAIL){

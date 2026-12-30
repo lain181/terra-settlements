@@ -1,0 +1,209 @@
+{
+  "authored_model_sha256": "d857136ce40cfac48e2896ac30e80f1bd8cd0668c8acedf877b3a45be6b30dc6",
+  "included_licence_files": true,
+  "saved_piece_life_version": 1,
+  "close_cupboards": [
+    {
+      "pos": [
+        -6836,
+        66,
+        -6216
+      ],
+      "table": null,
+      "seed": null
+    },
+    {
+      "pos": [
+        -6835,
+        66,
+        -6216
+      ],
+      "table": null,
+      "seed": null
+    },
+    {
+      "pos": [
+        -6834,
+        66,
+        -6216
+      ],
+      "table": "terra_settlements:chests/life_house",
+      "seed": 1060970695554567403
+    }
+  ],
+  "model": "v25_rombik_dyers_lodging",
+  "jar_sha256": "6ee9181e04ac29f4cb796015da2368d5c1eb50235d5b410f5932eeb9d2a5e0e0",
+  "actor_width": 0.6,
+  "actor_height": 1.8,
+  "steps_jumps_ladders": false,
+  "original_openable_door_world_xyz": [
+    [
+      -6835,
+      66,
+      -6225
+    ],
+    [
+      -6835,
+      67,
+      -6225
+    ]
+  ],
+  "shelf_cells_unchanged": true,
+  "path": [
+    {
+      "from_xz": [
+        -6834.5,
+        -6225.5
+      ],
+      "to_xz": [
+        -6834.5,
+        -6224.5
+      ],
+      "feet_y": 66,
+      "swept_clear": true,
+      "floor_continuous": true
+    },
+    {
+      "from_xz": [
+        -6834.5,
+        -6224.5
+      ],
+      "to_xz": [
+        -6834.5,
+        -6218.0
+      ],
+      "feet_y": 66,
+      "swept_clear": true,
+      "floor_continuous": true
+    },
+    {
+      "from_xz": [
+        -6834.5,
+        -6218.0
+      ],
+      "to_xz": [
+        -6830.5,
+        -6218.0
+      ],
+      "feet_y": 66,
+      "swept_clear": true,
+      "floor_continuous": true
+    },
+    {
+      "from_xz": [
+        -6830.5,
+        -6218.0
+      ],
+      "to_xz": [
+        -6830.5,
+        -6217.5
+      ],
+      "feet_y": 66,
+      "swept_clear": true,
+      "floor_continuous": true
+    },
+    {
+      "from_xz": [
+        -6830.5,
+        -6217.5
+      ],
+      "to_xz": [
+        -6826.5,
+        -6217.5
+      ],
+      "feet_y": 66,
+      "swept_clear": true,
+      "floor_continuous": true
+    },
+    {
+      "from_xz": [
+        -6826.5,
+        -6217.5
+      ],
+      "to_xz": [
+        -6825.5,
+        -6217.5
+      ],
+      "feet_y": 66,
+      "swept_clear": true,
+      "floor_continuous": true
+    }
+  ],
+  "visible_interactions": [
+    {
+      "target": "smoker",
+      "xyz": [
+        -6827,
+        66,
+        -6217
+      ],
+      "eye": [
+        -6826.5,
+        67.62,
+        -6217.5
+      ],
+      "aim": [
+        -6826.5,
+        66.45,
+        -6216.875
+      ],
+      "unobstructed_face_distance": 1.061,
+      "intervening": [
+        [
+          [
+            -6827,
+            66,
+            -6218
+          ],
+          "air"
+        ],
+        [
+          [
+            -6827,
+            67,
+            -6218
+          ],
+          "air"
+        ]
+      ]
+    },
+    {
+      "target": "loom",
+      "xyz": [
+        -6826,
+        66,
+        -6217
+      ],
+      "eye": [
+        -6825.5,
+        67.62,
+        -6217.5
+      ],
+      "aim": [
+        -6825.5,
+        66.45,
+        -6216.875
+      ],
+      "unobstructed_face_distance": 1.061,
+      "intervening": [
+        [
+          [
+            -6826,
+            66,
+            -6218
+          ],
+          "air"
+        ],
+        [
+          [
+            -6826,
+            67,
+            -6218
+          ],
+          "air"
+        ]
+      ]
+    }
+  ],
+  "caveat": "Saved pose and continuous collision/eye-ray witness for a player opening the spruce door. Not a recording of villager AI claiming or reaching the loom."
+}

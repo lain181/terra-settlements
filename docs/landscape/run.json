@@ -1,0 +1,103 @@
+{
+  "jar": "terra-settlements-0.24.0-mc26.3-fabric.jar",
+  "sha256": "27479df047041375e952486dcd1688f6cb008658b21e6e7fd3551b03566f5158",
+  "seed": 12345,
+  "type": "minecraft:normal",
+  "companion_jars": {},
+  "qa_mod": null,
+  "reverse": false,
+  "prior_world_copy": false,
+  "env": {
+    "Processors": 4,
+    "JVM_max_heap_MiB": 2500,
+    "render": "headless",
+    "cpu": "AMD EPYC 9V74 80-Core Processor"
+  },
+  "samples": [
+    {
+      "x": 13784,
+      "z": 21784,
+      "begin": 14.303,
+      "anchor_status": "minecraft:full",
+      "start_read_s": 56.823,
+      "structures": [
+        "terra_settlements:city"
+      ],
+      "type": "terra_settlements:city",
+      "homes": 125,
+      "pieces": 309,
+      "landmarks": {
+        "v07_24_atelier_cathedral": 1
+      },
+      "piece_bounds": [
+        13684,
+        49,
+        21668,
+        13875,
+        148,
+        21900
+      ],
+      "full_bounds": [
+        855,
+        1354,
+        867,
+        1368
+      ],
+      "chunk_counts": {
+        "minecraft:full": 195
+      },
+      "block_entities": 748,
+      "cover_seconds": 13.845999999999997,
+      "located": [
+        13776,
+        21776
+      ],
+      "end": 70.723
+    },
+    {
+      "x": -2968,
+      "z": 6520,
+      "begin": 70.774,
+      "anchor_status": "minecraft:full",
+      "start_read_s": 90.687,
+      "structures": [
+        "terra_settlements:market_town"
+      ],
+      "type": "terra_settlements:market_town",
+      "homes": 12,
+      "pieces": 91,
+      "landmarks": {},
+      "piece_bounds": [
+        -3030,
+        79,
+        6460,
+        -2895,
+        154,
+        6561
+      ],
+      "full_bounds": [
+        -190,
+        403,
+        -181,
+        410
+      ],
+      "chunk_counts": {
+        "minecraft:full": 80
+      },
+      "block_entities": 156,
+      "cover_seconds": 6.028000000000006,
+      "located": [
+        -2976,
+        6512
+      ],
+      "end": 96.752
+    }
+  ],
+  "startup_seconds": 14.302,
+  "wall_seconds": 98.825,
+  "max_rss_KiB": 1192096,
+  "exitcode": 0,
+  "world_bytes": 18419148,
+  "initial_saved_bytes": 423,
+  "scope": "Isolated 0.25 landscape component on prior integration baseline (candidate metadata 0.24.0); not a performance result for the final combined release. 4 virtual CPUs, 2500 MiB heap; simultaneous QA workloads."
+}

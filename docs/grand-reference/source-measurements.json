@@ -1,0 +1,4525 @@
+{
+  "data/trek/structure/overworld/medium/beehive_house.nbt": {
+    "archive": "Trek B0.6.2.1",
+    "raw_nbt_sha256": "8533ae1e67c857f4e713cdb6f51abe91e968a23a716a20c7e396d4c912f859af",
+    "source_blueprint_xyz": [
+      13,
+      11,
+      10
+    ],
+    "data_version": 3337,
+    "occupied": 558,
+    "occupied_bbox_xyz": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        12,
+        10,
+        9
+      ]
+    ],
+    "types": 21,
+    "width_height_depth": [
+      13,
+      11,
+      10
+    ],
+    "door_count": 2,
+    "door_xyz": [
+      [
+        6,
+        1,
+        1
+      ],
+      [
+        6,
+        1,
+        8
+      ]
+    ],
+    "bed_heads": 0,
+    "work_or_storage_counts": {},
+    "window_cells": 136,
+    "windows_by_y": {
+      "1": 9,
+      "2": 10,
+      "3": 16,
+      "4": 18,
+      "5": 19,
+      "6": 19,
+      "7": 20,
+      "8": 14,
+      "9": 11
+    },
+    "detail_fraction": 0.333,
+    "section_stairs_slabs_glass": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        20,
+        0,
+        9
+      ],
+      "2": [
+        4,
+        0,
+        10
+      ],
+      "3": [
+        22,
+        0,
+        16
+      ],
+      "4": [
+        0,
+        0,
+        18
+      ],
+      "5": [
+        0,
+        0,
+        19
+      ],
+      "6": [
+        16,
+        0,
+        19
+      ],
+      "7": [
+        0,
+        0,
+        20
+      ],
+      "8": [
+        16,
+        0,
+        14
+      ],
+      "9": [
+        2,
+        20,
+        11
+      ],
+      "10": [
+        4,
+        6,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "grass_block",
+        88
+      ],
+      [
+        "spruce_stairs",
+        84
+      ],
+      [
+        "orange_stained_glass",
+        79
+      ],
+      [
+        "yellow_stained_glass",
+        57
+      ],
+      [
+        "honeycomb_block",
+        42
+      ],
+      [
+        "spruce_planks",
+        36
+      ],
+      [
+        "spruce_trapdoor",
+        32
+      ],
+      [
+        "spruce_slab",
+        26
+      ],
+      [
+        "dirt",
+        18
+      ],
+      [
+        "stone_button",
+        16
+      ]
+    ]
+  },
+  "data/trek/structure/overworld/medium/church.nbt": {
+    "archive": "Trek B0.6.2.1",
+    "raw_nbt_sha256": "ef0d0665a06f8e0289abf5e5d04431fdcdd1ae62af38a599765e7f5f5a37f64a",
+    "source_blueprint_xyz": [
+      21,
+      22,
+      13
+    ],
+    "data_version": 3337,
+    "occupied": 1674,
+    "occupied_bbox_xyz": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        20,
+        21,
+        12
+      ]
+    ],
+    "types": 40,
+    "width_height_depth": [
+      21,
+      22,
+      13
+    ],
+    "door_count": 1,
+    "door_xyz": [
+      [
+        18,
+        1,
+        4
+      ]
+    ],
+    "bed_heads": 0,
+    "work_or_storage_counts": {
+      "lectern": 1
+    },
+    "window_cells": 142,
+    "windows_by_y": {
+      "3": 32,
+      "4": 32,
+      "5": 35,
+      "6": 35,
+      "7": 5,
+      "8": 3
+    },
+    "detail_fraction": 0.524,
+    "section_stairs_slabs_glass": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        27,
+        0,
+        0
+      ],
+      "2": [
+        34,
+        0,
+        0
+      ],
+      "3": [
+        17,
+        0,
+        32
+      ],
+      "4": [
+        3,
+        0,
+        32
+      ],
+      "5": [
+        0,
+        0,
+        35
+      ],
+      "6": [
+        7,
+        0,
+        35
+      ],
+      "7": [
+        52,
+        14,
+        5
+      ],
+      "8": [
+        38,
+        35,
+        3
+      ],
+      "9": [
+        55,
+        49,
+        0
+      ],
+      "10": [
+        28,
+        32,
+        0
+      ],
+      "11": [
+        0,
+        37,
+        0
+      ],
+      "12": [
+        8,
+        0,
+        0
+      ],
+      "13": [
+        0,
+        0,
+        0
+      ],
+      "14": [
+        8,
+        0,
+        0
+      ],
+      "15": [
+        0,
+        12,
+        0
+      ],
+      "16": [
+        8,
+        16,
+        0
+      ],
+      "17": [
+        4,
+        8,
+        0
+      ],
+      "18": [
+        4,
+        0,
+        0
+      ],
+      "19": [
+        0,
+        0,
+        0
+      ],
+      "20": [
+        0,
+        0,
+        0
+      ],
+      "21": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "polished_andesite",
+        191
+      ],
+      [
+        "spruce_planks",
+        133
+      ],
+      [
+        "polished_andesite_stairs",
+        104
+      ],
+      [
+        "stone_brick_stairs",
+        94
+      ],
+      [
+        "grass_block",
+        88
+      ],
+      [
+        "spruce_slab",
+        87
+      ],
+      [
+        "stone_brick_slab",
+        81
+      ],
+      [
+        "dirt",
+        78
+      ],
+      [
+        "spruce_stairs",
+        75
+      ],
+      [
+        "peony",
+        64
+      ]
+    ]
+  },
+  "data/trek/structure/overworld/medium/explorer_cabin.nbt": {
+    "archive": "Trek B0.6.2.1",
+    "raw_nbt_sha256": "1e256db0cdbd132b667fa099b7c9fb11e0516ae7fa24b34468689de00d38fee4",
+    "source_blueprint_xyz": [
+      30,
+      22,
+      28
+    ],
+    "data_version": 3337,
+    "occupied": 3241,
+    "occupied_bbox_xyz": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        29,
+        21,
+        27
+      ]
+    ],
+    "types": 66,
+    "width_height_depth": [
+      30,
+      22,
+      28
+    ],
+    "door_count": 6,
+    "door_xyz": [
+      [
+        17,
+        3,
+        18
+      ],
+      [
+        23,
+        3,
+        15
+      ],
+      [
+        25,
+        3,
+        14
+      ],
+      [
+        25,
+        3,
+        15
+      ],
+      [
+        25,
+        3,
+        19
+      ],
+      [
+        25,
+        3,
+        20
+      ]
+    ],
+    "bed_heads": 0,
+    "work_or_storage_counts": {
+      "barrel": 25,
+      "brewing_stand": 2,
+      "cauldron": 2,
+      "crafting_table": 3,
+      "furnace": 1,
+      "smoker": 1
+    },
+    "window_cells": 35,
+    "windows_by_y": {
+      "3": 5,
+      "4": 11,
+      "5": 11,
+      "6": 6,
+      "7": 2
+    },
+    "detail_fraction": 0.222,
+    "section_stairs_slabs_glass": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        12,
+        0,
+        0
+      ],
+      "2": [
+        14,
+        13,
+        0
+      ],
+      "3": [
+        44,
+        33,
+        5
+      ],
+      "4": [
+        5,
+        9,
+        11
+      ],
+      "5": [
+        9,
+        23,
+        11
+      ],
+      "6": [
+        20,
+        7,
+        6
+      ],
+      "7": [
+        18,
+        22,
+        2
+      ],
+      "8": [
+        8,
+        34,
+        0
+      ],
+      "9": [
+        4,
+        7,
+        0
+      ],
+      "10": [
+        4,
+        0,
+        0
+      ],
+      "11": [
+        2,
+        0,
+        0
+      ],
+      "12": [
+        4,
+        0,
+        0
+      ],
+      "13": [
+        14,
+        4,
+        0
+      ],
+      "14": [
+        7,
+        3,
+        0
+      ],
+      "15": [
+        8,
+        4,
+        0
+      ],
+      "16": [
+        6,
+        5,
+        0
+      ],
+      "17": [
+        7,
+        4,
+        0
+      ],
+      "18": [
+        3,
+        0,
+        0
+      ],
+      "19": [
+        0,
+        1,
+        0
+      ],
+      "20": [
+        0,
+        0,
+        0
+      ],
+      "21": [
+        0,
+        1,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "calcite",
+        591
+      ],
+      [
+        "dirt",
+        276
+      ],
+      [
+        "cobbled_deepslate",
+        234
+      ],
+      [
+        "stripped_spruce_wood",
+        208
+      ],
+      [
+        "deepslate_tiles",
+        175
+      ],
+      [
+        "grass_block",
+        148
+      ],
+      [
+        "spruce_stairs",
+        147
+      ],
+      [
+        "blackstone",
+        139
+      ],
+      [
+        "spruce_slab",
+        123
+      ],
+      [
+        "diorite",
+        100
+      ]
+    ]
+  },
+  "data/trek/structure/overworld/medium/farm.nbt": {
+    "archive": "Trek B0.6.2.1",
+    "raw_nbt_sha256": "286171341de5f5b67444c3a57d8ed04ba2e14eb40aa398293b9cd9ee7b958ab8",
+    "source_blueprint_xyz": [
+      17,
+      11,
+      23
+    ],
+    "data_version": 3337,
+    "occupied": 1133,
+    "occupied_bbox_xyz": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        16,
+        10,
+        22
+      ]
+    ],
+    "types": 36,
+    "width_height_depth": [
+      17,
+      11,
+      23
+    ],
+    "door_count": 2,
+    "door_xyz": [
+      [
+        11,
+        1,
+        9
+      ],
+      [
+        12,
+        1,
+        9
+      ]
+    ],
+    "bed_heads": 0,
+    "work_or_storage_counts": {
+      "barrel": 6,
+      "crafting_table": 1,
+      "water_cauldron": 2
+    },
+    "window_cells": 0,
+    "windows_by_y": {},
+    "detail_fraction": 0.443,
+    "section_stairs_slabs_glass": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        0,
+        0,
+        0
+      ],
+      "2": [
+        1,
+        0,
+        0
+      ],
+      "3": [
+        20,
+        2,
+        0
+      ],
+      "4": [
+        2,
+        100,
+        0
+      ],
+      "5": [
+        2,
+        52,
+        0
+      ],
+      "6": [
+        3,
+        41,
+        0
+      ],
+      "7": [
+        1,
+        135,
+        0
+      ],
+      "8": [
+        0,
+        0,
+        0
+      ],
+      "9": [
+        0,
+        0,
+        0
+      ],
+      "10": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "spruce_slab",
+        183
+      ],
+      [
+        "stripped_oak_log",
+        151
+      ],
+      [
+        "oak_slab",
+        147
+      ],
+      [
+        "grass_block",
+        99
+      ],
+      [
+        "spruce_fence",
+        68
+      ],
+      [
+        "podzol",
+        60
+      ],
+      [
+        "dirt",
+        50
+      ],
+      [
+        "coarse_dirt",
+        48
+      ],
+      [
+        "spruce_trapdoor",
+        44
+      ],
+      [
+        "hay_block",
+        40
+      ]
+    ]
+  },
+  "data/trek/structure/overworld/medium/maison.nbt": {
+    "archive": "Trek B0.6.2.1",
+    "raw_nbt_sha256": "27dc97c6b13d7688b028160c44029fec026f6311d0f2a3d98a2b5d4a2369f954",
+    "source_blueprint_xyz": [
+      18,
+      15,
+      28
+    ],
+    "data_version": 3337,
+    "occupied": 1344,
+    "occupied_bbox_xyz": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        17,
+        14,
+        27
+      ]
+    ],
+    "types": 57,
+    "width_height_depth": [
+      18,
+      15,
+      28
+    ],
+    "door_count": 1,
+    "door_xyz": [
+      [
+        5,
+        2,
+        10
+      ]
+    ],
+    "bed_heads": 1,
+    "work_or_storage_counts": {
+      "barrel": 5,
+      "composter": 1,
+      "crafting_table": 1,
+      "furnace": 1
+    },
+    "window_cells": 3,
+    "windows_by_y": {
+      "3": 1,
+      "6": 2
+    },
+    "detail_fraction": 0.159,
+    "section_stairs_slabs_glass": {
+      "0": [
+        0,
+        3,
+        0
+      ],
+      "1": [
+        0,
+        17,
+        0
+      ],
+      "2": [
+        5,
+        13,
+        0
+      ],
+      "3": [
+        0,
+        11,
+        1
+      ],
+      "4": [
+        2,
+        17,
+        0
+      ],
+      "5": [
+        6,
+        9,
+        0
+      ],
+      "6": [
+        7,
+        2,
+        2
+      ],
+      "7": [
+        10,
+        5,
+        0
+      ],
+      "8": [
+        20,
+        0,
+        0
+      ],
+      "9": [
+        17,
+        0,
+        0
+      ],
+      "10": [
+        2,
+        5,
+        0
+      ],
+      "11": [
+        1,
+        0,
+        0
+      ],
+      "12": [
+        8,
+        0,
+        0
+      ],
+      "13": [
+        1,
+        3,
+        0
+      ],
+      "14": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "dirt",
+        413
+      ],
+      [
+        "grass_block",
+        232
+      ],
+      [
+        "spruce_stairs",
+        65
+      ],
+      [
+        "water",
+        60
+      ],
+      [
+        "coarse_dirt",
+        58
+      ],
+      [
+        "oak_leaves",
+        50
+      ],
+      [
+        "polished_diorite",
+        44
+      ],
+      [
+        "oak_log",
+        43
+      ],
+      [
+        "spruce_slab",
+        42
+      ],
+      [
+        "diorite",
+        40
+      ]
+    ]
+  },
+  "data/trek/structure/overworld/medium/plains_cottage.nbt": {
+    "archive": "Trek B0.6.2.1",
+    "raw_nbt_sha256": "76202b6cea9839c243bbbbb5039e4e7100cd8df0590cd9ee7366b8620f8f67c5",
+    "source_blueprint_xyz": [
+      36,
+      26,
+      44
+    ],
+    "data_version": 3337,
+    "occupied": 5492,
+    "occupied_bbox_xyz": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        35,
+        24,
+        43
+      ]
+    ],
+    "types": 140,
+    "width_height_depth": [
+      36,
+      25,
+      44
+    ],
+    "door_count": 8,
+    "door_xyz": [
+      [
+        12,
+        2,
+        25
+      ],
+      [
+        18,
+        2,
+        12
+      ],
+      [
+        19,
+        2,
+        18
+      ],
+      [
+        19,
+        2,
+        19
+      ],
+      [
+        12,
+        7,
+        21
+      ],
+      [
+        15,
+        7,
+        17
+      ],
+      [
+        18,
+        7,
+        12
+      ],
+      [
+        12,
+        12,
+        22
+      ]
+    ],
+    "bed_heads": 1,
+    "work_or_storage_counts": {
+      "barrel": 20,
+      "brewing_stand": 4,
+      "composter": 11,
+      "crafting_table": 1,
+      "furnace": 1,
+      "grindstone": 1,
+      "lectern": 9,
+      "loom": 4,
+      "smithing_table": 1,
+      "smoker": 1,
+      "stonecutter": 2,
+      "water_cauldron": 2
+    },
+    "window_cells": 47,
+    "windows_by_y": {
+      "3": 10,
+      "4": 10,
+      "8": 15,
+      "12": 4,
+      "13": 4,
+      "14": 4
+    },
+    "detail_fraction": 0.229,
+    "section_stairs_slabs_glass": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        29,
+        5,
+        0
+      ],
+      "2": [
+        31,
+        14,
+        0
+      ],
+      "3": [
+        16,
+        0,
+        10
+      ],
+      "4": [
+        5,
+        0,
+        10
+      ],
+      "5": [
+        32,
+        17,
+        0
+      ],
+      "6": [
+        21,
+        82,
+        0
+      ],
+      "7": [
+        29,
+        4,
+        0
+      ],
+      "8": [
+        0,
+        0,
+        15
+      ],
+      "9": [
+        36,
+        0,
+        0
+      ],
+      "10": [
+        4,
+        35,
+        0
+      ],
+      "11": [
+        4,
+        117,
+        0
+      ],
+      "12": [
+        31,
+        20,
+        4
+      ],
+      "13": [
+        26,
+        2,
+        4
+      ],
+      "14": [
+        29,
+        1,
+        4
+      ],
+      "15": [
+        59,
+        0,
+        0
+      ],
+      "16": [
+        40,
+        6,
+        0
+      ],
+      "17": [
+        37,
+        4,
+        0
+      ],
+      "18": [
+        4,
+        8,
+        0
+      ],
+      "19": [
+        0,
+        0,
+        0
+      ],
+      "20": [
+        0,
+        0,
+        0
+      ],
+      "21": [
+        1,
+        0,
+        0
+      ],
+      "22": [
+        0,
+        1,
+        0
+      ],
+      "23": [
+        0,
+        0,
+        0
+      ],
+      "24": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "dirt",
+        1139
+      ],
+      [
+        "grass_block",
+        829
+      ],
+      [
+        "stripped_spruce_log",
+        416
+      ],
+      [
+        "grass",
+        220
+      ],
+      [
+        "smooth_sandstone",
+        189
+      ],
+      [
+        "dark_oak_stairs",
+        181
+      ],
+      [
+        "spruce_trapdoor",
+        149
+      ],
+      [
+        "spruce_slab",
+        147
+      ],
+      [
+        "sand",
+        137
+      ],
+      [
+        "dark_oak_planks",
+        133
+      ]
+    ]
+  },
+  "data/trek/structure/overworld/medium/snow_cottage.nbt": {
+    "archive": "Trek B0.6.2.1",
+    "raw_nbt_sha256": "d17219342a6eec6151d5c5027fb5b97302f69bf63679f1cca1ace861b95536c4",
+    "source_blueprint_xyz": [
+      10,
+      12,
+      12
+    ],
+    "data_version": 3337,
+    "occupied": 632,
+    "occupied_bbox_xyz": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        11,
+        11
+      ]
+    ],
+    "types": 30,
+    "width_height_depth": [
+      10,
+      12,
+      12
+    ],
+    "door_count": 1,
+    "door_xyz": [
+      [
+        5,
+        2,
+        8
+      ]
+    ],
+    "bed_heads": 1,
+    "work_or_storage_counts": {
+      "barrel": 1,
+      "crafting_table": 1,
+      "smithing_table": 1
+    },
+    "window_cells": 14,
+    "windows_by_y": {
+      "3": 6,
+      "4": 4,
+      "7": 2,
+      "8": 2
+    },
+    "detail_fraction": 0.266,
+    "section_stairs_slabs_glass": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        3,
+        0,
+        0
+      ],
+      "2": [
+        3,
+        0,
+        0
+      ],
+      "3": [
+        2,
+        1,
+        6
+      ],
+      "4": [
+        8,
+        1,
+        4
+      ],
+      "5": [
+        6,
+        1,
+        0
+      ],
+      "6": [
+        24,
+        2,
+        0
+      ],
+      "7": [
+        23,
+        0,
+        2
+      ],
+      "8": [
+        24,
+        0,
+        2
+      ],
+      "9": [
+        22,
+        0,
+        0
+      ],
+      "10": [
+        0,
+        10,
+        0
+      ],
+      "11": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "spruce_planks",
+        136
+      ],
+      [
+        "dark_oak_stairs",
+        106
+      ],
+      [
+        "dirt",
+        94
+      ],
+      [
+        "spruce_log",
+        56
+      ],
+      [
+        "snow",
+        46
+      ],
+      [
+        "dark_oak_planks",
+        30
+      ],
+      [
+        "grass_block",
+        26
+      ],
+      [
+        "spruce_leaves",
+        16
+      ],
+      [
+        "vine",
+        16
+      ],
+      [
+        "glass_pane",
+        14
+      ]
+    ]
+  },
+  "data/trek/structure/overworld/medium/sorcerers_house.nbt": {
+    "archive": "Trek B0.6.2.1",
+    "raw_nbt_sha256": "d6195b82026a3d9a0f54ea5d4de16b10ce813c5bebb3e16e59ccb16dfd544aa5",
+    "source_blueprint_xyz": [
+      15,
+      9,
+      15
+    ],
+    "data_version": 3337,
+    "occupied": 841,
+    "occupied_bbox_xyz": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        8,
+        14
+      ]
+    ],
+    "types": 33,
+    "width_height_depth": [
+      15,
+      9,
+      15
+    ],
+    "door_count": 2,
+    "door_xyz": [
+      [
+        10,
+        1,
+        1
+      ],
+      [
+        10,
+        5,
+        7
+      ]
+    ],
+    "bed_heads": 0,
+    "work_or_storage_counts": {
+      "barrel": 4,
+      "blast_furnace": 1,
+      "brewing_stand": 1,
+      "cauldron": 1,
+      "fletching_table": 1,
+      "grindstone": 1,
+      "smithing_table": 1
+    },
+    "window_cells": 8,
+    "windows_by_y": {
+      "2": 8
+    },
+    "detail_fraction": 0.373,
+    "section_stairs_slabs_glass": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        9,
+        0,
+        0
+      ],
+      "2": [
+        2,
+        0,
+        8
+      ],
+      "3": [
+        3,
+        0,
+        0
+      ],
+      "4": [
+        48,
+        69,
+        0
+      ],
+      "5": [
+        45,
+        2,
+        0
+      ],
+      "6": [
+        36,
+        1,
+        0
+      ],
+      "7": [
+        28,
+        0,
+        0
+      ],
+      "8": [
+        0,
+        11,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "deepslate_bricks",
+        162
+      ],
+      [
+        "deepslate_brick_stairs",
+        162
+      ],
+      [
+        "deepslate_tiles",
+        148
+      ],
+      [
+        "deepslate_brick_slab",
+        83
+      ],
+      [
+        "spruce_log",
+        75
+      ],
+      [
+        "cobweb",
+        45
+      ],
+      [
+        "cobblestone_wall",
+        29
+      ],
+      [
+        "grass_block",
+        27
+      ],
+      [
+        "spruce_trapdoor",
+        19
+      ],
+      [
+        "coarse_dirt",
+        15
+      ]
+    ]
+  },
+  "data/trek/structure/overworld/medium/spruce_cottage.nbt": {
+    "archive": "Trek B0.6.2.1",
+    "raw_nbt_sha256": "2e2d9e0f0fad61929b4a5fa795fde21c9074012bfc7a298a9e3c06977c971178",
+    "source_blueprint_xyz": [
+      12,
+      12,
+      10
+    ],
+    "data_version": 3337,
+    "occupied": 578,
+    "occupied_bbox_xyz": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        11,
+        11,
+        9
+      ]
+    ],
+    "types": 30,
+    "width_height_depth": [
+      12,
+      12,
+      10
+    ],
+    "door_count": 1,
+    "door_xyz": [
+      [
+        3,
+        2,
+        4
+      ]
+    ],
+    "bed_heads": 1,
+    "work_or_storage_counts": {
+      "barrel": 1,
+      "crafting_table": 1,
+      "smithing_table": 1
+    },
+    "window_cells": 14,
+    "windows_by_y": {
+      "3": 6,
+      "4": 4,
+      "7": 2,
+      "8": 2
+    },
+    "detail_fraction": 0.289,
+    "section_stairs_slabs_glass": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        3,
+        0,
+        0
+      ],
+      "2": [
+        3,
+        0,
+        0
+      ],
+      "3": [
+        2,
+        1,
+        6
+      ],
+      "4": [
+        8,
+        1,
+        4
+      ],
+      "5": [
+        6,
+        1,
+        0
+      ],
+      "6": [
+        24,
+        2,
+        0
+      ],
+      "7": [
+        23,
+        0,
+        2
+      ],
+      "8": [
+        24,
+        0,
+        2
+      ],
+      "9": [
+        22,
+        0,
+        0
+      ],
+      "10": [
+        0,
+        10,
+        0
+      ],
+      "11": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "spruce_planks",
+        135
+      ],
+      [
+        "dark_oak_stairs",
+        106
+      ],
+      [
+        "dirt",
+        71
+      ],
+      [
+        "spruce_log",
+        56
+      ],
+      [
+        "grass_block",
+        39
+      ],
+      [
+        "dark_oak_planks",
+        31
+      ],
+      [
+        "vine",
+        18
+      ],
+      [
+        "spruce_leaves",
+        16
+      ],
+      [
+        "glass_pane",
+        14
+      ],
+      [
+        "stone_bricks",
+        13
+      ]
+    ]
+  },
+  "data/trek/structure/overworld/medium/stelzen_1.nbt": {
+    "archive": "Trek B0.6.2.1",
+    "raw_nbt_sha256": "502efed298bbb2b24980eab054ca53a8ab0bf2c34d83fc33be361dc3ccc185de",
+    "source_blueprint_xyz": [
+      12,
+      19,
+      12
+    ],
+    "data_version": 3337,
+    "occupied": 578,
+    "occupied_bbox_xyz": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        11,
+        18,
+        11
+      ]
+    ],
+    "types": 26,
+    "width_height_depth": [
+      12,
+      19,
+      12
+    ],
+    "door_count": 0,
+    "door_xyz": [],
+    "bed_heads": 0,
+    "work_or_storage_counts": {
+      "barrel": 2,
+      "cauldron": 1
+    },
+    "window_cells": 0,
+    "windows_by_y": {},
+    "detail_fraction": 0.313,
+    "section_stairs_slabs_glass": {
+      "0": [
+        8,
+        0,
+        0
+      ],
+      "1": [
+        0,
+        0,
+        0
+      ],
+      "2": [
+        0,
+        0,
+        0
+      ],
+      "3": [
+        0,
+        0,
+        0
+      ],
+      "4": [
+        0,
+        0,
+        0
+      ],
+      "5": [
+        0,
+        0,
+        0
+      ],
+      "6": [
+        0,
+        0,
+        0
+      ],
+      "7": [
+        0,
+        0,
+        0
+      ],
+      "8": [
+        0,
+        0,
+        0
+      ],
+      "9": [
+        0,
+        0,
+        0
+      ],
+      "10": [
+        0,
+        0,
+        0
+      ],
+      "11": [
+        0,
+        0,
+        0
+      ],
+      "12": [
+        0,
+        0,
+        0
+      ],
+      "13": [
+        4,
+        0,
+        0
+      ],
+      "14": [
+        0,
+        0,
+        0
+      ],
+      "15": [
+        0,
+        0,
+        0
+      ],
+      "16": [
+        0,
+        8,
+        0
+      ],
+      "17": [
+        0,
+        14,
+        0
+      ],
+      "18": [
+        0,
+        18,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "dark_oak_leaves",
+        194
+      ],
+      [
+        "dark_oak_log",
+        74
+      ],
+      [
+        "grass_block",
+        51
+      ],
+      [
+        "spruce_slab",
+        40
+      ],
+      [
+        "spruce_fence_gate",
+        38
+      ],
+      [
+        "stripped_dark_oak_log",
+        26
+      ],
+      [
+        "spruce_trapdoor",
+        25
+      ],
+      [
+        "vine",
+        18
+      ],
+      [
+        "ladder",
+        14
+      ],
+      [
+        "dark_oak_stairs",
+        12
+      ]
+    ]
+  },
+  "data/trek/structure/overworld/medium/stelzen_2.nbt": {
+    "archive": "Trek B0.6.2.1",
+    "raw_nbt_sha256": "eee06735b0e9dfbace0a2b200533032b53cc9fd355e55c8f07d95ef09d45675a",
+    "source_blueprint_xyz": [
+      12,
+      31,
+      13
+    ],
+    "data_version": 3337,
+    "occupied": 666,
+    "occupied_bbox_xyz": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        11,
+        30,
+        12
+      ]
+    ],
+    "types": 25,
+    "width_height_depth": [
+      12,
+      31,
+      13
+    ],
+    "door_count": 0,
+    "door_xyz": [],
+    "bed_heads": 0,
+    "work_or_storage_counts": {
+      "barrel": 2,
+      "cauldron": 1
+    },
+    "window_cells": 0,
+    "windows_by_y": {},
+    "detail_fraction": 0.446,
+    "section_stairs_slabs_glass": {
+      "0": [
+        8,
+        0,
+        0
+      ],
+      "1": [
+        0,
+        0,
+        0
+      ],
+      "2": [
+        0,
+        0,
+        0
+      ],
+      "3": [
+        0,
+        0,
+        0
+      ],
+      "4": [
+        0,
+        0,
+        0
+      ],
+      "5": [
+        0,
+        0,
+        0
+      ],
+      "6": [
+        0,
+        0,
+        0
+      ],
+      "7": [
+        0,
+        0,
+        0
+      ],
+      "8": [
+        0,
+        0,
+        0
+      ],
+      "9": [
+        0,
+        0,
+        0
+      ],
+      "10": [
+        0,
+        0,
+        0
+      ],
+      "11": [
+        0,
+        0,
+        0
+      ],
+      "12": [
+        0,
+        0,
+        0
+      ],
+      "13": [
+        0,
+        0,
+        0
+      ],
+      "14": [
+        0,
+        0,
+        0
+      ],
+      "15": [
+        0,
+        0,
+        0
+      ],
+      "16": [
+        0,
+        0,
+        0
+      ],
+      "17": [
+        0,
+        0,
+        0
+      ],
+      "18": [
+        0,
+        0,
+        0
+      ],
+      "19": [
+        0,
+        0,
+        0
+      ],
+      "20": [
+        0,
+        0,
+        0
+      ],
+      "21": [
+        0,
+        0,
+        0
+      ],
+      "22": [
+        0,
+        0,
+        0
+      ],
+      "23": [
+        0,
+        0,
+        0
+      ],
+      "24": [
+        0,
+        0,
+        0
+      ],
+      "25": [
+        4,
+        0,
+        0
+      ],
+      "26": [
+        0,
+        0,
+        0
+      ],
+      "27": [
+        0,
+        0,
+        0
+      ],
+      "28": [
+        0,
+        8,
+        0
+      ],
+      "29": [
+        0,
+        14,
+        0
+      ],
+      "30": [
+        0,
+        18,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "dark_oak_leaves",
+        179
+      ],
+      [
+        "dark_oak_log",
+        74
+      ],
+      [
+        "spruce_fence_gate",
+        72
+      ],
+      [
+        "grass_block",
+        48
+      ],
+      [
+        "spruce_slab",
+        40
+      ],
+      [
+        "spruce_trapdoor",
+        37
+      ],
+      [
+        "dark_oak_fence",
+        31
+      ],
+      [
+        "stripped_dark_oak_log",
+        26
+      ],
+      [
+        "ladder",
+        26
+      ],
+      [
+        "spruce_fence",
+        23
+      ]
+    ]
+  },
+  "data/trek/structure/overworld/medium/street_vendor_stall.nbt": {
+    "archive": "Trek B0.6.2.1",
+    "raw_nbt_sha256": "128eb2eec6eb734afd2ba3002b217906553d5172949067afe28cbdc0beb15a5e",
+    "source_blueprint_xyz": [
+      11,
+      9,
+      8
+    ],
+    "data_version": 3337,
+    "occupied": 186,
+    "occupied_bbox_xyz": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        8,
+        7
+      ]
+    ],
+    "types": 16,
+    "width_height_depth": [
+      11,
+      9,
+      8
+    ],
+    "door_count": 0,
+    "door_xyz": [],
+    "bed_heads": 0,
+    "work_or_storage_counts": {},
+    "window_cells": 0,
+    "windows_by_y": {},
+    "detail_fraction": 0.323,
+    "section_stairs_slabs_glass": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        4,
+        0,
+        0
+      ],
+      "2": [
+        11,
+        2,
+        0
+      ],
+      "3": [
+        10,
+        4,
+        0
+      ],
+      "4": [
+        0,
+        1,
+        0
+      ],
+      "5": [
+        0,
+        0,
+        0
+      ],
+      "6": [
+        0,
+        0,
+        0
+      ],
+      "7": [
+        0,
+        0,
+        0
+      ],
+      "8": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "grass_block",
+        40
+      ],
+      [
+        "birch_planks",
+        26
+      ],
+      [
+        "cyan_wool",
+        26
+      ],
+      [
+        "dirt",
+        24
+      ],
+      [
+        "birch_fence",
+        16
+      ],
+      [
+        "spruce_stairs",
+        16
+      ],
+      [
+        "oak_fence_gate",
+        9
+      ],
+      [
+        "birch_stairs",
+        9
+      ],
+      [
+        "birch_slab",
+        7
+      ],
+      [
+        "black_wool",
+        4
+      ]
+    ]
+  },
+  "data/trek/structure/overworld/rare/villager_castle.nbt": {
+    "archive": "Trek B0.6.2.1",
+    "raw_nbt_sha256": "1ebb1e49cf1a5190fd0a9a6711458c5426d73e8682063f688634377570ed2d06",
+    "source_blueprint_xyz": [
+      75,
+      56,
+      65
+    ],
+    "data_version": 3337,
+    "occupied": 46842,
+    "occupied_bbox_xyz": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        74,
+        55,
+        64
+      ]
+    ],
+    "types": 117,
+    "width_height_depth": [
+      75,
+      56,
+      65
+    ],
+    "door_count": 10,
+    "door_xyz": [
+      [
+        23,
+        1,
+        43
+      ],
+      [
+        24,
+        1,
+        43
+      ],
+      [
+        49,
+        1,
+        42
+      ],
+      [
+        49,
+        1,
+        43
+      ],
+      [
+        59,
+        1,
+        19
+      ],
+      [
+        60,
+        1,
+        19
+      ],
+      [
+        62,
+        1,
+        17
+      ],
+      [
+        40,
+        3,
+        24
+      ],
+      [
+        41,
+        3,
+        24
+      ],
+      [
+        48,
+        3,
+        20
+      ]
+    ],
+    "bed_heads": 2,
+    "work_or_storage_counts": {
+      "barrel": 346,
+      "blast_furnace": 5,
+      "brewing_stand": 7,
+      "cauldron": 1,
+      "composter": 2,
+      "fletching_table": 2,
+      "furnace": 17,
+      "grindstone": 3,
+      "smoker": 4,
+      "water_cauldron": 3
+    },
+    "window_cells": 0,
+    "windows_by_y": {},
+    "detail_fraction": 0.062,
+    "section_stairs_slabs_glass": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        103,
+        78,
+        0
+      ],
+      "2": [
+        2,
+        0,
+        0
+      ],
+      "3": [
+        37,
+        23,
+        0
+      ],
+      "4": [
+        20,
+        32,
+        0
+      ],
+      "5": [
+        17,
+        20,
+        0
+      ],
+      "6": [
+        21,
+        59,
+        0
+      ],
+      "7": [
+        10,
+        13,
+        0
+      ],
+      "8": [
+        32,
+        20,
+        0
+      ],
+      "9": [
+        17,
+        18,
+        0
+      ],
+      "10": [
+        40,
+        17,
+        0
+      ],
+      "11": [
+        31,
+        4,
+        0
+      ],
+      "12": [
+        7,
+        3,
+        0
+      ],
+      "13": [
+        6,
+        3,
+        0
+      ],
+      "14": [
+        16,
+        17,
+        0
+      ],
+      "15": [
+        4,
+        49,
+        0
+      ],
+      "16": [
+        23,
+        25,
+        0
+      ],
+      "17": [
+        8,
+        10,
+        0
+      ],
+      "18": [
+        38,
+        57,
+        0
+      ],
+      "19": [
+        8,
+        12,
+        0
+      ],
+      "20": [
+        92,
+        38,
+        0
+      ],
+      "21": [
+        83,
+        8,
+        0
+      ],
+      "22": [
+        4,
+        5,
+        0
+      ],
+      "23": [
+        34,
+        27,
+        0
+      ],
+      "24": [
+        51,
+        2,
+        0
+      ],
+      "25": [
+        5,
+        0,
+        0
+      ],
+      "26": [
+        41,
+        29,
+        0
+      ],
+      "27": [
+        0,
+        5,
+        0
+      ],
+      "28": [
+        0,
+        1,
+        0
+      ],
+      "29": [
+        8,
+        11,
+        0
+      ],
+      "30": [
+        8,
+        24,
+        0
+      ],
+      "31": [
+        10,
+        34,
+        0
+      ],
+      "32": [
+        9,
+        35,
+        0
+      ],
+      "33": [
+        4,
+        2,
+        0
+      ],
+      "34": [
+        4,
+        44,
+        0
+      ],
+      "35": [
+        4,
+        4,
+        0
+      ],
+      "36": [
+        4,
+        2,
+        0
+      ],
+      "37": [
+        0,
+        0,
+        0
+      ],
+      "38": [
+        4,
+        0,
+        0
+      ],
+      "39": [
+        0,
+        0,
+        0
+      ],
+      "40": [
+        0,
+        0,
+        0
+      ],
+      "41": [
+        0,
+        0,
+        0
+      ],
+      "42": [
+        0,
+        0,
+        0
+      ],
+      "43": [
+        0,
+        0,
+        0
+      ],
+      "44": [
+        4,
+        0,
+        0
+      ],
+      "45": [
+        0,
+        0,
+        0
+      ],
+      "46": [
+        0,
+        0,
+        0
+      ],
+      "47": [
+        4,
+        0,
+        0
+      ],
+      "48": [
+        0,
+        0,
+        0
+      ],
+      "49": [
+        2,
+        0,
+        0
+      ],
+      "50": [
+        0,
+        0,
+        0
+      ],
+      "51": [
+        0,
+        0,
+        0
+      ],
+      "52": [
+        0,
+        0,
+        0
+      ],
+      "53": [
+        2,
+        11,
+        0
+      ],
+      "54": [
+        2,
+        6,
+        0
+      ],
+      "55": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "stone",
+        15039
+      ],
+      [
+        "spruce_planks",
+        3447
+      ],
+      [
+        "cracked_stone_bricks",
+        2858
+      ],
+      [
+        "stone_bricks",
+        2760
+      ],
+      [
+        "cobblestone",
+        2602
+      ],
+      [
+        "tuff",
+        2584
+      ],
+      [
+        "mossy_cobblestone",
+        2257
+      ],
+      [
+        "stripped_spruce_wood",
+        2095
+      ],
+      [
+        "dirt",
+        2004
+      ],
+      [
+        "grass_block",
+        1562
+      ]
+    ]
+  },
+  "data/trek/structure/overworld/rare/wooden_manor.nbt": {
+    "archive": "Trek B0.6.2.1",
+    "raw_nbt_sha256": "e79c6ff2da3137d9c3253eeac27283936a846baea2b5946d59649a461c6d4cdc",
+    "source_blueprint_xyz": [
+      29,
+      46,
+      48
+    ],
+    "data_version": 3337,
+    "occupied": 10525,
+    "occupied_bbox_xyz": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        28,
+        45,
+        46
+      ]
+    ],
+    "types": 130,
+    "width_height_depth": [
+      29,
+      46,
+      47
+    ],
+    "door_count": 11,
+    "door_xyz": [
+      [
+        5,
+        1,
+        32
+      ],
+      [
+        5,
+        1,
+        33
+      ],
+      [
+        6,
+        1,
+        21
+      ],
+      [
+        8,
+        1,
+        18
+      ],
+      [
+        14,
+        1,
+        36
+      ],
+      [
+        20,
+        1,
+        18
+      ],
+      [
+        22,
+        1,
+        21
+      ],
+      [
+        23,
+        1,
+        32
+      ],
+      [
+        23,
+        1,
+        33
+      ],
+      [
+        9,
+        8,
+        21
+      ],
+      [
+        19,
+        8,
+        21
+      ]
+    ],
+    "bed_heads": 4,
+    "work_or_storage_counts": {
+      "barrel": 100,
+      "blast_furnace": 2,
+      "composter": 8,
+      "furnace": 4,
+      "grindstone": 1,
+      "lectern": 8,
+      "smoker": 2,
+      "water_cauldron": 2
+    },
+    "window_cells": 0,
+    "windows_by_y": {},
+    "detail_fraction": 0.373,
+    "section_stairs_slabs_glass": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        84,
+        89,
+        0
+      ],
+      "2": [
+        37,
+        30,
+        0
+      ],
+      "3": [
+        33,
+        51,
+        0
+      ],
+      "4": [
+        74,
+        24,
+        0
+      ],
+      "5": [
+        24,
+        184,
+        0
+      ],
+      "6": [
+        81,
+        95,
+        0
+      ],
+      "7": [
+        76,
+        67,
+        0
+      ],
+      "8": [
+        18,
+        34,
+        0
+      ],
+      "9": [
+        24,
+        18,
+        0
+      ],
+      "10": [
+        27,
+        13,
+        0
+      ],
+      "11": [
+        21,
+        68,
+        0
+      ],
+      "12": [
+        83,
+        70,
+        0
+      ],
+      "13": [
+        49,
+        17,
+        0
+      ],
+      "14": [
+        39,
+        59,
+        0
+      ],
+      "15": [
+        26,
+        7,
+        0
+      ],
+      "16": [
+        24,
+        38,
+        0
+      ],
+      "17": [
+        29,
+        17,
+        0
+      ],
+      "18": [
+        51,
+        27,
+        0
+      ],
+      "19": [
+        52,
+        47,
+        0
+      ],
+      "20": [
+        24,
+        36,
+        0
+      ],
+      "21": [
+        40,
+        18,
+        0
+      ],
+      "22": [
+        52,
+        6,
+        0
+      ],
+      "23": [
+        50,
+        14,
+        0
+      ],
+      "24": [
+        89,
+        12,
+        0
+      ],
+      "25": [
+        27,
+        30,
+        0
+      ],
+      "26": [
+        95,
+        26,
+        0
+      ],
+      "27": [
+        24,
+        14,
+        0
+      ],
+      "28": [
+        56,
+        38,
+        0
+      ],
+      "29": [
+        23,
+        74,
+        0
+      ],
+      "30": [
+        12,
+        0,
+        0
+      ],
+      "31": [
+        1,
+        14,
+        0
+      ],
+      "32": [
+        27,
+        3,
+        0
+      ],
+      "33": [
+        23,
+        16,
+        0
+      ],
+      "34": [
+        1,
+        14,
+        0
+      ],
+      "35": [
+        28,
+        11,
+        0
+      ],
+      "36": [
+        1,
+        2,
+        0
+      ],
+      "37": [
+        0,
+        0,
+        0
+      ],
+      "38": [
+        0,
+        0,
+        0
+      ],
+      "39": [
+        0,
+        0,
+        0
+      ],
+      "40": [
+        0,
+        0,
+        0
+      ],
+      "41": [
+        4,
+        0,
+        0
+      ],
+      "42": [
+        0,
+        0,
+        0
+      ],
+      "43": [
+        0,
+        0,
+        0
+      ],
+      "44": [
+        0,
+        0,
+        0
+      ],
+      "45": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "oak_log",
+        846
+      ],
+      [
+        "spruce_stairs",
+        820
+      ],
+      [
+        "spruce_trapdoor",
+        626
+      ],
+      [
+        "grass_block",
+        618
+      ],
+      [
+        "mangrove_log",
+        582
+      ],
+      [
+        "spruce_slab",
+        514
+      ],
+      [
+        "stripped_spruce_log",
+        353
+      ],
+      [
+        "netherrack",
+        349
+      ],
+      [
+        "mangrove_slab",
+        340
+      ],
+      [
+        "dirt",
+        310
+      ]
+    ]
+  },
+  "port:harbor_smokery": {
+    "archive": "port-reference.zip",
+    "crop": [
+      -314,
+      63,
+      -110,
+      -307,
+      69,
+      -100
+    ],
+    "floor_y": 63,
+    "occupied": 286,
+    "occupied_bbox_xyz": [
+      [
+        -314,
+        63,
+        -110
+      ],
+      [
+        -307,
+        69,
+        -100
+      ]
+    ],
+    "types": 31,
+    "width_height_depth": [
+      8,
+      7,
+      11
+    ],
+    "door_count": 1,
+    "door_xyz": [
+      [
+        -310,
+        64,
+        -102
+      ]
+    ],
+    "bed_heads": 1,
+    "work_or_storage_counts": {
+      "barrel": 6,
+      "cartography_table": 1,
+      "composter": 1,
+      "crafting_table": 1,
+      "loom": 1,
+      "smoker": 2
+    },
+    "window_cells": 4,
+    "windows_by_y": {
+      "65": 3,
+      "66": 1
+    },
+    "detail_fraction": 0.559,
+    "section_stairs_slabs_glass": {
+      "63": [
+        2,
+        17,
+        0
+      ],
+      "64": [
+        0,
+        3,
+        0
+      ],
+      "65": [
+        0,
+        0,
+        3
+      ],
+      "66": [
+        22,
+        0,
+        1
+      ],
+      "67": [
+        32,
+        0,
+        0
+      ],
+      "68": [
+        32,
+        0,
+        0
+      ],
+      "69": [
+        8,
+        14,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "mud_brick_stairs",
+        59
+      ],
+      [
+        "waxed_exposed_cut_copper_stairs",
+        35
+      ],
+      [
+        "polished_andesite",
+        28
+      ],
+      [
+        "stone_bricks",
+        27
+      ],
+      [
+        "cobblestone",
+        26
+      ],
+      [
+        "stripped_spruce_log",
+        16
+      ],
+      [
+        "dark_oak_slab",
+        14
+      ],
+      [
+        "spruce_fence",
+        12
+      ],
+      [
+        "mud_brick_slab",
+        9
+      ],
+      [
+        "barrel",
+        6
+      ]
+    ]
+  },
+  "port:coppersmith_cottage": {
+    "archive": "port-reference.zip",
+    "crop": [
+      -302,
+      63,
+      -116,
+      -292,
+      70,
+      -109
+    ],
+    "floor_y": 63,
+    "occupied": 288,
+    "occupied_bbox_xyz": [
+      [
+        -302,
+        63,
+        -116
+      ],
+      [
+        -292,
+        70,
+        -109
+      ]
+    ],
+    "types": 31,
+    "width_height_depth": [
+      11,
+      8,
+      8
+    ],
+    "door_count": 1,
+    "door_xyz": [
+      [
+        -300,
+        64,
+        -112
+      ]
+    ],
+    "bed_heads": 1,
+    "work_or_storage_counts": {
+      "barrel": 6,
+      "blast_furnace": 2,
+      "cartography_table": 1,
+      "composter": 1,
+      "crafting_table": 1
+    },
+    "window_cells": 3,
+    "windows_by_y": {
+      "65": 2,
+      "66": 1
+    },
+    "detail_fraction": 0.597,
+    "section_stairs_slabs_glass": {
+      "63": [
+        2,
+        18,
+        0
+      ],
+      "64": [
+        0,
+        4,
+        0
+      ],
+      "65": [
+        0,
+        1,
+        2
+      ],
+      "66": [
+        22,
+        1,
+        1
+      ],
+      "67": [
+        32,
+        0,
+        0
+      ],
+      "68": [
+        31,
+        0,
+        0
+      ],
+      "69": [
+        8,
+        14,
+        0
+      ],
+      "70": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "mud_brick_stairs",
+        56
+      ],
+      [
+        "waxed_exposed_cut_copper_stairs",
+        37
+      ],
+      [
+        "polished_andesite",
+        29
+      ],
+      [
+        "stone_bricks",
+        27
+      ],
+      [
+        "cobblestone",
+        22
+      ],
+      [
+        "stripped_spruce_log",
+        16
+      ],
+      [
+        "dark_oak_slab",
+        14
+      ],
+      [
+        "spruce_trapdoor",
+        13
+      ],
+      [
+        "spruce_fence",
+        12
+      ],
+      [
+        "mud_brick_slab",
+        9
+      ]
+    ]
+  },
+  "port:quayside_market_row": {
+    "archive": "port-reference.zip",
+    "crop": [
+      -333,
+      63,
+      -44,
+      -319,
+      73,
+      -38
+    ],
+    "floor_y": 63,
+    "occupied": 589,
+    "occupied_bbox_xyz": [
+      [
+        -333,
+        63,
+        -44
+      ],
+      [
+        -319,
+        73,
+        -38
+      ]
+    ],
+    "types": 39,
+    "width_height_depth": [
+      15,
+      11,
+      7
+    ],
+    "door_count": 1,
+    "door_xyz": [
+      [
+        -330,
+        64,
+        -39
+      ]
+    ],
+    "bed_heads": 3,
+    "work_or_storage_counts": {
+      "barrel": 12,
+      "crafting_table": 3,
+      "grindstone": 1,
+      "smoker": 1
+    },
+    "window_cells": 3,
+    "windows_by_y": {
+      "65": 3
+    },
+    "detail_fraction": 0.216,
+    "section_stairs_slabs_glass": {
+      "63": [
+        0,
+        8,
+        0
+      ],
+      "64": [
+        2,
+        1,
+        0
+      ],
+      "65": [
+        2,
+        0,
+        3
+      ],
+      "66": [
+        2,
+        0,
+        0
+      ],
+      "67": [
+        2,
+        4,
+        0
+      ],
+      "68": [
+        0,
+        0,
+        0
+      ],
+      "69": [
+        0,
+        0,
+        0
+      ],
+      "70": [
+        0,
+        0,
+        0
+      ],
+      "71": [
+        0,
+        0,
+        0
+      ],
+      "72": [
+        0,
+        0,
+        0
+      ],
+      "73": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "stripped_birch_wood",
+        90
+      ],
+      [
+        "spruce_planks",
+        40
+      ],
+      [
+        "spruce_wood",
+        38
+      ],
+      [
+        "red_wool",
+        31
+      ],
+      [
+        "stone_brick_wall",
+        29
+      ],
+      [
+        "gravel",
+        28
+      ],
+      [
+        "coarse_dirt",
+        28
+      ],
+      [
+        "spruce_log",
+        27
+      ],
+      [
+        "white_wool",
+        26
+      ],
+      [
+        "dirt",
+        25
+      ]
+    ]
+  },
+  "fantasy:posting_inn": {
+    "archive": "fantasy-reference.zip",
+    "crop_rectangles_xz": [
+      [
+        1494,
+        1415,
+        1509,
+        1429
+      ]
+    ],
+    "crop_floor_ceil": [
+      63,
+      88
+    ],
+    "occupied": 1642,
+    "occupied_bbox_xyz": [
+      [
+        1494,
+        63,
+        1415
+      ],
+      [
+        1509,
+        81,
+        1429
+      ]
+    ],
+    "types": 72,
+    "width_height_depth": [
+      16,
+      19,
+      15
+    ],
+    "door_count": 11,
+    "door_xyz": [
+      [
+        1502,
+        69,
+        1422
+      ],
+      [
+        1497,
+        68,
+        1419
+      ],
+      [
+        1501,
+        64,
+        1420
+      ],
+      [
+        1506,
+        68,
+        1419
+      ],
+      [
+        1502,
+        69,
+        1424
+      ],
+      [
+        1505,
+        69,
+        1424
+      ],
+      [
+        1497,
+        68,
+        1420
+      ],
+      [
+        1498,
+        69,
+        1424
+      ],
+      [
+        1502,
+        69,
+        1421
+      ],
+      [
+        1506,
+        68,
+        1420
+      ],
+      [
+        1502,
+        64,
+        1420
+      ]
+    ],
+    "bed_heads": 5,
+    "work_or_storage_counts": {
+      "barrel": 5,
+      "smoker": 2
+    },
+    "window_cells": 46,
+    "windows_by_y": {
+      "65": 14,
+      "66": 14,
+      "70": 10,
+      "74": 2,
+      "69": 2,
+      "71": 4
+    },
+    "detail_fraction": 0.202,
+    "section_stairs_slabs_glass": {
+      "63": [
+        0,
+        0,
+        0
+      ],
+      "64": [
+        37,
+        7,
+        0
+      ],
+      "65": [
+        3,
+        5,
+        14
+      ],
+      "66": [
+        2,
+        3,
+        14
+      ],
+      "67": [
+        5,
+        25,
+        0
+      ],
+      "68": [
+        13,
+        4,
+        0
+      ],
+      "69": [
+        17,
+        1,
+        2
+      ],
+      "70": [
+        8,
+        0,
+        10
+      ],
+      "71": [
+        7,
+        1,
+        4
+      ],
+      "72": [
+        22,
+        0,
+        0
+      ],
+      "73": [
+        6,
+        0,
+        0
+      ],
+      "74": [
+        0,
+        0,
+        2
+      ],
+      "75": [
+        4,
+        0,
+        0
+      ],
+      "76": [
+        0,
+        0,
+        0
+      ],
+      "77": [
+        6,
+        0,
+        0
+      ],
+      "78": [
+        0,
+        0,
+        0
+      ],
+      "79": [
+        0,
+        0,
+        0
+      ],
+      "80": [
+        0,
+        0,
+        0
+      ],
+      "81": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "spruce_wood",
+        218
+      ],
+      [
+        "dark_oak_planks",
+        162
+      ],
+      [
+        "stripped_spruce_wood",
+        109
+      ],
+      [
+        "warped_wart_block",
+        84
+      ],
+      [
+        "warped_planks",
+        83
+      ],
+      [
+        "dark_oak_stairs",
+        72
+      ],
+      [
+        "grass_block",
+        67
+      ],
+      [
+        "stripped_warped_hyphae",
+        61
+      ],
+      [
+        "dirt",
+        56
+      ],
+      [
+        "prismarine",
+        47
+      ]
+    ]
+  },
+  "fantasy:forge_court": {
+    "archive": "fantasy-reference.zip",
+    "crop_rectangles_xz": [
+      [
+        1550,
+        1360,
+        1568,
+        1373
+      ],
+      [
+        1556,
+        1372,
+        1565,
+        1384
+      ]
+    ],
+    "crop_floor_ceil": [
+      65,
+      86
+    ],
+    "occupied": 1893,
+    "occupied_bbox_xyz": [
+      [
+        1550,
+        65,
+        1360
+      ],
+      [
+        1568,
+        84,
+        1384
+      ]
+    ],
+    "types": 78,
+    "width_height_depth": [
+      19,
+      20,
+      25
+    ],
+    "door_count": 10,
+    "door_xyz": [
+      [
+        1556,
+        71,
+        1365
+      ],
+      [
+        1552,
+        66,
+        1367
+      ],
+      [
+        1561,
+        65,
+        1373
+      ],
+      [
+        1565,
+        66,
+        1365
+      ],
+      [
+        1557,
+        71,
+        1365
+      ],
+      [
+        1563,
+        66,
+        1365
+      ],
+      [
+        1566,
+        66,
+        1367
+      ],
+      [
+        1558,
+        71,
+        1365
+      ],
+      [
+        1560,
+        65,
+        1373
+      ],
+      [
+        1560,
+        71,
+        1368
+      ]
+    ],
+    "bed_heads": 3,
+    "work_or_storage_counts": {
+      "barrel": 3,
+      "blast_furnace": 1,
+      "cauldron": 1,
+      "smoker": 1,
+      "stonecutter": 1,
+      "water_cauldron": 1
+    },
+    "window_cells": 26,
+    "windows_by_y": {
+      "67": 8,
+      "68": 8,
+      "73": 3,
+      "74": 4,
+      "75": 2,
+      "76": 1
+    },
+    "detail_fraction": 0.211,
+    "section_stairs_slabs_glass": {
+      "65": [
+        9,
+        0,
+        0
+      ],
+      "66": [
+        12,
+        0,
+        0
+      ],
+      "67": [
+        5,
+        8,
+        8
+      ],
+      "68": [
+        7,
+        3,
+        8
+      ],
+      "69": [
+        4,
+        140,
+        0
+      ],
+      "70": [
+        5,
+        3,
+        0
+      ],
+      "71": [
+        11,
+        8,
+        0
+      ],
+      "72": [
+        10,
+        1,
+        0
+      ],
+      "73": [
+        5,
+        2,
+        3
+      ],
+      "74": [
+        11,
+        0,
+        4
+      ],
+      "75": [
+        0,
+        0,
+        2
+      ],
+      "76": [
+        9,
+        0,
+        1
+      ],
+      "77": [
+        0,
+        0,
+        0
+      ],
+      "78": [
+        4,
+        0,
+        0
+      ],
+      "79": [
+        0,
+        0,
+        0
+      ],
+      "80": [
+        6,
+        0,
+        0
+      ],
+      "81": [
+        0,
+        0,
+        0
+      ],
+      "82": [
+        0,
+        0,
+        0
+      ],
+      "83": [
+        0,
+        0,
+        0
+      ],
+      "84": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "spruce_wood",
+        256
+      ],
+      [
+        "spruce_planks",
+        193
+      ],
+      [
+        "spruce_slab",
+        158
+      ],
+      [
+        "resin_bricks",
+        94
+      ],
+      [
+        "andesite",
+        84
+      ],
+      [
+        "resin_block",
+        73
+      ],
+      [
+        "cobblestone",
+        73
+      ],
+      [
+        "orange_concrete",
+        72
+      ],
+      [
+        "stone_bricks",
+        72
+      ],
+      [
+        "orange_wool",
+        56
+      ]
+    ]
+  },
+  "fantasy:cloth_exchange": {
+    "archive": "fantasy-reference.zip",
+    "crop_rectangles_xz": [
+      [
+        1540,
+        1311,
+        1551,
+        1323
+      ],
+      [
+        1550,
+        1313,
+        1558,
+        1321
+      ],
+      [
+        1536,
+        1320,
+        1557,
+        1332
+      ],
+      [
+        1539,
+        1330,
+        1553,
+        1341
+      ]
+    ],
+    "crop_floor_ceil": [
+      66,
+      90
+    ],
+    "occupied": 4392,
+    "occupied_bbox_xyz": [
+      [
+        1536,
+        66,
+        1311
+      ],
+      [
+        1558,
+        90,
+        1341
+      ]
+    ],
+    "types": 116,
+    "width_height_depth": [
+      23,
+      25,
+      31
+    ],
+    "door_count": 13,
+    "door_xyz": [
+      [
+        1550,
+        73,
+        1318
+      ],
+      [
+        1546,
+        73,
+        1320
+      ],
+      [
+        1549,
+        67,
+        1330
+      ],
+      [
+        1549,
+        71,
+        1330
+      ],
+      [
+        1541,
+        67,
+        1326
+      ],
+      [
+        1546,
+        73,
+        1314
+      ],
+      [
+        1546,
+        67,
+        1313
+      ],
+      [
+        1545,
+        67,
+        1322
+      ],
+      [
+        1549,
+        67,
+        1318
+      ],
+      [
+        1548,
+        71,
+        1330
+      ],
+      [
+        1551,
+        67,
+        1335
+      ],
+      [
+        1546,
+        67,
+        1335
+      ],
+      [
+        1546,
+        71,
+        1335
+      ]
+    ],
+    "bed_heads": 0,
+    "work_or_storage_counts": {
+      "barrel": 10,
+      "cartography_table": 1,
+      "cauldron": 1,
+      "lectern": 2,
+      "loom": 7,
+      "smoker": 1
+    },
+    "window_cells": 59,
+    "windows_by_y": {
+      "74": 5,
+      "75": 7,
+      "72": 8,
+      "76": 6,
+      "77": 3,
+      "78": 2,
+      "68": 11,
+      "69": 11,
+      "79": 3,
+      "80": 3
+    },
+    "detail_fraction": 0.135,
+    "section_stairs_slabs_glass": {
+      "66": [
+        0,
+        0,
+        0
+      ],
+      "67": [
+        20,
+        5,
+        0
+      ],
+      "68": [
+        5,
+        2,
+        11
+      ],
+      "69": [
+        9,
+        2,
+        11
+      ],
+      "70": [
+        5,
+        15,
+        0
+      ],
+      "71": [
+        27,
+        10,
+        0
+      ],
+      "72": [
+        9,
+        4,
+        8
+      ],
+      "73": [
+        6,
+        21,
+        0
+      ],
+      "74": [
+        4,
+        2,
+        5
+      ],
+      "75": [
+        8,
+        1,
+        7
+      ],
+      "76": [
+        10,
+        2,
+        6
+      ],
+      "77": [
+        39,
+        13,
+        3
+      ],
+      "78": [
+        4,
+        0,
+        2
+      ],
+      "79": [
+        8,
+        0,
+        3
+      ],
+      "80": [
+        4,
+        0,
+        3
+      ],
+      "81": [
+        9,
+        0,
+        0
+      ],
+      "82": [
+        28,
+        0,
+        0
+      ],
+      "83": [
+        6,
+        0,
+        0
+      ],
+      "84": [
+        4,
+        0,
+        0
+      ],
+      "85": [
+        4,
+        0,
+        0
+      ],
+      "86": [
+        0,
+        0,
+        0
+      ],
+      "87": [
+        0,
+        0,
+        0
+      ],
+      "88": [
+        4,
+        0,
+        0
+      ],
+      "89": [
+        0,
+        0,
+        0
+      ],
+      "90": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "spruce_wood",
+        703
+      ],
+      [
+        "spruce_planks",
+        543
+      ],
+      [
+        "green_terracotta",
+        283
+      ],
+      [
+        "grass_block",
+        166
+      ],
+      [
+        "stone_bricks",
+        166
+      ],
+      [
+        "calcite",
+        157
+      ],
+      [
+        "green_concrete",
+        149
+      ],
+      [
+        "dirt",
+        141
+      ],
+      [
+        "dark_oak_stairs",
+        140
+      ],
+      [
+        "pale_oak_planks",
+        127
+      ]
+    ]
+  },
+  "fantasy:bell_chapel": {
+    "archive": "fantasy-reference.zip",
+    "crop_rectangles_xz": [
+      [
+        1567,
+        1230,
+        1590,
+        1244
+      ],
+      [
+        1566,
+        1234,
+        1570,
+        1240
+      ]
+    ],
+    "crop_floor_ceil": [
+      67,
+      106
+    ],
+    "occupied": 2152,
+    "occupied_bbox_xyz": [
+      [
+        1566,
+        67,
+        1230
+      ],
+      [
+        1590,
+        106,
+        1244
+      ]
+    ],
+    "types": 69,
+    "width_height_depth": [
+      25,
+      40,
+      15
+    ],
+    "door_count": 1,
+    "door_xyz": [
+      [
+        1567,
+        68,
+        1237
+      ]
+    ],
+    "bed_heads": 0,
+    "work_or_storage_counts": {
+      "lectern": 1
+    },
+    "window_cells": 88,
+    "windows_by_y": {
+      "69": 12,
+      "70": 14,
+      "71": 14,
+      "74": 6,
+      "77": 5,
+      "78": 7,
+      "79": 3,
+      "72": 2,
+      "73": 2,
+      "75": 2,
+      "82": 5,
+      "83": 7,
+      "84": 5,
+      "76": 3,
+      "80": 1
+    },
+    "detail_fraction": 0.209,
+    "section_stairs_slabs_glass": {
+      "67": [
+        0,
+        0,
+        0
+      ],
+      "68": [
+        45,
+        0,
+        0
+      ],
+      "69": [
+        2,
+        0,
+        12
+      ],
+      "70": [
+        0,
+        1,
+        14
+      ],
+      "71": [
+        4,
+        5,
+        14
+      ],
+      "72": [
+        12,
+        3,
+        2
+      ],
+      "73": [
+        9,
+        8,
+        2
+      ],
+      "74": [
+        4,
+        1,
+        6
+      ],
+      "75": [
+        6,
+        8,
+        2
+      ],
+      "76": [
+        6,
+        0,
+        3
+      ],
+      "77": [
+        2,
+        0,
+        5
+      ],
+      "78": [
+        4,
+        0,
+        7
+      ],
+      "79": [
+        4,
+        0,
+        3
+      ],
+      "80": [
+        6,
+        18,
+        1
+      ],
+      "81": [
+        4,
+        0,
+        0
+      ],
+      "82": [
+        4,
+        0,
+        5
+      ],
+      "83": [
+        4,
+        0,
+        7
+      ],
+      "84": [
+        4,
+        0,
+        5
+      ],
+      "85": [
+        5,
+        0,
+        0
+      ],
+      "86": [
+        0,
+        17,
+        0
+      ],
+      "87": [
+        0,
+        8,
+        0
+      ],
+      "88": [
+        0,
+        0,
+        0
+      ],
+      "89": [
+        0,
+        3,
+        0
+      ],
+      "90": [
+        0,
+        0,
+        0
+      ],
+      "91": [
+        0,
+        0,
+        0
+      ],
+      "92": [
+        0,
+        0,
+        0
+      ],
+      "93": [
+        0,
+        0,
+        0
+      ],
+      "94": [
+        0,
+        0,
+        0
+      ],
+      "95": [
+        0,
+        0,
+        0
+      ],
+      "96": [
+        0,
+        0,
+        0
+      ],
+      "97": [
+        0,
+        0,
+        0
+      ],
+      "98": [
+        0,
+        0,
+        0
+      ],
+      "99": [
+        0,
+        0,
+        0
+      ],
+      "100": [
+        0,
+        0,
+        0
+      ],
+      "101": [
+        0,
+        0,
+        0
+      ],
+      "102": [
+        0,
+        0,
+        0
+      ],
+      "103": [
+        0,
+        0,
+        0
+      ],
+      "104": [
+        0,
+        0,
+        0
+      ],
+      "105": [
+        0,
+        0,
+        0
+      ],
+      "106": [
+        0,
+        0,
+        0
+      ]
+    },
+    "materials": [
+      [
+        "stone_bricks",
+        214
+      ],
+      [
+        "spruce_wood",
+        156
+      ],
+      [
+        "black_wool",
+        129
+      ],
+      [
+        "cracked_deepslate_tiles",
+        111
+      ],
+      [
+        "obsidian",
+        110
+      ],
+      [
+        "deepslate_tiles",
+        93
+      ],
+      [
+        "deepslate_bricks",
+        88
+      ],
+      [
+        "blackstone",
+        88
+      ],
+      [
+        "grass_block",
+        84
+      ],
+      [
+        "coal_block",
+        74
+      ]
+    ]
+  }
+}

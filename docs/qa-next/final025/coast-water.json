@@ -1,0 +1,64 @@
+{
+  "jar": "3b0a1ac7bbd0d197dc2edaeeecc645ce156571fbdeb742c8ec7233d2fdc15e80",
+  "water_body_counts_at_y62_measured_inside_witness": [
+    3878,
+    448
+  ],
+  "plots": [
+    {
+      "id": "v25_rombik_dyers_lodging",
+      "at": [
+        8572,
+        65,
+        9095
+      ],
+      "parcel_water_columns_at62": 0,
+      "nearest_nonsingle_water_at62": [
+        8558,
+        9095
+      ],
+      "point_on_parcel_perimeter": [
+        8563,
+        9095
+      ],
+      "distance_xz": 5.0
+    },
+    {
+      "id": "v25_trek_tidewatch",
+      "at": [
+        8566,
+        64,
+        9023
+      ],
+      "parcel_water_columns_at62": 0,
+      "nearest_nonsingle_water_at62": [
+        8548,
+        9069
+      ],
+      "point_on_parcel_perimeter": [
+        8566,
+        9032
+      ],
+      "distance_xz": 41.15
+    },
+    {
+      "id": "v25_port_loom_court",
+      "at": [
+        8587,
+        65,
+        9089
+      ],
+      "parcel_water_columns_at62": 2,
+      "nearest_nonsingle_water_at62": [
+        8569,
+        9081
+      ],
+      "point_on_parcel_perimeter": [
+        8587,
+        9081
+      ],
+      "distance_xz": 18.0
+    }
+  ],
+  "scope": "Cosmetic one-block troughs differ from a naturally contiguous area: full saved region extent only; sea level Y62. Area may extend far outside. No claim that body is an ocean rather than lake/river."
+}

@@ -1,0 +1,165 @@
+{
+  "type": "minecraft:normal",
+  "jar_sha": "b973fe2ccde5ddff92c9fa0848b12f836ce938f6e4dd66c11d488926a34aa8f5",
+  "seed": 12345,
+  "city": [
+    13784,
+    21784
+  ],
+  "saved": {
+    "x": 13784,
+    "z": 21784,
+    "begin": 11.786,
+    "anchor_status": "minecraft:full",
+    "start_read_s": 59.161,
+    "structures": [
+      "terra_settlements:city"
+    ],
+    "type": "terra_settlements:city",
+    "homes": 103,
+    "pieces": 265,
+    "landmarks": {},
+    "piece_bounds": [
+      13698,
+      49,
+      21684,
+      13883,
+      127,
+      21881
+    ],
+    "full_bounds": [
+      856,
+      1355,
+      867,
+      1367
+    ],
+    "chunk_counts": {
+      "minecraft:full": 156
+    },
+    "block_entities": 628,
+    "cover_seconds": 14.444999999999993,
+    "located": [
+      13776,
+      21776
+    ],
+    "end": 73.631
+  },
+  "runtime": {
+    "process_peak_rss_KiB": 1282832,
+    "elapsed": 76.969,
+    "world_bytes": 10857929,
+    "environment": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    }
+  },
+  "limited_road_and_job_measurement": {
+    "residence": {
+      "residential": 103,
+      "resident_front_road_reachable": 103,
+      "resident_2high_door": 103,
+      "resident_has_reached_2high_door": 103,
+      "resident_door_and_reachable_bed_from_main_road": 103,
+      "resident_has_reachable_bed_inside": 103,
+      "resident_reachable_jobs_count": 179,
+      "resident_total_jobs_count": 179,
+      "missing_full_lots": 0
+    },
+    "total_cells": 5413,
+    "clear": 5350,
+    "disconnected_clear": 6,
+    "model_intrusions": 0,
+    "overlap_voxels": 0,
+    "overlap_core_footprint": 0
+  },
+  "all_res_identifiers": {
+    "v22_row_guild_24": 5,
+    "v22_row_guild_02": 5,
+    "v22_row_guild_26": 5,
+    "v22_row_guild_01": 5,
+    "v22_row_guild_05": 5,
+    "v22_row_guild_09": 5,
+    "v22_row_guild_18": 1,
+    "v22_row_guild_07": 5,
+    "v22_row_guild_16": 1,
+    "v22_row_guild_13": 5,
+    "v22_row_guild_25": 5,
+    "v22_guild_14": 1,
+    "v22_row_guild_00": 2,
+    "v22_row_guild_22": 2,
+    "v22_row_guild_20": 2,
+    "v22_row_guild_23": 2,
+    "v22_guild_06": 1,
+    "v22_row_guild_19": 2,
+    "v22_guild_00": 4,
+    "v22_row_guild_17": 1,
+    "v22_guild_21": 4,
+    "v22_guild_13": 3,
+    "v22_guild_12": 4,
+    "v22_guild_23": 2,
+    "v22_guild_22": 2,
+    "v22_guild_19": 3,
+    "v22_guild_09": 1,
+    "v22_guild_20": 3,
+    "v22_guild_17": 2,
+    "v22_guild_25": 2,
+    "v22_guild_18": 2,
+    "v22_guild_16": 2,
+    "v22_guild_07": 2,
+    "v22_guild_04": 1,
+    "v22_guild_24": 1,
+    "v22_guild_26": 1,
+    "v22_guild_01": 1,
+    "v22_guild_02": 1,
+    "v22_guild_05": 1,
+    "v22_guild_08": 1
+  },
+  "radial": [
+    {
+      "radius": [
+        0,
+        32
+      ],
+      "full_columns": 3205,
+      "area": 3205,
+      "roofed_pct": 26.4,
+      "connected_walk_pct": 22.7,
+      "doors": 8
+    },
+    {
+      "radius": [
+        32,
+        65
+      ],
+      "full_columns": 10032,
+      "area": 10032,
+      "roofed_pct": 28.8,
+      "connected_walk_pct": 18.6,
+      "doors": 41
+    },
+    {
+      "radius": [
+        65,
+        95
+      ],
+      "full_columns": 15096,
+      "area": 15096,
+      "roofed_pct": 19.7,
+      "connected_walk_pct": 16.0,
+      "doors": 44
+    }
+  ],
+  "native_static_shape_walk": {
+    "unknown_states": [],
+    "residences": 103,
+    "with_approachable_bed": 103,
+    "total_beds": 143,
+    "reached_beds": 143,
+    "total_work_or_utility": 539,
+    "reached_work_or_utility": 539,
+    "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60\u00d71.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it.",
+    "civic_shapes": []
+  }
+}

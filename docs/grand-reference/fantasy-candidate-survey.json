@@ -1,0 +1,186 @@
+{
+  "map": "fantasy",
+  "query_world_bounds_xz": [
+    1460,
+    1190,
+    1620,
+    1460
+  ],
+  "source_y_range": [
+    60,
+    120
+  ],
+  "groups": [
+    {
+      "bed_heads": 3,
+      "bbox_beds_xyz": [
+        [
+          1567,
+          69,
+          1420
+        ],
+        [
+          1569,
+          69,
+          1420
+        ]
+      ],
+      "doors_near_6": 9,
+      "jobs_near_6": {
+        "smoker": 1,
+        "cauldron": 1
+      }
+    },
+    {
+      "bed_heads": 5,
+      "bbox_beds_xyz": [
+        [
+          1498,
+          68,
+          1417
+        ],
+        [
+          1505,
+          69,
+          1421
+        ]
+      ],
+      "doors_near_6": 11,
+      "jobs_near_6": {
+        "smoker": 2
+      }
+    },
+    {
+      "bed_heads": 3,
+      "bbox_beds_xyz": [
+        [
+          1517,
+          69,
+          1377
+        ],
+        [
+          1519,
+          69,
+          1377
+        ]
+      ],
+      "doors_near_6": 1,
+      "jobs_near_6": {}
+    },
+    {
+      "bed_heads": 3,
+      "bbox_beds_xyz": [
+        [
+          1503,
+          68,
+          1388
+        ],
+        [
+          1503,
+          68,
+          1390
+        ]
+      ],
+      "doors_near_6": 3,
+      "jobs_near_6": {
+        "smoker": 1,
+        "cauldron": 1
+      }
+    },
+    {
+      "bed_heads": 3,
+      "bbox_beds_xyz": [
+        [
+          1564,
+          71,
+          1366
+        ],
+        [
+          1564,
+          71,
+          1368
+        ]
+      ],
+      "doors_near_6": 7,
+      "jobs_near_6": {
+        "smoker": 1
+      }
+    },
+    {
+      "bed_heads": 3,
+      "bbox_beds_xyz": [
+        [
+          1589,
+          77,
+          1280
+        ],
+        [
+          1591,
+          77,
+          1280
+        ]
+      ],
+      "doors_near_6": 7,
+      "jobs_near_6": {
+        "smoker": 2
+      }
+    },
+    {
+      "bed_heads": 1,
+      "bbox_beds_xyz": [
+        [
+          1531,
+          72,
+          1292
+        ],
+        [
+          1531,
+          72,
+          1292
+        ]
+      ],
+      "doors_near_6": 6,
+      "jobs_near_6": {
+        "smoker": 1
+      }
+    },
+    {
+      "bed_heads": 1,
+      "bbox_beds_xyz": [
+        [
+          1505,
+          86,
+          1279
+        ],
+        [
+          1505,
+          86,
+          1279
+        ]
+      ],
+      "doors_near_6": 1,
+      "jobs_near_6": {
+        "lectern": 1,
+        "brewing_stand": 1,
+        "water_cauldron": 1
+      }
+    },
+    {
+      "bed_heads": 3,
+      "bbox_beds_xyz": [
+        [
+          1548,
+          72,
+          1260
+        ],
+        [
+          1550,
+          72,
+          1260
+        ]
+      ],
+      "doors_near_6": 5,
+      "jobs_near_6": {}
+    }
+  ]
+}

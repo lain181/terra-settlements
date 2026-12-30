@@ -1,0 +1,7 @@
+[
+ {"name":"01-abbey-from-the-trades","eyeXZ":[-3034,2182],"target":[-2997,-51,2172],"height":57,"far":70,"fov":79},
+ {"name":"02-fondaco-from-market","eyeXZ":[-2999,2193],"target":[-2993,-53,2221],"height":39,"far":62,"fov":80},
+ {"name":"03-between-abbey-and-fondaco","eyeXZ":[-3027,2203],"target":[-2985,-55,2189],"height":53,"far":70,"fov":87},
+ {"name":"04-church-door-in-the-lane","eyeXZ":[-3018,2173],"target":[-2999,-53,2170],"height":47,"far":44,"fov":83},
+ {"name":"05-warehouse-yard-arrival","eyeXZ":[-2995,2208],"target":[-2990,-54,2235],"height":34,"far":42,"fov":79}
+]

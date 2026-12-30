@@ -1,0 +1,311 @@
+{
+  "type": "minecraft:flat",
+  "jar_sha": "b973fe2ccde5ddff92c9fa0848b12f836ce938f6e4dd66c11d488926a34aa8f5",
+  "seed": 12345,
+  "city": [
+    -3032,
+    2200
+  ],
+  "saved": {
+    "x": -3032,
+    "z": 2200,
+    "begin": 8.993,
+    "anchor_status": "minecraft:full",
+    "start_read_s": 13.114,
+    "structures": [
+      "terra_settlements:city"
+    ],
+    "type": "terra_settlements:city",
+    "homes": 187,
+    "pieces": 606,
+    "landmarks": {
+      "v07_24_cathedral": 1,
+      "v07_24_palace": 1,
+      "v07_24_court": 1,
+      "v07_24_exchange": 1
+    },
+    "piece_bounds": [
+      -3164,
+      -74,
+      2068,
+      -2900,
+      23,
+      2332
+    ],
+    "full_bounds": [
+      -198,
+      129,
+      -182,
+      145
+    ],
+    "chunk_counts": {
+      "minecraft:full": 289
+    },
+    "block_entities": 1020,
+    "cover_seconds": 16.622,
+    "located": [
+      -3040,
+      2192
+    ],
+    "end": 29.762
+  },
+  "runtime": {
+    "process_peak_rss_KiB": 1152444,
+    "elapsed": 32.372,
+    "world_bytes": 11341303,
+    "environment": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    }
+  },
+  "limited_road_and_job_measurement": {
+    "residence": {
+      "missing_full_lots": 0,
+      "residential": 187,
+      "resident_front_road_reachable": 187,
+      "resident_2high_door": 187,
+      "resident_has_reached_2high_door": 187,
+      "resident_door_and_reachable_bed_from_main_road": 187,
+      "resident_has_reachable_bed_inside": 187,
+      "resident_reachable_jobs_count": 336,
+      "resident_total_jobs_count": 336
+    },
+    "total_cells": 13444,
+    "clear": 13444,
+    "disconnected_clear": 0,
+    "model_intrusions": 0,
+    "overlap_voxels": 0,
+    "overlap_core_footprint": 0
+  },
+  "all_res_identifiers": {
+    "v07_23_croft_0": 4,
+    "v07_23_croft_6": 3,
+    "v07_23_croft_7": 3,
+    "v07_23_croft_1": 3,
+    "v07_23_croft_2": 3,
+    "v07_23_croft_3": 3,
+    "v07_23_croft_4": 3,
+    "v07_23_croft_5": 2,
+    "v22_row_guild_05": 10,
+    "v22_row_guild_07": 10,
+    "v22_row_guild_18": 8,
+    "v22_row_guild_16": 7,
+    "v22_row_guild_26": 10,
+    "v22_row_guild_02": 10,
+    "v22_row_guild_09": 10,
+    "v22_row_guild_25": 10,
+    "v22_row_guild_24": 10,
+    "v22_row_guild_00": 7,
+    "v22_row_guild_01": 10,
+    "v22_row_guild_13": 10,
+    "v22_row_guild_19": 7,
+    "v22_row_guild_17": 7,
+    "v22_row_guild_23": 7,
+    "v22_row_guild_20": 7,
+    "v22_row_guild_22": 6,
+    "v22_guild_03": 1,
+    "v22_guild_12": 6,
+    "v22_guild_21": 6,
+    "v22_guild_06": 1,
+    "v22_guild_14": 1,
+    "v22_guild_04": 1,
+    "v22_guild_08": 1
+  },
+  "radial": [
+    {
+      "radius": [
+        0,
+        32
+      ],
+      "full_columns": 3205,
+      "area": 3205,
+      "roofed_pct": 0.0,
+      "connected_walk_pct": 93.2,
+      "doors": 0
+    },
+    {
+      "radius": [
+        32,
+        65
+      ],
+      "full_columns": 10032,
+      "area": 10032,
+      "roofed_pct": 52.7,
+      "connected_walk_pct": 18.3,
+      "doors": 10
+    },
+    {
+      "radius": [
+        65,
+        95
+      ],
+      "full_columns": 15096,
+      "area": 15096,
+      "roofed_pct": 37.7,
+      "connected_walk_pct": 18.2,
+      "doors": 71
+    }
+  ],
+  "native_static_shape_walk": {
+    "unknown_states": [],
+    "residences": 187,
+    "with_approachable_bed": 187,
+    "total_beds": 261,
+    "reached_beds": 261,
+    "total_work_or_utility": 915,
+    "reached_work_or_utility": 915,
+    "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60\u00d71.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it.",
+    "civic_shapes": [
+      {
+        "id": "v07_24_cathedral",
+        "at": [
+          -3068,
+          -61,
+          2200
+        ],
+        "rot": 1,
+        "res": false,
+        "role": 23,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          1.0,
+          3.56
+        ],
+        "crossable_door_tiles": 0,
+        "interactions": {
+          "bed": {
+            "reached": 0,
+            "total": 0,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 1,
+            "total": 1,
+            "unreached_examples": []
+          },
+          "interest": {
+            "reached": 1,
+            "total": 1,
+            "unreached_examples": []
+          }
+        },
+        "route_nodes": 1781,
+        "cautions": {}
+      },
+      {
+        "id": "v07_24_palace",
+        "at": [
+          -3032,
+          -61,
+          2164
+        ],
+        "rot": 2,
+        "res": false,
+        "role": 32,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          1.0,
+          16.0
+        ],
+        "crossable_door_tiles": 0,
+        "interactions": {
+          "bed": {
+            "reached": 0,
+            "total": 0,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 3,
+            "total": 3,
+            "unreached_examples": []
+          },
+          "interest": {
+            "reached": 27,
+            "total": 27,
+            "unreached_examples": []
+          }
+        },
+        "route_nodes": 4078,
+        "cautions": {}
+      },
+      {
+        "id": "v07_24_court",
+        "at": [
+          -2996,
+          -61,
+          2200
+        ],
+        "rot": 3,
+        "res": false,
+        "role": 31,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          6.0,
+          15.0
+        ],
+        "crossable_door_tiles": 0,
+        "interactions": {
+          "bed": {
+            "reached": 0,
+            "total": 0,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 5,
+            "total": 5,
+            "unreached_examples": []
+          },
+          "interest": {
+            "reached": 5,
+            "total": 5,
+            "unreached_examples": []
+          }
+        },
+        "route_nodes": 1670,
+        "cautions": {}
+      },
+      {
+        "id": "v07_24_exchange",
+        "at": [
+          -3032,
+          -61,
+          2236
+        ],
+        "rot": 0,
+        "res": false,
+        "role": 24,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          1.0,
+          10.56
+        ],
+        "crossable_door_tiles": 0,
+        "interactions": {
+          "bed": {
+            "reached": 0,
+            "total": 0,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 54,
+            "total": 54,
+            "unreached_examples": []
+          },
+          "interest": {
+            "reached": 32,
+            "total": 32,
+            "unreached_examples": []
+          }
+        },
+        "route_nodes": 2287,
+        "cautions": {}
+      }
+    ]
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "jar_sha256": "27479df047041375e952486dcd1688f6cb008658b21e6e7fd3551b03566f5158",
+  "method": "Receipts from native FULL chunks. Signatures are proxies, particularly meadow foliage; not client screenshots nor proof of AI routing. Clearance evaluated against all saved lots incl. fixtures + exact road/field cells and their one-block apron.",
+  "sites": [
+    {
+      "site": [
+        "city",
+        13784,
+        21784
+      ],
+      "plots": [
+        {
+          "at": [
+            13851,
+            63,
+            21739
+          ],
+          "kind": "physic",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [
+            {
+              "at": [
+                13853,
+                65,
+                21741
+              ],
+              "lamp_block_light": 15,
+              "one_step": [
+                14,
+                14,
+                14,
+                14
+              ],
+              "three_steps": [
+                12,
+                12,
+                12,
+                12
+              ]
+            }
+          ],
+          "grass_in_declared_columns": 0,
+          "crop_and_woody_blocks": {
+            "lantern": 1,
+            "dirt_path": 3,
+            "cornflower": 3,
+            "oxeye_daisy": 3,
+            "azalea_leaves": 4
+          }
+        },
+        {
+          "at": [
+            13762,
+            71,
+            21894
+          ],
+          "kind": "trellis",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 0,
+          "crop_and_woody_blocks": {
+            "oak_fence": 8,
+            "dirt_path": 4,
+            "azalea_leaves": 6,
+            "flowering_azalea_leaves": 3
+          }
+        },
+        {
+          "at": [
+            13760,
+            71,
+            21885
+          ],
+          "kind": "meadow",
+          "reserved_columns": 15,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 5,
+          "crop_and_woody_blocks": {
+            "cornflower": 1,
+            "oxeye_daisy": 2
+          }
+        },
+        {
+          "at": [
+            13848,
+            62,
+            21879
+          ],
+          "kind": "kitchen",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 0,
+          "crop_and_woody_blocks": {
+            "farmland": 11,
+            "carrots": 6,
+            "dirt_path": 4,
+            "potatoes": 5,
+            "oak_slab": 1,
+            "azalea_leaves": 1,
+            "composter": 1
+          }
+        },
+        {
+          "at": [
+            13688,
+            64,
+            21766
+          ],
+          "kind": "orchard",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 3,
+          "crop_and_woody_blocks": {
+            "oak_leaves": 19,
+            "oak_fence": 4,
+            "oxeye_daisy": 1
+          }
+        },
+        {
+          "at": [
+            13688,
+            66,
+            21773
+          ],
+          "kind": "orchard",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 7,
+          "crop_and_woody_blocks": {
+            "oak_leaves": 17,
+            "flowering_azalea_leaves": 2,
+            "oak_fence": 4,
+            "oxeye_daisy": 1
+          }
+        },
+        {
+          "at": [
+            13729,
+            73,
+            21788
+          ],
+          "kind": "meadow",
+          "reserved_columns": 15,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 5,
+          "crop_and_woody_blocks": {
+            "cornflower": 1,
+            "oxeye_daisy": 2
+          }
+        },
+        {
+          "at": [
+            13777,
+            63,
+            21670
+          ],
+          "kind": "meadow",
+          "reserved_columns": 15,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 2,
+          "crop_and_woody_blocks": {
+            "cornflower": 1,
+            "oxeye_daisy": 2
+          }
+        },
+        {
+          "at": [
+            13691,
+            62,
+            21703
+          ],
+          "kind": "orchard",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 5,
+          "crop_and_woody_blocks": {
+            "oak_leaves": 19,
+            "oak_fence": 4,
+            "oxeye_daisy": 1
+          }
+        },
+        {
+          "at": [
+            13721,
+            80,
+            21871
+          ],
+          "kind": "meadow",
+          "reserved_columns": 15,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 7,
+          "crop_and_woody_blocks": {
+            "cornflower": 1,
+            "oxeye_daisy": 2
+          }
+        },
+        {
+          "at": [
+            13688,
+            70,
+            21824
+          ],
+          "kind": "trellis",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 0,
+          "crop_and_woody_blocks": {
+            "oak_fence": 8,
+            "dirt_path": 4,
+            "flowering_azalea_leaves": 3,
+            "azalea_leaves": 6
+          }
+        },
+        {
+          "at": [
+            13686,
+            67,
+            21785
+          ],
+          "kind": "kitchen",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 0,
+          "crop_and_woody_blocks": {
+            "farmland": 11,
+            "carrots": 6,
+            "dirt_path": 4,
+            "potatoes": 5,
+            "oak_slab": 1,
+            "azalea_leaves": 1,
+            "composter": 1
+          }
+        },
+        {
+          "at": [
+            13816,
+            63,
+            21681
+          ],
+          "kind": "meadow",
+          "reserved_columns": 15,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 4,
+          "crop_and_woody_blocks": {
+            "cornflower": 1,
+            "oxeye_daisy": 2
+          }
+        },
+        {
+          "at": [
+            13688,
+            69,
+            21813
+          ],
+          "kind": "orchard",
+          "reserved_columns": 25,
+          "signature_present": false,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 9,
+          "crop_and_woody_blocks": {}
+        },
+        {
+          "at": [
+            13704,
+            76,
+            21851
+          ],
+          "kind": "meadow",
+          "reserved_columns": 15,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 2,
+          "crop_and_woody_blocks": {
+            "cornflower": 1,
+            "oxeye_daisy": 2
+          }
+        },
+        {
+          "at": [
+            13812,
+            63,
+            21741
+          ],
+          "kind": "orchard",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 6,
+          "crop_and_woody_blocks": {
+            "oak_leaves": 17,
+            "oak_fence": 4,
+            "flowering_azalea_leaves": 2,
+            "oxeye_daisy": 1
+          }
+        },
+        {
+          "at": [
+            13819,
+            63,
+            21741
+          ],
+          "kind": "orchard",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 10,
+          "crop_and_woody_blocks": {
+            "oak_leaves": 19,
+            "oak_fence": 4,
+            "oxeye_daisy": 1
+          }
+        },
+        {
+          "at": [
+            13830,
+            63,
+            21686
+          ],
+          "kind": "orchard",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 3,
+          "crop_and_woody_blocks": {
+            "oak_leaves": 19,
+            "oak_fence": 4,
+            "oxeye_daisy": 1
+          }
+        },
+        {
+          "at": [
+            13759,
+            63,
+            21686
+          ],
+          "kind": "meadow",
+          "reserved_columns": 15,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 5,
+          "crop_and_woody_blocks": {
+            "cornflower": 1,
+            "oxeye_daisy": 2
+          }
+        },
+        {
+          "at": [
+            13851,
+            62,
+            21873
+          ],
+          "kind": "meadow",
+          "reserved_columns": 15,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 3,
+          "crop_and_woody_blocks": {
+            "cornflower": 1,
+            "oxeye_daisy": 2
+          }
+        },
+        {
+          "at": [
+            13722,
+            63,
+            21683
+          ],
+          "kind": "kitchen",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 0,
+          "crop_and_woody_blocks": {
+            "farmland": 11,
+            "carrots": 6,
+            "dirt_path": 4,
+            "potatoes": 5,
+            "oak_slab": 1,
+            "azalea_leaves": 1,
+            "composter": 1
+          }
+        }
+      ],
+      "planned": 21,
+      "signatures": 20,
+      "conflicting_reserved_columns": 0,
+      "unsupported_crops": 0
+    },
+    {
+      "site": [
+        "market_town",
+        -2968,
+        6520
+      ],
+      "plots": [
+        {
+          "at": [
+            -2945,
+            96,
+            6484
+          ],
+          "kind": "meadow",
+          "reserved_columns": 15,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 1,
+          "crop_and_woody_blocks": {
+            "lily_of_the_valley": 1,
+            "fern": 2
+          }
+        },
+        {
+          "at": [
+            -2952,
+            94,
+            6476
+          ],
+          "kind": "fir",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 0,
+          "crop_and_woody_blocks": {
+            "spruce_leaves": 58,
+            "spruce_fence": 4,
+            "fern": 1
+          }
+        },
+        {
+          "at": [
+            -2897,
+            95,
+            6519
+          ],
+          "kind": "meadow",
+          "reserved_columns": 15,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 0,
+          "crop_and_woody_blocks": {
+            "spruce_leaves": 4
+          }
+        },
+        {
+          "at": [
+            -3015,
+            93,
+            6505
+          ],
+          "kind": "fir",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 0,
+          "crop_and_woody_blocks": {
+            "spruce_leaves": 23,
+            "spruce_fence": 4
+          }
+        },
+        {
+          "at": [
+            -3001,
+            92,
+            6499
+          ],
+          "kind": "meadow",
+          "reserved_columns": 15,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 2,
+          "crop_and_woody_blocks": {
+            "lily_of_the_valley": 1,
+            "fern": 4,
+            "spruce_leaves": 2
+          }
+        },
+        {
+          "at": [
+            -2908,
+            97,
+            6470
+          ],
+          "kind": "fir",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 0,
+          "crop_and_woody_blocks": {
+            "spruce_leaves": 46,
+            "spruce_fence": 4
+          }
+        },
+        {
+          "at": [
+            -3006,
+            102,
+            6552
+          ],
+          "kind": "fir",
+          "reserved_columns": 25,
+          "signature_present": true,
+          "unsupported_crops": 0,
+          "saved_block_light": [],
+          "grass_in_declared_columns": 0,
+          "crop_and_woody_blocks": {
+            "spruce_leaves": 23,
+            "spruce_fence": 4
+          }
+        }
+      ],
+      "planned": 7,
+      "signatures": 7,
+      "conflicting_reserved_columns": 0,
+      "unsupported_crops": 0
+    }
+  ]
+}

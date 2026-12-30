@@ -1,0 +1,63 @@
+{
+  "jar": "terra-settlements-0.24.0-mc26.3-fabric.jar",
+  "sha256": "77e65a726e1f189a911f624f223a42aeec61b1d7ee3e7e1fd2bbd3a43a8b3699",
+  "seed": 12345,
+  "type": "minecraft:flat",
+  "companion_jars": {},
+  "qa_mod": null,
+  "reverse": false,
+  "prior_world_copy": false,
+  "env": {
+    "Processors": 4,
+    "JVM_max_heap_MiB": 2500,
+    "render": "headless",
+    "jvm": "OpenJDK 25",
+    "cpu": "AMD EPYC 9V74 80-Core Processor"
+  },
+  "samples": [
+    {
+      "x": -936,
+      "z": 728,
+      "begin": 10.602,
+      "anchor_status": "minecraft:full",
+      "start_read_s": 16.95,
+      "structures": [
+        "terra_settlements:city"
+      ],
+      "type": "terra_settlements:city",
+      "homes": 45,
+      "pieces": 187,
+      "landmarks": {},
+      "piece_bounds": [
+        -1034,
+        -74,
+        649,
+        -838,
+        -11,
+        826
+      ],
+      "full_bounds": [
+        -65,
+        40,
+        -53,
+        51
+      ],
+      "chunk_counts": {
+        "minecraft:full": 156
+      },
+      "block_entities": 385,
+      "cover_seconds": 5.972999999999999,
+      "located": [
+        -944,
+        720
+      ],
+      "end": 22.954
+    }
+  ],
+  "startup_seconds": 10.601,
+  "wall_seconds": 24.928,
+  "max_rss_KiB": 1009848,
+  "exitcode": 0,
+  "world_bytes": 8842730,
+  "initial_saved_bytes": 421
+}

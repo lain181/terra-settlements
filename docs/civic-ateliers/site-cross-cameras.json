@@ -1,0 +1,5 @@
+[
+ {"name":"09-cross-the-cloister","stand":[-2971,2158,-61],"target":[-2985,-48,2181],"far":45,"fov":89,"height":46},
+ {"name":"10-whole-eastern-range","stand":[-2970,2135,-61],"target":[-2975,-47,2175],"far":69,"fov":77,"height":48},
+ {"name":"11-cargo-scale-at-eye-height","stand":[-2997,2224,-61],"target":[-2982,-56,2232],"far":33,"fov":88,"height":30}
+]

@@ -9,7 +9,7 @@ from pathlib import Path
 a=argparse.ArgumentParser();a.add_argument('before',type=Path);a.add_argument('after',type=Path);a.add_argument('out',type=Path);q=a.parse_args()
 world=[];newcenters=[];cc=(0,0)
 for wi,run in enumerate((q.before,q.after)):
- reg,ps,rs,C=S.A.load(run,'city',None,None);c=next(p for p in ps if p['Role']==11);cc=c['X'],c['Z'];cy=c['Y']
+ reg,ps,rs,C=S.A.load(run,'city',None,None);c=S.native_center(ps,rs,C);cc=c['X'],c['Z'];cy=c['Y']
  rw={pt:y for pt,y in rs.items() if S.walkable(reg,pt[0],y,pt[1])};graph=S.flood_road(rw,cc);mass=set()
  for p in ps:
   if p['Role'] in S.OMIT:continue

@@ -1,0 +1,83 @@
+[
+  {
+    "name": "09-cross-the-cloister",
+    "requested_stand_xzy": [
+      -2971,
+      2158,
+      -61
+    ],
+    "eye": [
+      -2970.5,
+      -58.38,
+      2158.5
+    ],
+    "support": "grass_block",
+    "target": [
+      -2985,
+      -48,
+      2181
+    ],
+    "fov": 89,
+    "far": 45,
+    "height": 46,
+    "sampled_columns": {
+      "minecraft:full": 2266
+    },
+    "solid_cells": 12754,
+    "drawn_faces": 17699
+  },
+  {
+    "name": "10-whole-eastern-range",
+    "requested_stand_xzy": [
+      -2970,
+      2135,
+      -61
+    ],
+    "eye": [
+      -2970.5,
+      -58.38,
+      2135.5
+    ],
+    "support": "oak_planks",
+    "target": [
+      -2975,
+      -47,
+      2175
+    ],
+    "fov": 77,
+    "far": 69,
+    "height": 48,
+    "sampled_columns": {
+      "minecraft:full": 4196
+    },
+    "solid_cells": 22120,
+    "drawn_faces": 31111
+  },
+  {
+    "name": "11-cargo-scale-at-eye-height",
+    "requested_stand_xzy": [
+      -2997,
+      2224,
+      -61
+    ],
+    "eye": [
+      -2996.5,
+      -58.38,
+      2224.5
+    ],
+    "support": "packed_mud",
+    "target": [
+      -2982,
+      -56,
+      2232
+    ],
+    "fov": 88,
+    "far": 33,
+    "height": 30,
+    "sampled_columns": {
+      "minecraft:full": 1259
+    },
+    "solid_cells": 6475,
+    "drawn_faces": 8494
+  }
+]

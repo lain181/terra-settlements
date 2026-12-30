@@ -1,0 +1,240 @@
+{
+  "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60\u00d71.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it.",
+  "unknown_states": [],
+  "lots": [
+    {
+      "id": "v07_24_atelier_cathedral",
+      "at": [
+        -3068,
+        -61,
+        2200
+      ],
+      "rot": 1,
+      "res": false,
+      "role": 23,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        44.0
+      ],
+      "crossable_door_tiles": 0,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 3,
+          "total": 3,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 3,
+          "total": 3,
+          "unreached_examples": []
+        }
+      },
+      "route_nodes": 4864,
+      "cautions": {
+        "ladder_blocks": 39
+      }
+    },
+    {
+      "id": "v07_24_atelier_palace",
+      "at": [
+        -3032,
+        -61,
+        2164
+      ],
+      "rot": 2,
+      "res": false,
+      "role": 32,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        17.0
+      ],
+      "crossable_door_tiles": 0,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 11,
+          "total": 11,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 63,
+          "total": 63,
+          "unreached_examples": []
+        }
+      },
+      "route_nodes": 4019,
+      "cautions": {}
+    },
+    {
+      "id": "v07_24_atelier_court",
+      "at": [
+        -2996,
+        -61,
+        2200
+      ],
+      "rot": 3,
+      "res": false,
+      "role": 31,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        15.0
+      ],
+      "crossable_door_tiles": 0,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 26,
+          "total": 26,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 38,
+          "total": 42,
+          "unreached_examples": [
+            [
+              -2966,
+              -53,
+              2219,
+              "bookshelf"
+            ],
+            [
+              -2965,
+              -53,
+              2219,
+              "bookshelf"
+            ],
+            [
+              -2964,
+              -53,
+              2219,
+              "bookshelf"
+            ]
+          ]
+        }
+      },
+      "route_nodes": 2089,
+      "cautions": {}
+    },
+    {
+      "id": "v07_24_atelier_exchange",
+      "at": [
+        -3032,
+        -61,
+        2236
+      ],
+      "rot": 0,
+      "res": false,
+      "role": 24,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        10.56
+      ],
+      "crossable_door_tiles": 0,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 62,
+          "total": 62,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 39,
+          "total": 39,
+          "unreached_examples": []
+        }
+      },
+      "route_nodes": 2382,
+      "cautions": {
+        "ladder_blocks": 25
+      }
+    },
+    {
+      "id": "v25_rombik_dyers_lodging",
+      "at": [
+        -3050,
+        -61,
+        2090
+      ],
+      "rot": 0,
+      "res": true,
+      "role": 26,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        7.0
+      ],
+      "crossable_door_tiles": 9,
+      "interactions": {
+        "bed": {
+          "reached": 3,
+          "total": 3,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 3,
+          "total": 5,
+          "unreached_examples": [
+            [
+              -3046,
+              -60,
+              2101,
+              "smoker"
+            ],
+            [
+              -3045,
+              -60,
+              2101,
+              "loom"
+            ]
+          ]
+        },
+        "interest": {
+          "reached": 8,
+          "total": 10,
+          "unreached_examples": [
+            [
+              -3056,
+              -56,
+              2096,
+              "bookshelf"
+            ],
+            [
+              -3048,
+              -53,
+              2101,
+              "bookshelf"
+            ]
+          ]
+        }
+      },
+      "route_nodes": 375,
+      "cautions": {}
+    }
+  ]
+}

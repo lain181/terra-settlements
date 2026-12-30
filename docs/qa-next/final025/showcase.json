@@ -1,0 +1,20 @@
+{
+  "archive": "Terra-Settlements-0.25.0-Seed12345.zip",
+  "bytes": 16116098,
+  "sha256": "53b3b40610c73753ad94a77f3ab6cacae4be307df062d25b5daa9b6935f67c6b",
+  "unchanged_anvil_region_entities_poi_files": 37,
+  "natural_seed": 12345,
+  "tp": {
+    "normal-city": "/tp @s 13758.5 67 21708.5 -82.1 -18.5",
+    "coast-town": "/tp @s 8561.5 65 9089.5 -37.9 -14.4",
+    "forest-keep": "/tp @s 32480.5 71 -19348.5 -61.7 -13.7",
+    "snow-town": "/tp @s -2971.5 97 6506.5 114.4 -46.6"
+  },
+  "changes_to_demo_copy_only": [
+    "world display name",
+    "initial spawn position/yaw/pitch",
+    "allowCommands",
+    "respawn_radius=0"
+  ],
+  "no_manual_region_stitching": true
+}

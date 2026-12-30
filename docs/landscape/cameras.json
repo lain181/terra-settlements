@@ -1,0 +1,154 @@
+[
+  {
+    "name": "city-physic",
+    "eye": [
+      13852.5,
+      65.62,
+      21732.5
+    ],
+    "target": [
+      13851.5,
+      64.1,
+      21739.5
+    ],
+    "generated_column_status": {
+      "minecraft:full": 498
+    },
+    "faces": 4870,
+    "fov": 76,
+    "far": 24
+  },
+  {
+    "name": "city-trellis",
+    "eye": [
+      13759.5,
+      73.62,
+      21901.5
+    ],
+    "target": [
+      13762.5,
+      72.1,
+      21894.5
+    ],
+    "generated_column_status": {
+      "minecraft:full": 499
+    },
+    "faces": 4852,
+    "fov": 76,
+    "far": 24
+  },
+  {
+    "name": "city-kitchen",
+    "eye": [
+      13851.5,
+      64.62,
+      21872.5
+    ],
+    "target": [
+      13848.5,
+      63.1,
+      21879.5
+    ],
+    "generated_column_status": {
+      "minecraft:full": 499
+    },
+    "faces": 4578,
+    "fov": 76,
+    "far": 24
+  },
+  {
+    "name": "city-orchard",
+    "eye": [
+      13680.5,
+      67.62,
+      21763.5
+    ],
+    "target": [
+      13688.5,
+      68,
+      21766.5
+    ],
+    "generated_column_status": {
+      "minecraft:full": 502
+    },
+    "faces": 4689,
+    "fov": 76,
+    "far": 24
+  },
+  {
+    "name": "market_town-fir_-2952_6476",
+    "eye": [
+      -2945.5,
+      97.62,
+      6482.5
+    ],
+    "target": [
+      -2951.5,
+      98,
+      6476.5
+    ],
+    "generated_column_status": {
+      "minecraft:full": 766
+    },
+    "faces": 6519,
+    "fov": 76,
+    "far": 30
+  },
+  {
+    "name": "market_town-fir_-3015_6505",
+    "eye": [
+      -3022.5,
+      95.62,
+      6508.5
+    ],
+    "target": [
+      -3014.5,
+      97,
+      6505.5
+    ],
+    "generated_column_status": {
+      "minecraft:full": 766
+    },
+    "faces": 6242,
+    "fov": 76,
+    "far": 30
+  },
+  {
+    "name": "market_town-fir_-2908_6470",
+    "eye": [
+      -2902.5,
+      99.62,
+      6463.5
+    ],
+    "target": [
+      -2907.5,
+      101,
+      6470.5
+    ],
+    "generated_column_status": {
+      "minecraft:full": 767
+    },
+    "faces": 4991,
+    "fov": 76,
+    "far": 30
+  },
+  {
+    "name": "market_town-fir_-3006_6552",
+    "eye": [
+      -3008.5,
+      104.62,
+      6560.5
+    ],
+    "target": [
+      -3005.5,
+      106,
+      6552.5
+    ],
+    "generated_column_status": {
+      "minecraft:full": 766
+    },
+    "faces": 5913,
+    "fov": 76,
+    "far": 30
+  }
+]

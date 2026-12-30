@@ -1,0 +1,27 @@
+[
+  {
+    "name": "working-quay",
+    "requested_eye": [
+      1383,
+      139
+    ],
+    "eye": [
+      1386.5,
+      69.62,
+      123.5
+    ],
+    "target": [
+      1386.5,
+      64,
+      150.5
+    ],
+    "chunk_column_status": {
+      "minecraft:full": 1945
+    },
+    "far": 45,
+    "fov": 78,
+    "visible_input_cells": 14917,
+    "drawn_faces": 17483,
+    "elapsed": 3.85
+  }
+]

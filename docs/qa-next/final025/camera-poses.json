@@ -1,0 +1,932 @@
+{
+  "matched-024": [
+    {
+      "name": "01-normal-street",
+      "requested_eye": [
+        13785,
+        21780
+      ],
+      "eye": [
+        13785.5,
+        68.62,
+        21780.5
+      ],
+      "target": [
+        13781.20802,
+        71.26,
+        21758.92262
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1814
+      },
+      "far": 42,
+      "fov": 83,
+      "visible_input_cells": 13883,
+      "drawn_faces": 17522,
+      "elapsed": 4.47
+    },
+    {
+      "name": "02-lane",
+      "requested_eye": [
+        13796,
+        21842
+      ],
+      "eye": [
+        13796.5,
+        69.62,
+        21842.5
+      ],
+      "target": [
+        13818.5,
+        71.82000000000001,
+        21842.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1472
+      },
+      "far": 37,
+      "fov": 83,
+      "visible_input_cells": 10168,
+      "drawn_faces": 12317,
+      "elapsed": 2.15
+    },
+    {
+      "name": "03-cathedral",
+      "requested_eye": [
+        13761,
+        21705
+      ],
+      "eye": [
+        13761.5,
+        68.62,
+        21705.5
+      ],
+      "target": [
+        13800.5,
+        85.0,
+        21714.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 4241
+      },
+      "far": 66,
+      "fov": 83,
+      "visible_input_cells": 27700,
+      "drawn_faces": 34354,
+      "elapsed": 5.98
+    }
+  ],
+  "matched-025": [
+    {
+      "name": "01-normal-street",
+      "requested_eye": [
+        13785,
+        21780
+      ],
+      "eye": [
+        13785.5,
+        68.62,
+        21780.5
+      ],
+      "target": [
+        13781.20802,
+        71.26,
+        21758.92262
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1814
+      },
+      "far": 42,
+      "fov": 83,
+      "visible_input_cells": 12228,
+      "drawn_faces": 14121,
+      "elapsed": 3.58
+    },
+    {
+      "name": "02-lane",
+      "requested_eye": [
+        13796,
+        21842
+      ],
+      "eye": [
+        13796.5,
+        69.62,
+        21842.5
+      ],
+      "target": [
+        13818.5,
+        71.82000000000001,
+        21842.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1472
+      },
+      "far": 37,
+      "fov": 83,
+      "visible_input_cells": 10068,
+      "drawn_faces": 13951,
+      "elapsed": 2.72
+    },
+    {
+      "name": "03-cathedral",
+      "requested_eye": [
+        13761,
+        21705
+      ],
+      "eye": [
+        13761.5,
+        68.62,
+        21705.5
+      ],
+      "target": [
+        13800.5,
+        85.0,
+        21714.5
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 4241
+      },
+      "far": 66,
+      "fov": 83,
+      "visible_input_cells": 38848,
+      "drawn_faces": 44445,
+      "elapsed": 8.84
+    }
+  ],
+  "ordinary-photos": [
+    {
+      "name": "cathedral-approach",
+      "requested_eye": [
+        13770,
+        21708
+      ],
+      "eye": [
+        13770.5,
+        68.62,
+        21708.5
+      ],
+      "target": [
+        13804,
+        83,
+        21714
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 3111
+      },
+      "far": 56,
+      "fov": 83,
+      "visible_input_cells": 31077,
+      "drawn_faces": 34649,
+      "elapsed": 6.75
+    },
+    {
+      "name": "cathedral-following-front",
+      "requested_eye": [
+        13784,
+        21720
+      ],
+      "eye": [
+        13784.5,
+        66.62,
+        21720.5
+      ],
+      "target": [
+        13798,
+        69,
+        21714
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1580
+      },
+      "far": 39,
+      "fov": 83,
+      "visible_input_cells": 19902,
+      "drawn_faces": 19910,
+      "elapsed": 2.94
+    },
+    {
+      "name": "after-old-town-bend",
+      "requested_eye": [
+        13811,
+        21732
+      ],
+      "eye": [
+        13791.5,
+        65.62,
+        21738.5
+      ],
+      "target": [
+        13812,
+        75,
+        21714
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1429
+      },
+      "far": 37,
+      "fov": 83,
+      "visible_input_cells": 20871,
+      "drawn_faces": 19698,
+      "elapsed": 3.42
+    }
+  ],
+  "flat-photos": [
+    {
+      "name": "church-across-market",
+      "requested_eye": [
+        -3011,
+        2207
+      ],
+      "eye": [
+        -3010.5,
+        -58.38,
+        2207.5
+      ],
+      "target": [
+        -3084,
+        -34,
+        2202
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 7852
+      },
+      "far": 95,
+      "fov": 78,
+      "visible_input_cells": 59165,
+      "drawn_faces": 58811,
+      "elapsed": 16.09
+    },
+    {
+      "name": "merchants-at-threshold",
+      "requested_eye": [
+        -3027,
+        2220
+      ],
+      "eye": [
+        -3026.5,
+        -58.38,
+        2220.5
+      ],
+      "target": [
+        -3031,
+        -49,
+        2261
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 3870
+      },
+      "far": 64,
+      "fov": 81,
+      "visible_input_cells": 32523,
+      "drawn_faces": 35979,
+      "elapsed": 7.92
+    }
+  ],
+  "coast-photos": [
+    {
+      "name": "dyer-from-street",
+      "requested_stand_xzy": [
+        8568,
+        9084,
+        65
+      ],
+      "eye": [
+        8568.5,
+        65.62,
+        9084.5
+      ],
+      "support": "grass_block",
+      "target": [
+        8572,
+        71,
+        9103
+      ],
+      "fov": 86,
+      "far": 44,
+      "height": 42,
+      "sampled_columns": {
+        "minecraft:full": 2071
+      },
+      "solid_cells": 13938,
+      "drawn_faces": 17598
+    },
+    {
+      "name": "dyer-from-service-yard",
+      "requested_stand_xzy": [
+        8579,
+        9120,
+        65
+      ],
+      "eye": [
+        8577.5,
+        69.62,
+        9120.5
+      ],
+      "support": "grass_block",
+      "target": [
+        8572,
+        71,
+        9103
+      ],
+      "fov": 86,
+      "far": 44,
+      "height": 42,
+      "sampled_columns": {
+        "minecraft:full": 2072
+      },
+      "solid_cells": 3094,
+      "drawn_faces": 7228
+    },
+    {
+      "name": "dyer-native-work",
+      "requested_stand_xzy": [
+        8573,
+        9103,
+        65
+      ],
+      "eye": [
+        8573.5,
+        67.62,
+        9103.5
+      ],
+      "support": "stripped_spruce_log",
+      "target": [
+        8576.5,
+        66.6,
+        9106.5
+      ],
+      "fov": 87,
+      "far": 19,
+      "height": 23,
+      "sampled_columns": {
+        "minecraft:full": 471
+      },
+      "solid_cells": 3169,
+      "drawn_faces": 4755
+    },
+    {
+      "name": "dyer-native-bed",
+      "requested_stand_xzy": [
+        8573,
+        9104,
+        70
+      ],
+      "eye": [
+        8573.5,
+        72.62,
+        9104.5
+      ],
+      "support": "spruce_planks",
+      "target": [
+        8577.5,
+        71.6,
+        9103.5
+      ],
+      "fov": 87,
+      "far": 19,
+      "height": 23,
+      "sampled_columns": {
+        "minecraft:full": 463
+      },
+      "solid_cells": 837,
+      "drawn_faces": 1921
+    },
+    {
+      "name": "tidewatch-from-street",
+      "requested_stand_xzy": [
+        8555,
+        9027,
+        64
+      ],
+      "eye": [
+        8555.5,
+        67.62,
+        9027.5
+      ],
+      "support": "short_grass",
+      "target": [
+        8574,
+        70,
+        9023
+      ],
+      "fov": 86,
+      "far": 44,
+      "height": 42,
+      "sampled_columns": {
+        "minecraft:full": 2070
+      },
+      "solid_cells": 8984,
+      "drawn_faces": 13745
+    },
+    {
+      "name": "tidewatch-from-service-yard",
+      "requested_stand_xzy": [
+        8591,
+        9016,
+        64
+      ],
+      "eye": [
+        8591.5,
+        65.62,
+        9016.5
+      ],
+      "support": "grass_block",
+      "target": [
+        8574,
+        70,
+        9023
+      ],
+      "fov": 86,
+      "far": 44,
+      "height": 42,
+      "sampled_columns": {
+        "minecraft:full": 2083
+      },
+      "solid_cells": 12693,
+      "drawn_faces": 14220
+    },
+    {
+      "name": "tidewatch-native-work",
+      "requested_stand_xzy": [
+        8571,
+        9028,
+        76
+      ],
+      "eye": [
+        8571.5,
+        78.62,
+        9028.5
+      ],
+      "support": "spruce_planks",
+      "target": [
+        8570.5,
+        77.6,
+        9026.5
+      ],
+      "fov": 87,
+      "far": 19,
+      "height": 23,
+      "sampled_columns": {
+        "minecraft:full": 460
+      },
+      "solid_cells": 283,
+      "drawn_faces": 417
+    },
+    {
+      "name": "tidewatch-native-bed",
+      "requested_stand_xzy": [
+        8575,
+        9026,
+        68
+      ],
+      "eye": [
+        8575.5,
+        70.62,
+        9026.5
+      ],
+      "support": "spruce_planks",
+      "target": [
+        8574.5,
+        69.6,
+        9022.5
+      ],
+      "fov": 87,
+      "far": 19,
+      "height": 23,
+      "sampled_columns": {
+        "minecraft:full": 463
+      },
+      "solid_cells": 1069,
+      "drawn_faces": 2462
+    },
+    {
+      "name": "loomcourt-from-street",
+      "requested_stand_xzy": [
+        8576,
+        9093,
+        65
+      ],
+      "eye": [
+        8576.5,
+        66.62,
+        9093.5
+      ],
+      "support": "cobblestone",
+      "target": [
+        8595,
+        71,
+        9089
+      ],
+      "fov": 86,
+      "far": 44,
+      "height": 42,
+      "sampled_columns": {
+        "minecraft:full": 2070
+      },
+      "solid_cells": 12282,
+      "drawn_faces": 17886
+    },
+    {
+      "name": "loomcourt-from-service-yard",
+      "requested_stand_xzy": [
+        8612,
+        9082,
+        65
+      ],
+      "eye": [
+        8611.5,
+        67.62,
+        9083.5
+      ],
+      "support": "oak_planks",
+      "target": [
+        8595,
+        71,
+        9089
+      ],
+      "fov": 86,
+      "far": 44,
+      "height": 42,
+      "sampled_columns": {
+        "minecraft:full": 2077
+      },
+      "solid_cells": 8643,
+      "drawn_faces": 16326
+    },
+    {
+      "name": "loomcourt-native-work",
+      "requested_stand_xzy": [
+        8590,
+        9090,
+        65
+      ],
+      "eye": [
+        8590.5,
+        67.62,
+        9090.5
+      ],
+      "support": "dark_oak_planks",
+      "target": [
+        8591.5,
+        66.6,
+        9094.5
+      ],
+      "fov": 87,
+      "far": 19,
+      "height": 23,
+      "sampled_columns": {
+        "minecraft:full": 463
+      },
+      "solid_cells": 2835,
+      "drawn_faces": 5269
+    },
+    {
+      "name": "loomcourt-native-bed",
+      "requested_stand_xzy": [
+        8591,
+        9093,
+        68
+      ],
+      "eye": [
+        8591.5,
+        70.62,
+        9093.5
+      ],
+      "support": "dark_oak_planks",
+      "target": [
+        8595.5,
+        69.6,
+        9094.5
+      ],
+      "fov": 87,
+      "far": 19,
+      "height": 23,
+      "sampled_columns": {
+        "minecraft:full": 463
+      },
+      "solid_cells": 1453,
+      "drawn_faces": 3781
+    }
+  ],
+  "forest-photos": [
+    {
+      "name": "01-road-silhouette",
+      "feet": [
+        32448,
+        75,
+        -19353
+      ],
+      "eye": [
+        32448.5,
+        76.62,
+        -19352.5
+      ],
+      "target": [
+        32496,
+        87,
+        -19338
+      ],
+      "far": 67,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 3925
+      },
+      "faces": 39958
+    },
+    {
+      "name": "02-forest-town-on-slope",
+      "feet": [
+        32460,
+        71,
+        -19371
+      ],
+      "eye": [
+        32460.5,
+        72.62,
+        -19370.5
+      ],
+      "target": [
+        32494,
+        85,
+        -19336
+      ],
+      "far": 68,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 4039
+      },
+      "faces": 39726
+    },
+    {
+      "name": "03-from-working-street",
+      "feet": [
+        32507,
+        71,
+        -19353
+      ],
+      "eye": [
+        32507.5,
+        72.62,
+        -19352.5
+      ],
+      "target": [
+        32499,
+        74,
+        -19340
+      ],
+      "far": 29,
+      "fov": 80,
+      "chunk_columns": {
+        "minecraft:full": 864
+      },
+      "faces": 10850
+    },
+    {
+      "name": "04-walk-into-court",
+      "feet": [
+        32500,
+        70,
+        -19343
+      ],
+      "eye": [
+        32500.5,
+        71.62,
+        -19342.5
+      ],
+      "target": [
+        32496,
+        74,
+        -19330
+      ],
+      "far": 31,
+      "fov": 78,
+      "chunk_columns": {
+        "minecraft:full": 948
+      },
+      "faces": 9953
+    },
+    {
+      "name": "05-facing-quarters",
+      "feet": [
+        32497,
+        70,
+        -19335
+      ],
+      "eye": [
+        32497.5,
+        71.62,
+        -19334.5
+      ],
+      "target": [
+        32508,
+        75,
+        -19341
+      ],
+      "far": 30,
+      "fov": 82,
+      "chunk_columns": {
+        "minecraft:full": 949
+      },
+      "faces": 10964
+    }
+  ],
+  "curtain-photos": [
+    {
+      "name": "01-inner-gate-stair",
+      "feet": [
+        -1015,
+        -60,
+        723
+      ],
+      "eye": [
+        -1014.5,
+        -58.38,
+        723.5
+      ],
+      "target": [
+        -1024,
+        -52,
+        724
+      ],
+      "far": 24,
+      "fov": 79,
+      "chunk_columns": {
+        "minecraft:full": 605
+      },
+      "faces": 4284
+    },
+    {
+      "name": "02-upper-gallery-to-walk",
+      "feet": [
+        -1022,
+        -52,
+        726
+      ],
+      "eye": [
+        -1021.5,
+        -50.38,
+        726.5
+      ],
+      "target": [
+        -1024,
+        -53,
+        748
+      ],
+      "far": 39,
+      "fov": 80,
+      "chunk_columns": {
+        "minecraft:full": 1490
+      },
+      "faces": 9833
+    },
+    {
+      "name": "03-market-gate-street",
+      "feet": [
+        -1029,
+        -60,
+        728
+      ],
+      "eye": [
+        -1028.5,
+        -58.38,
+        728.5
+      ],
+      "target": [
+        -1002,
+        -57,
+        730
+      ],
+      "far": 36,
+      "fov": 76,
+      "chunk_columns": {
+        "minecraft:full": 1206
+      },
+      "faces": 9161
+    },
+    {
+      "name": "04-working-wall-from-lane",
+      "feet": [
+        -1017,
+        -60,
+        716
+      ],
+      "eye": [
+        -1016.5,
+        -58.38,
+        716.5
+      ],
+      "target": [
+        -1024,
+        -58,
+        715
+      ],
+      "far": 22,
+      "fov": 79,
+      "chunk_columns": {
+        "minecraft:full": 524
+      },
+      "faces": 3215
+    },
+    {
+      "name": "05-facing-inner-counter",
+      "feet": [
+        -1018,
+        -60,
+        713
+      ],
+      "eye": [
+        -1017.5,
+        -58.38,
+        713.5
+      ],
+      "target": [
+        -1024,
+        -58,
+        715
+      ],
+      "far": 20,
+      "fov": 77,
+      "chunk_columns": {
+        "minecraft:full": 431
+      },
+      "faces": 2667
+    }
+  ],
+  "alpha-photos": [
+    {
+      "name": "alpine-village-from-lower-road",
+      "requested_eye": [
+        2802,
+        1861
+      ],
+      "eye": [
+        2797.5,
+        149.62,
+        1863.5
+      ],
+      "target": [
+        2784,
+        159,
+        1876
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1747
+      },
+      "far": 43,
+      "fov": 78,
+      "visible_input_cells": 16789,
+      "drawn_faces": 11756,
+      "elapsed": 3.16
+    },
+    {
+      "name": "alpine-tidewatch-from-meadow-track",
+      "requested_eye": [
+        2778,
+        1860
+      ],
+      "eye": [
+        2777.5,
+        151.62,
+        1861.5
+      ],
+      "target": [
+        2766,
+        159,
+        1839
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 1390
+      },
+      "far": 38,
+      "fov": 78,
+      "visible_input_cells": 8714,
+      "drawn_faces": 15745,
+      "elapsed": 3.1
+    },
+    {
+      "name": "alpine-woods-to-cottage",
+      "requested_eye": [
+        2786,
+        1878
+      ],
+      "eye": [
+        2790.5,
+        153.62,
+        1878.5
+      ],
+      "target": [
+        2795,
+        154,
+        1870
+      ],
+      "chunk_column_status": {
+        "minecraft:full": 879
+      },
+      "far": 29,
+      "fov": 80,
+      "visible_input_cells": 5003,
+      "drawn_faces": 7806,
+      "elapsed": 1.48
+    }
+  ]
+}

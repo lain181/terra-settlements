@@ -1,0 +1,5 @@
+[
+ {"name":"06-abbey-from-the-rear","stand":[-2946,2149,-61],"target":[-2974,-46,2171],"far":60,"fov":81,"height":46},
+ {"name":"07-cloister-ribs-from-the-garden","stand":[-2964,2163,-61],"target":[-2985,-48,2182],"far":46,"fov":90,"height":50},
+ {"name":"08-through-the-receiving-gate","stand":[-2994,2221,-61],"target":[-2986,-51,2233],"far":33,"fov":85,"height":32}
+]

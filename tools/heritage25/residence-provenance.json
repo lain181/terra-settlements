@@ -1,0 +1,232 @@
+{
+  "sources": {
+    "fantasy": {
+      "sha256": "6f6a863516b361a8da6adc65b9a7ba86bfbeb891c67e76ecf4ce11e3e9109541"
+    },
+    "trek": {
+      "sha512": "b26d81168e2d2dcee46bf7662a37515732e3c09be74a0dfcc87ea3c7e3690d56ae3221081019453e83ceb9599f9878d53b0956da72fbe61b798b75f304adfa16"
+    },
+    "port": {
+      "sha256": "fa7127b8c1a92ef5d1adbca1f3d166a1674e429696e8f5ab2f96059e967824eb"
+    }
+  },
+  "policy": "No entities, block-entity data, inventories, commands, sign text, dropped items or loot tables copied.",
+  "models": [
+    {
+      "source_file_id": 8288858,
+      "source_rects_xz": [
+        [
+          1489,
+          1381,
+          1497,
+          1395
+        ],
+        [
+          1495,
+          1385,
+          1506,
+          1393
+        ]
+      ],
+      "floor_y": 62,
+      "top_y": 81,
+      "id": "v25_rombik_dyers_lodging",
+      "authored_states_retained": 1236,
+      "selected_source_nonair": 1238,
+      "final_occupied": 1310,
+      "manual_adaptations": {
+        "exposed footing": 51,
+        "dogleg from lane to door": 21,
+        "dyer working loom": 1,
+        "dyer bath": 1
+      },
+      "final_SHA256": "d857136ce40cfac48e2896ac30e80f1bd8cd0668c8acedf877b3a45be6b30dc6",
+      "exact_bounds_xyz": [
+        [
+          -8,
+          9
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          -2,
+          14
+        ]
+      ],
+      "manifest_whd": [
+        19,
+        18,
+        17
+      ],
+      "door": [
+        -4,
+        1,
+        3
+      ],
+      "upper_door": null,
+      "spawn": [
+        -3,
+        1,
+        6
+      ],
+      "grounded_mask_cells": 161,
+      "bed_heads": 3
+    },
+    {
+      "source_file_entry": "data/trek/structure/overworld/rare/cottage_island.nbt",
+      "source_nbt_sha256": "4903794dfd28e41c5dd5e71467ce98858e0ff00046fcdc2cd539fe3dc5e770df",
+      "source_full_dimensions": [
+        54,
+        35,
+        68
+      ],
+      "selected_bounds_note": "L-shaped tower/cottage; no island fill",
+      "additional_upper_access": "back landing served by a side staircase, terrain-independent",
+      "id": "v25_trek_tidewatch",
+      "authored_states_retained": 1310,
+      "selected_source_nonair": 1320,
+      "final_occupied": 1410,
+      "manual_adaptations": {
+        "support": 39,
+        "support to stair": 20,
+        "four upper landing risers": 8,
+        "landing walk": 10,
+        "landing posts": 12,
+        "landing headroom": 3,
+        "connection to original upper door": 1,
+        "upper-landing rail": 6,
+        "outer gallery walk": 4,
+        "gallery aisle": 3
+      },
+      "final_SHA256": "0ea293b3cde0e4bf8f4b4337408868a29e9ed4332db8319e5b31d6b8638894e5",
+      "exact_bounds_xyz": [
+        [
+          -8,
+          6
+        ],
+        [
+          0,
+          25
+        ],
+        [
+          -2,
+          14
+        ]
+      ],
+      "manifest_whd": [
+        19,
+        26,
+        17
+      ],
+      "door": [
+        0,
+        1,
+        7
+      ],
+      "upper_door": [
+        0,
+        5,
+        11
+      ],
+      "spawn": [
+        0,
+        1,
+        8
+      ],
+      "grounded_mask_cells": 115,
+      "bed_heads": 1
+    },
+    {
+      "source_file_id": 6117736,
+      "source_rects_xz": [
+        [
+          -351,
+          -37,
+          -340,
+          -30
+        ],
+        [
+          -347,
+          -30,
+          -339,
+          -22
+        ],
+        [
+          -346,
+          -22,
+          -340,
+          -20
+        ]
+      ],
+      "floor_y": 67,
+      "top_y": 82,
+      "id": "v25_port_loom_court",
+      "authored_states_retained": 739,
+      "selected_source_nonair": 778,
+      "final_occupied": 945,
+      "manual_adaptations": {
+        "exposed footing": 6,
+        "oyster lane, original lower-street grade": 33,
+        "door access landing": 12,
+        "dyehouse floor": 59,
+        "arcade and window posts": 30,
+        "dye kitchen walls": 21,
+        "recessed service window": 3,
+        "dye kitchen standing room": 3,
+        "arcade opening": 3,
+        "covered passage beam": 3,
+        "public shop entrance": 2,
+        "gallery": 6,
+        "gallery rail": 3,
+        "gallery timber feet": 6,
+        "internal stair": 3,
+        "stair headroom": 7,
+        "under-stair storage carcass": 3,
+        "top stair landing": 2,
+        "working dyeroom": 5,
+        "support": 7,
+        "exclude neighboring slipway": 2,
+        "courtyard stair support": 6,
+        "upper street steps": 3,
+        "upper door turn": 2,
+        "front gallery deck": 3,
+        "row doorstep": 3
+      },
+      "final_SHA256": "dab1867ea4d81c8ff4772d56a554d34631bc3397e5d5fbaa2d5c87531f96dff6",
+      "exact_bounds_xyz": [
+        [
+          -7,
+          5
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          -2,
+          16
+        ]
+      ],
+      "manifest_whd": [
+        17,
+        11,
+        17
+      ],
+      "door": [
+        3,
+        1,
+        10
+      ],
+      "upper_door": null,
+      "spawn": [
+        2,
+        1,
+        12
+      ],
+      "grounded_mask_cells": 172,
+      "bed_heads": 4
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "method": "Static official 26.3 block collision boxes, 0.60\u00d71.80 body, output sampled every 1/4 block along cardinal public pavement, maximum 0.60 rise or descent; no jump/diagonal/climb; wooden doors open. Surface only, not villager AI. Geometry/lighting not a client screenshot.",
+  "xz": [
+    13784,
+    21784
+  ],
+  "start": [
+    13784,
+    21784
+  ],
+  "pavement_cells": 5999,
+  "walkable_centres": 5999,
+  "reachable_without_jump": 5999,
+  "resident_thresholds_reached": 125,
+  "resident_thresholds": 125,
+  "unreached_thresholds": [],
+  "unreached_walkable_samples": [],
+  "finish_cells": {
+    "CIVIC": 194,
+    "THRESHOLD": 1108,
+    "COURSE": 8,
+    "FOOTWAY": 448,
+    "SETTS": 583,
+    "CLOSE": 137,
+    "LANE": 3521
+  },
+  "treads": {
+    "directional": 860,
+    "landing": 42
+  },
+  "unknown_blocks": []
+}

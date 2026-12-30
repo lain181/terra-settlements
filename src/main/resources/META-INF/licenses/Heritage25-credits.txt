@@ -1,0 +1,29 @@
+Additional MIT-licensed source geometry for three Terra Settlements residential adaptations.
+The original licenses are included in this same directory. No endorsement is implied.
+
+v25_rombik_dyers_lodging
+  Fantasy Town! v1 (Fantastic Village!), original world by rombik/rombik1970;
+  contributor credits on the source world include olladii, DionisLis, SinusKukruza.
+  https://www.curseforge.com/minecraft/worlds/fantasy-town/files/8288858
+  https://www.curseforge.com/minecraft/worlds/fantasy-town/license
+  See Fantasy-Town.txt. Isolated crossed-roof lodging; new street access, exposed footing,
+  working loom and dye vat. Original main volumes, third-floor beds and staircase retained.
+
+v25_trek_tidewatch
+  Trek, copyright 2024 hotsuop (Hotsu0p); developer/maintainer Hugger.
+  https://modrinth.com/datapack/trek/version/LvAOPa1r
+  https://github.com/hotsu0p/Trek/blob/main/license
+  See Trek.txt. This separately adapted seventh asset is NOT one of the six unchanged
+  cottages covered by that file's earlier adaptation note: block-state subset of
+  cottage_island.nbt, with the terrain removed and a new playable rear gallery and stair.
+
+v25_port_loom_court
+  Medieval Port City 3.0.21, by ForgiaDeiBuilder and Millenniar, contributor sandto55.
+  https://www.curseforge.com/minecraft/worlds/medieval-port-city/files/6117736
+  https://www.curseforge.com/minecraft/worlds/medieval-port-city/license
+  See Medieval-Port-City.txt. Inhabited, joined crafts parcels; new lower dye kitchen
+  and supported street gallery take the place of the old hill; stairs join both entries.
+
+Source bounding rectangles and cryptographic digests are recorded in
+tools/heritage25/residence-provenance.json in the source distribution. No author
+inventories, entity data, names on signs, commands, or whole maps redistributed.

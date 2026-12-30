@@ -47,9 +47,12 @@ final class SettlementPiece extends StructurePiece {
     final boolean resident;
     final boolean detail;
     final boolean graded;
+    final boolean contour; // Old saved starts without Contour keep their exact grade writer.
     final boolean crafted;
+    final int lifeVersion;
     final String blueprint;
     final int[] cells,grade;
+    final byte[] publicWay; // null for old serialized streets and non-street pieces
 
     static SettlementPiece building(int role,Palette p,int x,int y,int z,int w,int d,int r,long seed,boolean resident){
         return makeBuilding(role,p,x,y,z,w,d,r,seed,resident,false,false,false,null,"");
@@ -78,12 +81,20 @@ final class SettlementPiece extends StructurePiece {
         return new SettlementPiece(role,p,x,y,z,w,d,r,seed,resident,detail,graded,crafted,null,grade,blueprint,new BoundingBox(minX,y-13,minZ,maxX,y+height,maxZ));
     }
     static List<SettlementPiece> roads(Palette p,Collection<Cell> all,long seed) {
-        return cellPieces(ROAD,p,RoadSteps.plan(all),seed);
+        return cellPieces(ROAD,p,RoadSteps.plan(all),seed,null);
+    }
+    static List<SettlementPiece> roads(Palette p,Collection<Cell> all,long seed,Map<Long,Byte> publicWay) {
+        return cellPieces(ROAD,p,RoadSteps.plan(all),seed,publicWay);
     }
     static List<SettlementPiece> fields(Palette p,Collection<Cell> all,long seed){
-        return cellPieces(30,p,all,seed);
+        return cellPieces(30,p,all,seed,null);
     }
-    private static List<SettlementPiece> cellPieces(int kind,Palette p,Collection<Cell> all,long seed) {
+    /** New role: a saved, explicitly surveyed house garden. No interpretation of old IDs changes. */
+    static SettlementPiece garden(Palette p,GardenPlots.Kind kind,int x,int y,int z,int rot,long seed,int[] cells,int low,int high){
+        int loX=x,hiX=x,loZ=z,hiZ=z;for(int i=0;i<cells.length;i+=4){loX=Math.min(loX,cells[i]);hiX=Math.max(hiX,cells[i]);loZ=Math.min(loZ,cells[i+2]);hiZ=Math.max(hiZ,cells[i+2]);}
+        return new SettlementPiece(GardenPlots.ROLE,p,x,y,z,hiX-loX+1,hiZ-loZ+1,rot,seed,false,false,true,false,cells,null,"",new BoundingBox(loX,low,loZ,hiX,high+8,hiZ));
+    }
+    private static List<SettlementPiece> cellPieces(int kind,Palette p,Collection<Cell> all,long seed,Map<Long,Byte> marks) {
         Map<Long,List<Cell>> chunks=new LinkedHashMap<>();
         for(Cell c:all){
             long k=((long)Math.floorDiv(c.x(),16)<<32)^(Math.floorDiv(c.z(),16)&0xffffffffL);
@@ -91,31 +102,36 @@ final class SettlementPiece extends StructurePiece {
         }
         var pieces=new ArrayList<SettlementPiece>();
         for(var list:chunks.values()){
-            int[] arr=new int[4*list.size()];
+            int[] arr=new int[4*list.size()];byte[] finish=marks==null?null:new byte[list.size()];
             int k=0,minX=Integer.MAX_VALUE,minY=minX,minZ=minX,maxX=Integer.MIN_VALUE,maxY=maxX,maxZ=maxX;
             for(Cell c:list){
+                if(finish!=null)finish[k/4]=marks.getOrDefault(StreetWorks.key(c.x(),c.z()),(byte)0);
                 arr[k++]=c.x();arr[k++]=c.y();arr[k++]=c.z();arr[k++]=c.style();
                 minX=Math.min(minX,c.x());minY=Math.min(minY,c.y());minZ=Math.min(minZ,c.z());
                 maxX=Math.max(maxX,c.x());maxY=Math.max(maxY,c.y());maxZ=Math.max(maxZ,c.z());
             }
-            pieces.add(new SettlementPiece(kind,p,minX,minY,minZ,0,0,0,seed,false,false,true,false,arr,null,"",new BoundingBox(minX,minY-7,minZ,maxX,maxY+4,maxZ)));
+            pieces.add(new SettlementPiece(kind,p,minX,minY,minZ,0,0,0,seed,false,false,true,false,arr,null,finish,"",new BoundingBox(minX,minY-(finish!=null?11:7),minZ,maxX,maxY+4,maxZ)));
         }
         return pieces;
     }
     private SettlementPiece(int role,Palette p,int x,int y,int z,int w,int d,int r,long seed,boolean resident,boolean detail,boolean graded,boolean crafted,int[] cells,int[] grade,String blueprint,BoundingBox bb){
-        super(TerraSettlements.PIECE,0,bb);
-        this.role=role;this.p=p;this.x=x;this.y=y;this.z=z;this.w=w;this.d=d;this.r=r;this.seed=seed;this.resident=resident;this.detail=detail;this.graded=graded;this.crafted=crafted;this.cells=cells;this.grade=grade;this.blueprint=blueprint;
+        this(role,p,x,y,z,w,d,r,seed,resident,detail,graded,crafted,cells,grade,null,blueprint,bb);
+    }
+    private SettlementPiece(int role,Palette p,int x,int y,int z,int w,int d,int r,long seed,boolean resident,boolean detail,boolean graded,boolean crafted,int[] cells,int[] grade,byte[] way,String blueprint,BoundingBox bb){
+        super(TerraSettlements.PIECE,0,bb);this.publicWay=way;
+        this.role=role;this.p=p;this.x=x;this.y=y;this.z=z;this.w=w;this.d=d;this.r=r;this.seed=seed;this.resident=resident;this.detail=detail;this.graded=graded;this.crafted=crafted;this.cells=cells;this.grade=grade;this.blueprint=blueprint;this.contour=graded&&grade!=null;this.lifeVersion=InteriorLife.newStockVersion(blueprint,role);
     }
     SettlementPiece(StructurePieceSerializationContext ctx,CompoundTag n){
         super(TerraSettlements.PIECE,n);
         role=n.getIntOr("Role",COTTAGE);p=Palette.values()[Math.clamp(n.getIntOr("Palette",0),0,Palette.values().length-1)];
         x=n.getIntOr("X",boundingBox.minX());y=n.getIntOr("Y",boundingBox.minY()+13);z=n.getIntOr("Z",boundingBox.minZ());
         w=n.getIntOr("W",7);d=n.getIntOr("D",9);r=n.getIntOr("Rot",0)&3;seed=n.getLongOr("Seed",0);
-        resident=n.getIntOr("Resident",0)==1;detail=n.getIntOr("Detail",0)==1;graded=n.getIntOr("GradeVersion",0)==1;crafted=n.getIntOr("CraftVersion",0)==1;cells=n.getIntArray("Cells").orElse(null);grade=n.getIntArray("GradeCells").orElse(null);blueprint=n.getStringOr("BlueprintId","");
+        resident=n.getIntOr("Resident",0)==1;detail=n.getIntOr("Detail",0)==1;graded=n.getIntOr("GradeVersion",0)==1;crafted=n.getIntOr("CraftVersion",0)==1;cells=n.getIntArray("Cells").orElse(null);grade=n.getIntArray("GradeCells").orElse(null);blueprint=n.getStringOr("BlueprintId","");contour=n.getIntOr("Contour",0)==1;lifeVersion=n.getIntOr("LifeVersion",0);
+        byte[] way=n.getByteArray("StreetV1").orElse(null);publicWay=way!=null&&cells!=null&&way.length==cells.length/4?way:null;
     }
     @Override protected void addAdditionalSaveData(StructurePieceSerializationContext ctx,CompoundTag n){
         n.putInt("Role",role);n.putInt("Palette",p.ordinal());n.putInt("X",x);n.putInt("Y",y);n.putInt("Z",z);n.putInt("W",w);n.putInt("D",d);
-        n.putInt("Rot",r);n.putLong("Seed",seed);n.putInt("Resident",resident?1:0);if(detail)n.putInt("Detail",1);if(graded)n.putInt("GradeVersion",1);if(crafted)n.putInt("CraftVersion",1);if(!blueprint.isEmpty())n.putString("BlueprintId",blueprint);if(grade!=null)n.putIntArray("GradeCells",grade);if(cells!=null)n.putIntArray("Cells",cells);
+        n.putInt("Rot",r);n.putLong("Seed",seed);n.putInt("Resident",resident?1:0);if(detail)n.putInt("Detail",1);if(graded)n.putInt("GradeVersion",1);if(contour)n.putInt("Contour",1);if(crafted)n.putInt("CraftVersion",1);if(!blueprint.isEmpty())n.putString("BlueprintId",blueprint);if(lifeVersion!=0)n.putInt("LifeVersion",lifeVersion);if(grade!=null)n.putIntArray("GradeCells",grade);if(cells!=null)n.putIntArray("Cells",cells);if(publicWay!=null)n.putByteArray("StreetV1",publicWay);
     }
     @Override public void postProcess(WorldGenLevel level,StructureManager structures,ChunkGenerator generator,RandomSource random,BoundingBox clip,ChunkPos chunk,BlockPos pivot){
         var b=new Builder(level,clip);
@@ -126,6 +142,7 @@ final class SettlementPiece extends StructurePiece {
             b.blueprintUrban(model);return;
         }
         switch(role){
+            case GardenPlots.ROLE->GardenPlots.place(this,level,clip);
             case ROAD,30->b.road();
             case FARM->b.farm();
             case MARKET->b.market();
@@ -160,13 +177,28 @@ final class SettlementPiece extends StructurePiece {
             return s.isSolid()&&!s.is(Blocks.SNOW)&&!s.is(Blocks.ICE)&&!s.is(Blocks.PACKED_ICE)
                  &&!s.is(net.minecraft.tags.BlockTags.LOGS)&&!s.is(net.minecraft.tags.BlockTags.LEAVES);
         }
-        void footing(int wx,int wy,int wz,int max,BlockState state){
+        boolean footing(int wx,int wy,int wz,int max,BlockState state){
+            if(contour && max==12){
+                // Old saved pieces and designed wharf piles keep their old writer.
+                // New land: prove shallow contact before placing the first support.
+                // Never grow a shaft into a late-carved void or replace a stream.
+                int anchored=0;
+                for(int off=1;off<=5;off++){
+                    pos.set(wx,wy-off,wz);if(!contains(pos))return false;
+                    BlockState below=level.getBlockState(pos);
+                    if(!below.getFluidState().isEmpty())return false;
+                    if(solid(below)){anchored=off;break;}
+                }
+                if(anchored==0)return false;
+                max=anchored-1;
+            }
             for(int off=1;off<=max;off++){
                 pos.set(wx,wy-off,wz);
                 if(!contains(pos))break;
                 if(solid(level.getBlockState(pos)))break;
                 level.setBlock(pos,state,FLAGS);
             }
+            return true;
         }
         // A one-block service skirt around the walls exposes the plinth and
         // ground-floor windows. The outer cell is a short retaining masonry
@@ -174,6 +206,7 @@ final class SettlementPiece extends StructurePiece {
         void gradeSite(){
             for(int i=0;i+3<grade.length;i+=4){
                 int u=grade[i],v=grade[i+1],relief=grade[i+2],kind=grade[i+3];
+                if(contour){contourApron(u,v,relief,kind);continue;}
                 if(kind==1){
                     BlockPos g=global(u,0,v);
                     // Each piece is invoked once per intersecting chunk. Do
@@ -202,6 +235,44 @@ final class SettlementPiece extends StructurePiece {
                 }
             }
         }
+        /**
+         * A dry native fringe is not a wooden deck. Leave the downhill skirt
+         * at its own elevation; on a 3–4 block descent form a single low tread
+         * below the house. The outside native grass cap stays on uphill masonry.
+         */
+        void contourApron(int u,int v,int relief,int kind){
+            BlockPos g=global(u,0,v);
+            if(!contains(g))return;
+            if(kind==1){
+                int tread=Math.clamp(relief,-2,0);
+                BlockPos cap=global(u,tread,v);
+                if(!contains(cap))return;
+                BlockState ground=level.getBlockState(cap);
+                if(!ground.getFluidState().isEmpty())return;
+                if(tread!=relief||!solid(ground)){
+                    if(!solid(ground)&&!footing(cap.getX(),cap.getY(),cap.getZ(),12,p.foundation))return;
+                    BlockState surface=p.foundation;
+                    if(tread<=relief&&p!=Palette.DESERT&&p!=Palette.BADLANDS){
+                        // Drainage strip under the cut, not a pure stone outline at every sill.
+                        surface=Blocks.GRAVEL.defaultBlockState();
+                    }
+                    set(u,tread,v,surface);
+                }
+                // Do not scour the lower, descending slope up to the house floor.
+                // Clear only the occupied cut; authored porches are stamped later.
+                for(int h=tread+1;h<=Math.max(3,relief+1);h++){
+                    pos.set(g.getX(),y+h,g.getZ());if(!contains(pos))continue;
+                    if(!level.getBlockState(pos).getFluidState().isEmpty())continue;
+                    set(u,h,v,AIR);
+                }
+            }else if(kind==2&&relief>=2){
+                for(int h=0;h<Math.min(3,relief);h++){
+                    pos.set(g.getX(),y+h,g.getZ());if(!contains(pos))continue;
+                    BlockState was=level.getBlockState(pos);
+                    if(solid(was)&&was.getFluidState().isEmpty())set(u,h,v,p.foundation);
+                }
+            }
+        }
         void plate(int a,int v0,int b,int v1,int clear){
             for(int v=v0;v<=v1;v++)for(int u=a;u<=b;u++){
                 BlockPos g=global(u,0,v);
@@ -219,13 +290,14 @@ final class SettlementPiece extends StructurePiece {
             for(int i=0;i+3<cells.length;i+=4){
                 int x=cells[i],y=cells[i+1],z=cells[i+2],style=cells[i+3];
                 pos.set(x,y,z);if(!contains(pos))continue;
+                if(publicWay!=null&&(style==TerrainWorks.BRIDGE||style==TerrainWorks.RAIL)){TerrainWorks.bridge(level,clip,boundingBox,p,x,y,z,style,publicWay[i/4]&255);continue;}
                 if(style>=3){TerrainWorks.place(level,clip,boundingBox,p,seed,x,y,z,style);continue;}
                 // Cut or fill only a narrow pedestrian strip. The planner excludes water.
                 footing(x,y,z,6,p.foundation);
                 int pattern=(int)(hash(x,y,z)&7);
                 BlockState s=style==2?(pattern<2?p.foundation:Blocks.STONE_BRICKS.defaultBlockState()):style==1?(pattern<3?p.foundation:Blocks.GRAVEL.defaultBlockState()):pattern<2?p.foundation:pattern<5?Blocks.PACKED_MUD.defaultBlockState():Blocks.COARSE_DIRT.defaultBlockState();
                 if(p==Palette.DESERT||p==Palette.BADLANDS)s=pattern<2?p.floor:p.foundation;
-                at(x,y,z,RoadSurface.select(s,style,p));
+                at(x,y,z,publicWay==null?RoadSurface.select(s,style,p):StreetWorks.surface(publicWay[i/4]&15,style,p,seed,x,z));
                 for(int j=1;j<=4;j++)at(x,y+j,z,AIR);
             }
         }
@@ -1284,6 +1356,10 @@ final class SettlementPiece extends StructurePiece {
                 int top=deck?Math.max(2,bounds[1]+1):bounds[1]+1;
                 for(int h=lo;h<=Math.min(84,top);h++)set(u,h,v,AIR);
             }
+            // Compute on source voxels only. No chunk reads to locate an
+            // adjoining store, and no mutations to an authored floor, bed
+            // or workstation. Missing LifeVersion is an existing old piece.
+            var stock=InteriorLife.forPiece(lifeVersion,bp,seed,resident,role).orElse(null);
             for(int i=0;i<bp.blocks.length;i+=4){
                 int u=bp.blocks[i],h=bp.blocks[i+1],v=bp.blocks[i+2];BlockState state=bp.state(bp.blocks[i+3],r,p);
                 if(state.is(Blocks.STRUCTURE_VOID))continue;
@@ -1297,7 +1373,13 @@ final class SettlementPiece extends StructurePiece {
                             !existing.getFluidState().isEmpty());
                 }
                 at(q.getX(),q.getY(),q.getZ(),state);
-                if(state.is(Blocks.CHEST))RandomizableContainer.setBlockEntityLootTable(level,RandomSource.create(hash(u,h,v)),q,SUPPLIES);
+                if(lifeVersion==0&&state.is(Blocks.CHEST))
+                    RandomizableContainer.setBlockEntityLootTable(level,RandomSource.create(hash(u,h,v)),q,SUPPLIES);
+                if(stock!=null&&stock.position().equals(new InteriorLife.At(u,h,v))&&
+                    (state.is(Blocks.CHEST)||state.is(Blocks.BARREL))) {
+                    var table=ResourceKey.create(Registries.LOOT_TABLE,TerraSettlements.id("chests/"+stock.trade().table()));
+                    RandomizableContainer.setBlockEntityLootTable(level,RandomSource.create(hash(u,h,v)),q,table);
+                }
             }
             if(resident&&bp.spawn!=null&&bp.spawn.length==3)villager(bp.spawn[0],bp.spawn[1],bp.spawn[2]);
         }
@@ -1311,7 +1393,7 @@ final class SettlementPiece extends StructurePiece {
             return h<=0||h==1&&(hash(u>>1,0,v>>1)&3)==0?c.rough():c.masonry();
         }
         void craftPlinth(CraftProfile c,int a){
-            if(grade==null)return;
+            if(grade==null||contour)return;
             // Existing GradeCells already carry the real ground heights. Only
             // exposed foundation faces gain distinct courses and buttresses.
             for(int i=0;i+3<grade.length;i+=4){

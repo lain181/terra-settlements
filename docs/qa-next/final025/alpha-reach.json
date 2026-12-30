@@ -1,0 +1,352 @@
+{
+  "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60\u00d71.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it.",
+  "unknown_states": [],
+  "lots": [
+    {
+      "id": "v25_trek_tidewatch",
+      "at": [
+        2766,
+        147,
+        1848
+      ],
+      "rot": 2,
+      "res": true,
+      "role": 29,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        -1.0,
+        6.0
+      ],
+      "crossable_door_tiles": 4,
+      "interactions": {
+        "bed": {
+          "reached": 1,
+          "total": 1,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 15,
+          "total": 42,
+          "unreached_examples": [
+            [
+              2773,
+              155,
+              1841,
+              "barrel"
+            ],
+            [
+              2772,
+              151,
+              1845,
+              "barrel"
+            ],
+            [
+              2772,
+              151,
+              1841,
+              "barrel"
+            ]
+          ]
+        },
+        "interest": {
+          "reached": 23,
+          "total": 27,
+          "unreached_examples": [
+            [
+              2773,
+              156,
+              1839,
+              "bookshelf"
+            ],
+            [
+              2771,
+              160,
+              1842,
+              "chest"
+            ],
+            [
+              2764,
+              156,
+              1840,
+              "chest"
+            ]
+          ]
+        }
+      },
+      "route_nodes": 383,
+      "cautions": {
+        "ladder_blocks": 9
+      }
+    },
+    {
+      "id": "v19_trek_church",
+      "at": [
+        2794,
+        142,
+        1828
+      ],
+      "rot": 2,
+      "res": false,
+      "role": 23,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        2.88
+      ],
+      "crossable_door_tiles": 1,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 1,
+          "total": 1,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 1,
+          "total": 1,
+          "unreached_examples": []
+        }
+      },
+      "route_nodes": 260,
+      "cautions": {}
+    },
+    {
+      "id": "v19_trek_spruce_cottage",
+      "at": [
+        2798,
+        148,
+        1871
+      ],
+      "rot": 3,
+      "res": true,
+      "role": 29,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        3.0
+      ],
+      "crossable_door_tiles": 1,
+      "interactions": {
+        "bed": {
+          "reached": 1,
+          "total": 1,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 2,
+          "total": 3,
+          "unreached_examples": [
+            [
+              2806,
+              155,
+              1872,
+              "barrel"
+            ]
+          ]
+        },
+        "interest": {
+          "reached": 5,
+          "total": 8,
+          "unreached_examples": [
+            [
+              2805,
+              153,
+              1872,
+              "bookshelf"
+            ],
+            [
+              2803,
+              155,
+              1871,
+              "chest"
+            ],
+            [
+              2805,
+              153,
+              1871,
+              "bookshelf"
+            ]
+          ]
+        }
+      },
+      "route_nodes": 160,
+      "cautions": {
+        "ladder_blocks": 4
+      }
+    },
+    {
+      "id": "v07_16_weavers_jettied_close",
+      "at": [
+        2801,
+        150,
+        1886
+      ],
+      "rot": 3,
+      "res": true,
+      "role": 13,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        6.0
+      ],
+      "crossable_door_tiles": 2,
+      "interactions": {
+        "bed": {
+          "reached": 1,
+          "total": 1,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 5,
+          "total": 5,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 2,
+          "total": 2,
+          "unreached_examples": []
+        }
+      },
+      "route_nodes": 124,
+      "cautions": {}
+    },
+    {
+      "id": "v19_trek_spruce_cottage",
+      "at": [
+        2786,
+        156,
+        1895
+      ],
+      "rot": 0,
+      "res": true,
+      "role": 29,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        3.0
+      ],
+      "crossable_door_tiles": 1,
+      "interactions": {
+        "bed": {
+          "reached": 1,
+          "total": 1,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 2,
+          "total": 3,
+          "unreached_examples": [
+            [
+              2785,
+              163,
+              1903,
+              "barrel"
+            ]
+          ]
+        },
+        "interest": {
+          "reached": 5,
+          "total": 8,
+          "unreached_examples": [
+            [
+              2785,
+              161,
+              1902,
+              "bookshelf"
+            ],
+            [
+              2786,
+              163,
+              1900,
+              "chest"
+            ],
+            [
+              2786,
+              161,
+              1902,
+              "bookshelf"
+            ]
+          ]
+        }
+      },
+      "route_nodes": 159,
+      "cautions": {
+        "ladder_blocks": 4
+      }
+    },
+    {
+      "id": "v19_trek_spruce_cottage",
+      "at": [
+        2806,
+        144,
+        1847
+      ],
+      "rot": 0,
+      "res": true,
+      "role": 29,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        3.0
+      ],
+      "crossable_door_tiles": 1,
+      "interactions": {
+        "bed": {
+          "reached": 1,
+          "total": 1,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 2,
+          "total": 3,
+          "unreached_examples": [
+            [
+              2805,
+              151,
+              1855,
+              "barrel"
+            ]
+          ]
+        },
+        "interest": {
+          "reached": 5,
+          "total": 8,
+          "unreached_examples": [
+            [
+              2805,
+              149,
+              1854,
+              "bookshelf"
+            ],
+            [
+              2806,
+              151,
+              1852,
+              "chest"
+            ],
+            [
+              2806,
+              149,
+              1854,
+              "bookshelf"
+            ]
+          ]
+        }
+      },
+      "route_nodes": 167,
+      "cautions": {
+        "ladder_blocks": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "normal-city": {
+    "kind": "city",
+    "structure_start": [
+      13784,
+      21784
+    ],
+    "xyz": [
+      13758,
+      67,
+      21708
+    ],
+    "y_source": 66,
+    "floor": "minecraft:gravel",
+    "over": [
+      "minecraft:air",
+      "minecraft:air"
+    ],
+    "facing_aim": [
+      13798,
+      82,
+      21714
+    ],
+    "yaw": -82.1,
+    "pitch": -18.5,
+    "tp": "/tp @s 13758.5 67 21708.5 -82.1 -18.5",
+    "source": "final-showcase"
+  },
+  "coast-town": {
+    "kind": "market_town",
+    "structure_start": [
+      8552,
+      9064
+    ],
+    "xyz": [
+      8561,
+      65,
+      9089
+    ],
+    "y_source": 64,
+    "floor": "minecraft:gravel",
+    "over": [
+      "minecraft:air",
+      "minecraft:air"
+    ],
+    "facing_aim": [
+      8572,
+      71,
+      9103
+    ],
+    "yaw": -37.9,
+    "pitch": -14.4,
+    "tp": "/tp @s 8561.5 65 9089.5 -37.9 -14.4",
+    "source": "final-showcase"
+  },
+  "forest-keep": {
+    "kind": "city",
+    "structure_start": [
+      32472,
+      -19352
+    ],
+    "xyz": [
+      32480,
+      71,
+      -19349
+    ],
+    "y_source": 70,
+    "floor": "minecraft:stone_bricks",
+    "over": [
+      "minecraft:air",
+      "minecraft:air"
+    ],
+    "facing_aim": [
+      32500,
+      78,
+      -19338
+    ],
+    "yaw": -61.7,
+    "pitch": -13.7,
+    "tp": "/tp @s 32480.5 71 -19348.5 -61.7 -13.7",
+    "source": "final-showcase"
+  },
+  "snow-town": {
+    "kind": "market_town",
+    "structure_start": [
+      -2968,
+      6520
+    ],
+    "xyz": [
+      -2972,
+      97,
+      6506
+    ],
+    "y_source": 96,
+    "floor": "minecraft:snow",
+    "over": [
+      "minecraft:air",
+      "minecraft:air"
+    ],
+    "facing_aim": [
+      -2977,
+      105,
+      6504
+    ],
+    "yaw": 114.4,
+    "pitch": -46.6,
+    "tp": "/tp @s -2971.5 97 6506.5 114.4 -46.6",
+    "source": "final-showcase"
+  },
+  "flat-forum": {
+    "kind": "city",
+    "structure_start": [
+      -3032,
+      2200
+    ],
+    "xyz": [
+      -3011,
+      -60,
+      2207
+    ],
+    "y_source": -61,
+    "floor": "minecraft:stone_bricks",
+    "over": [
+      "minecraft:air",
+      "minecraft:air"
+    ],
+    "facing_aim": [
+      -3084,
+      -34,
+      2202
+    ],
+    "yaw": 94.3,
+    "pitch": -18.3,
+    "tp": "/tp @s -3010.5 -60 2207.5 94.3 -18.3",
+    "source": "final-flat"
+  },
+  "flat-curtain": {
+    "kind": "city",
+    "structure_start": [
+      -936,
+      728
+    ],
+    "xyz": [
+      -1018,
+      -60,
+      728
+    ],
+    "y_source": -61,
+    "floor": "minecraft:cobblestone",
+    "over": [
+      "minecraft:air",
+      "minecraft:air"
+    ],
+    "facing_aim": [
+      -1027,
+      -54,
+      728
+    ],
+    "yaw": 93.0,
+    "pitch": -24.7,
+    "tp": "/tp @s -1017.5 -60 728.5 93.0 -24.7",
+    "source": "final-flat"
+  },
+  "alpine-village": {
+    "kind": "village",
+    "structure_start": [
+      2792,
+      1864
+    ],
+    "xyz": [
+      2777,
+      150,
+      1861
+    ],
+    "y_source": 149,
+    "floor": "minecraft:dirt_path",
+    "over": [
+      "minecraft:air",
+      "minecraft:air"
+    ],
+    "facing_aim": [
+      2766,
+      159,
+      1839
+    ],
+    "yaw": 152.9,
+    "pitch": -16.3,
+    "tp": "/tp @s 2777.5 150 1861.5 152.9 -16.3",
+    "source": "final-alpha"
+  }
+}

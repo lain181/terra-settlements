@@ -1,0 +1,83 @@
+[
+  {
+    "name": "06-abbey-from-the-rear",
+    "requested_stand_xzy": [
+      -2946,
+      2149,
+      -61
+    ],
+    "eye": [
+      -2945.5,
+      -58.38,
+      2149.5
+    ],
+    "support": "grass_block",
+    "target": [
+      -2974,
+      -46,
+      2171
+    ],
+    "fov": 81,
+    "far": 60,
+    "height": 46,
+    "sampled_columns": {
+      "minecraft:full": 3427
+    },
+    "solid_cells": 16910,
+    "drawn_faces": 24210
+  },
+  {
+    "name": "07-cloister-ribs-from-the-garden",
+    "requested_stand_xzy": [
+      -2964,
+      2163,
+      -61
+    ],
+    "eye": [
+      -2963.5,
+      -58.38,
+      2163.5
+    ],
+    "support": "stone_bricks",
+    "target": [
+      -2985,
+      -48,
+      2182
+    ],
+    "fov": 90,
+    "far": 46,
+    "height": 50,
+    "sampled_columns": {
+      "minecraft:full": 2399
+    },
+    "solid_cells": 13099,
+    "drawn_faces": 17362
+  },
+  {
+    "name": "08-through-the-receiving-gate",
+    "requested_stand_xzy": [
+      -2994,
+      2221,
+      -61
+    ],
+    "eye": [
+      -2993.5,
+      -58.38,
+      2221.5
+    ],
+    "support": "packed_mud",
+    "target": [
+      -2986,
+      -51,
+      2233
+    ],
+    "fov": 85,
+    "far": 33,
+    "height": 32,
+    "sampled_columns": {
+      "minecraft:full": 1195
+    },
+    "solid_cells": 6492,
+    "drawn_faces": 8397
+  }
+]

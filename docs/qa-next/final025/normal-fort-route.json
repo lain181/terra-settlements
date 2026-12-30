@@ -1,0 +1,84 @@
+{
+  "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60\u00d71.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it.",
+  "unknown_states": [],
+  "lots": [
+    {
+      "id": "v25_trek_charter_keep",
+      "at": [
+        32500,
+        69,
+        -19346
+      ],
+      "rot": 0,
+      "res": false,
+      "role": 40,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        0.0,
+        8.0
+      ],
+      "crossable_door_tiles": 9,
+      "interactions": {
+        "bed": {
+          "reached": 1,
+          "total": 1,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 41,
+          "total": 53,
+          "unreached_examples": [
+            [
+              32487,
+              96,
+              -19342,
+              "barrel"
+            ],
+            [
+              32488,
+              84,
+              -19339,
+              "barrel"
+            ],
+            [
+              32491,
+              96,
+              -19338,
+              "barrel"
+            ]
+          ]
+        },
+        "interest": {
+          "reached": 29,
+          "total": 37,
+          "unreached_examples": [
+            [
+              32491,
+              84,
+              -19340,
+              "bookshelf"
+            ],
+            [
+              32491,
+              85,
+              -19340,
+              "bookshelf"
+            ],
+            [
+              32509,
+              72,
+              -19343,
+              "chest"
+            ]
+          ]
+        }
+      },
+      "route_nodes": 1007,
+      "cautions": {
+        "dynamic_caution": 6,
+        "ladder_blocks": 30
+      }
+    }
+  ]
+}

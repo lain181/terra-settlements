@@ -1,0 +1,437 @@
+{
+  "cathedral": {
+    "nodes": 9122,
+    "reachable": {
+      "nave": {
+        "at": [
+          0,
+          0,
+          20
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "ambulatory": {
+        "at": [
+          -9,
+          0,
+          47
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "chancel": {
+        "at": [
+          0,
+          0,
+          48
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "organ loft": {
+        "at": [
+          -2,
+          9,
+          7
+        ],
+        "reachable": true,
+        "nearest": 1.0
+      },
+      "south belfry": {
+        "at": [
+          14,
+          38,
+          7
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      }
+    },
+    "failed": []
+  },
+  "palace": {
+    "nodes": 14107,
+    "reachable": {
+      "rotunda": {
+        "at": [
+          0,
+          0,
+          25
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "reading room": {
+        "at": [
+          20,
+          8,
+          27
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "upper conference": {
+        "at": [
+          -19,
+          15,
+          29
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "rear entrance": {
+        "at": [
+          0,
+          0,
+          34
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      }
+    },
+    "failed": []
+  },
+  "court": {
+    "nodes": 7095,
+    "reachable": {
+      "hearing": {
+        "at": [
+          0,
+          5,
+          21
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "law archive": {
+        "at": [
+          -12,
+          0,
+          25
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "records passage": {
+        "at": [
+          17,
+          0,
+          26
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "bench": {
+        "at": [
+          0,
+          5,
+          29
+        ],
+        "reachable": true,
+        "nearest": 0.5
+      },
+      "balcony": {
+        "at": [
+          17,
+          14,
+          30
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      }
+    },
+    "failed": []
+  },
+  "exchange": {
+    "nodes": 9534,
+    "reachable": {
+      "market": {
+        "at": [
+          4,
+          0,
+          16
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "looms": {
+        "at": [
+          8,
+          0,
+          23
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "books": {
+        "at": [
+          -12,
+          0,
+          26
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "gallery": {
+        "at": [
+          10,
+          8,
+          20
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "timekeeper": {
+        "at": [
+          0,
+          32,
+          7
+        ],
+        "reachable": true,
+        "nearest": 1.0
+      },
+      "rear delivery": {
+        "at": [
+          0,
+          0,
+          29
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      }
+    },
+    "failed": []
+  },
+  "abbey": {
+    "nodes": 4476,
+    "reachable": {
+      "nave": {
+        "at": [
+          0,
+          0,
+          13
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "cloister": {
+        "at": [
+          15,
+          0,
+          39
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "scriptorium": {
+        "at": [
+          14,
+          0,
+          53
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "choir": {
+        "at": [
+          -6,
+          0,
+          43
+        ],
+        "reachable": true,
+        "nearest": 1.0
+      },
+      "ambulatory": {
+        "at": [
+          -6,
+          0,
+          51
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "belfry": {
+        "at": [
+          -15,
+          22,
+          26
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      }
+    },
+    "failed": []
+  },
+  "signoria": {
+    "nodes": 6775,
+    "reachable": {
+      "loggia": {
+        "at": [
+          0,
+          0,
+          6
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "courtyard": {
+        "at": [
+          3,
+          0,
+          18
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "council hall": {
+        "at": [
+          1,
+          9,
+          26
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "notary": {
+        "at": [
+          17,
+          9,
+          29
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "bell": {
+        "at": [
+          -18,
+          42,
+          10
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      }
+    },
+    "failed": []
+  },
+  "assize": {
+    "nodes": 5552,
+    "reachable": {
+      "market walk": {
+        "at": [
+          0,
+          0,
+          18
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "archive": {
+        "at": [
+          -12,
+          0,
+          25
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "public landing": {
+        "at": [
+          15,
+          8,
+          16
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "upper courtroom": {
+        "at": [
+          0,
+          8,
+          17
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "recorder": {
+        "at": [
+          -11,
+          8,
+          23
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      }
+    },
+    "failed": []
+  },
+  "fondaco": {
+    "nodes": 4666,
+    "reachable": {
+      "warehouse": {
+        "at": [
+          16,
+          0,
+          11
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "court": {
+        "at": [
+          0,
+          0,
+          15
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "upper loggia": {
+        "at": [
+          9,
+          7,
+          11
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "clerk": {
+        "at": [
+          18,
+          9,
+          19
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "cargo landing": {
+        "at": [
+          13,
+          9,
+          19
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "old shop": {
+        "at": [
+          -8,
+          0,
+          15
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      },
+      "rear lane": {
+        "at": [
+          3,
+          0,
+          27
+        ],
+        "reachable": true,
+        "nearest": 0.0
+      }
+    },
+    "failed": []
+  }
+}

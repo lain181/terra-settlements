@@ -17,13 +17,33 @@ import net.minecraft.world.level.levelgen.structure.StructureStart;
  * No chunk-load events, no server ticks, no shared worldgen-thread state. */
 public final class SettlementDecoration {
     private static final int FLAGS=Block.UPDATE_CLIENTS|Block.UPDATE_KNOWN_SHAPE;
-    private record Context(WorldGenLevel level,List<SettlementPiece> pieces,Set<Long> treeBuffer,int minX,int minZ){}
+    private record Context(WorldGenLevel level,List<SettlementPiece> pieces,CanopyMask treeBuffer,int minX,int minZ){}
     private static final ThreadLocal<Context> ACTIVE=new ThreadLocal<>();
-    private static long key(int x,int z){return ((long)x<<32)^(z&0xffffffffL);}
-    private static void buffer(Set<Long> mask,int x,int z,int minX,int minZ){
-        if(x<minX-16||x>minX+31||z<minZ-16||z>minZ+31)return;
-        // Small canopy clearance around actual cells, not blanket biome clearing.
-        for(int dx=-4;dx<=4;dx++)for(int dz=-4;dz<=4;dz++)if(dx*dx+dz*dz<=20)mask.add(key(x+dx,z+dz));
+    // One long per row, including the complete legacy halo. Same disk-shaped
+    // stencil as 0.24, without allocating a boxed Long at every repeated tap.
+    static final class CanopyMask {
+        final int minX,minZ; final long[] rows=new long[56];
+        CanopyMask(int mx,int mz){minX=mx;minZ=mz;}
+        void add(int x,int z,boolean halo){int dx=x-minX+20,dz=z-minZ+20;if(dx<4||dx>51||dz<4||dz>51)return;
+            if(!halo){rows[dz]|=1L<<dx;return;}
+            for(int j=-4;j<=4;j++){int half=Math.abs(j)==4?2:Math.abs(j)==3?3:4;rows[dz+j]|=((1L<<(half*2+1))-1)<<(dx-half);}
+        }
+        boolean at(int x,int z){int dx=x-minX+20,dz=z-minZ+20;return dx>=0&&dx<56&&dz>=0&&dz<56&&(rows[dz]&(1L<<dx))!=0;}
+    }
+    static void protect(CanopyMask mask,SettlementPiece p,boolean newGardens){
+        var b=p.getBoundingBox();int minX=mask.minX,minZ=mask.minZ;
+        if(b.maxX()<minX-16||b.minX()>minX+31||b.maxZ()<minZ-16||b.minZ()>minZ+31)return;
+        if(p.cells!=null&&p.graded){for(int i=0;i+3<p.cells.length;i+=4)mask.add(p.cells[i],p.cells[i+2],p.role!=GardenPlots.ROLE);return;}
+        if(p.role==SettlementPlan.COURTYARD)return;
+        var bp=newGardens&&!p.blueprint.isEmpty()?BlueprintCatalog.byId(p.blueprint):null;
+        for(int x=Math.max(b.minX(),minX-16);x<=Math.min(b.maxX(),minX+31);x++)for(int z=Math.max(b.minZ(),minZ-16);z<=Math.min(b.maxZ(),minZ+31);z++){
+            // Old saved starts keep exactly their BB protection. New starts
+            // use actual authored columns + floor: the empty corners of a bent
+            // roof or L-shaped back yard are no longer a clearing ordinance.
+            if(bp!=null){int u=SettlementPlan.rx(x-p.x,z-p.z,-p.r),v=SettlementPlan.rz(x-p.x,z-p.z,-p.r);
+                if(!bp.columns.containsKey(BlueprintCatalog.key(u,v))&&!bp.floor(u,v))continue;}
+            mask.add(x,z,true);
+        }
     }
     public static void begin(WorldGenLevel level,ChunkAccess chunk,StructureManager structures){
         ACTIVE.remove();
@@ -31,27 +51,20 @@ public final class SettlementDecoration {
         // Use only the generating chunk's existing structure references. No
         // extra chunk loads or distant queries from the decoration worker.
         if(chunk.getAllReferences().keySet().stream().noneMatch(s->s instanceof SettlementStructure))return;
-        var pos=chunk.getPos();var all=new ArrayList<SettlementPiece>();
+        var pos=chunk.getPos();var all=new ArrayList<SettlementPiece>();int minX=pos.getMinBlockX(),minZ=pos.getMinBlockZ();var mask=new CanopyMask(minX,minZ);
         for(StructureStart start:structures.startsForStructure(pos.x(),pos.z(),s->s instanceof SettlementStructure)){
             var pieces=start.getPieces().stream().filter(p->p instanceof SettlementPiece).map(p->(SettlementPiece)p).toList();
             // Legacy 0.3.0 saved starts intentionally receive no new work.
-            if(pieces.stream().anyMatch(p->p.graded))all.addAll(pieces);
-        }
-        if(all.isEmpty())return;
-        int minX=pos.getMinBlockX(),minZ=pos.getMinBlockZ();Set<Long> mask=new HashSet<>();
-        for(var p:all){
-            var b=p.getBoundingBox();
-            if(b.maxX()<minX-16||b.minX()>minX+31||b.maxZ()<minZ-16||b.minZ()>minZ+31)continue;
-            if(p.cells!=null&&p.graded){
-                for(int i=0;i+3<p.cells.length;i+=4)buffer(mask,p.cells[i],p.cells[i+2],minX,minZ);
-            }else if(p.role!=SettlementPlan.COURTYARD){
-                for(int x=Math.max(b.minX(),minX-16);x<=Math.min(b.maxX(),minX+31);x++)for(int z=Math.max(b.minZ(),minZ-16);z<=Math.min(b.maxZ(),minZ+31);z++)buffer(mask,x,z,minX,minZ);
+            if(pieces.stream().anyMatch(p->p.graded)){
+                all.addAll(pieces);boolean newGardens=pieces.stream().anyMatch(p->p.role==GardenPlots.ROLE);
+                for(var p:pieces)protect(mask,p,newGardens);
             }
         }
+        if(all.isEmpty())return;
         ACTIVE.set(new Context(level,List.copyOf(all),mask,minX,minZ));
     }
     public static boolean rejectTree(WorldGenLevel level,BlockPos origin){
-        Context c=ACTIVE.get();return c!=null&&c.level==level&&c.treeBuffer.contains(key(origin.getX(),origin.getZ()));
+        Context c=ACTIVE.get();return c!=null&&c.level==level&&c.treeBuffer.at(origin.getX(),origin.getZ());
     }
     private static boolean tree(BlockState s){return s.is(BlockTags.LOGS)||s.is(BlockTags.LEAVES);}
     private static boolean crop(BlockState s){return s.is(Blocks.WHEAT)||s.is(Blocks.CARROTS)||s.is(Blocks.POTATOES);}
@@ -68,6 +81,7 @@ public final class SettlementDecoration {
         // touch block entities/intentional square fountains, balconies, rails.
         for(var p:c.pieces){
             if(!p.graded||p.cells==null)continue;
+            if(p.role==GardenPlots.ROLE){GardenPlots.weed(p,level,clip);continue;}
             for(int i=0;i+3<p.cells.length;i+=4){
                 int x=p.cells[i],y=p.cells[i+1],z=p.cells[i+2],style=p.cells[i+3];if(x<minX||x>maxX||z<minZ||z>maxZ)continue;
                 BlockPos base=new BlockPos(x,y,z);

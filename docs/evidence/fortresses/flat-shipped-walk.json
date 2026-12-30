@@ -1,0 +1,238 @@
+{
+  "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60\u00d71.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it.",
+  "unknown_states": [],
+  "lots": [
+    {
+      "id": "v25_trek_charter_keep",
+      "at": [
+        -908,
+        -61,
+        733
+      ],
+      "rot": 0,
+      "res": false,
+      "role": 40,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        0.0,
+        8.0
+      ],
+      "crossable_door_tiles": 9,
+      "interactions": {
+        "bed": {
+          "reached": 1,
+          "total": 1,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 41,
+          "total": 53,
+          "unreached_examples": [
+            [
+              -921,
+              -34,
+              737,
+              "barrel"
+            ],
+            [
+              -920,
+              -46,
+              740,
+              "barrel"
+            ],
+            [
+              -917,
+              -34,
+              741,
+              "barrel"
+            ]
+          ]
+        },
+        "interest": {
+          "reached": 29,
+          "total": 37,
+          "unreached_examples": [
+            [
+              -917,
+              -46,
+              739,
+              "bookshelf"
+            ],
+            [
+              -917,
+              -45,
+              739,
+              "bookshelf"
+            ],
+            [
+              -899,
+              -58,
+              736,
+              "chest"
+            ]
+          ]
+        }
+      },
+      "route_nodes": 1021,
+      "cautions": {
+        "dynamic_caution": 6,
+        "ladder_blocks": 30
+      }
+    },
+    {
+      "id": "v07_21_guild_v07_25_fort_gallery",
+      "at": [
+        -936,
+        -61,
+        652
+      ],
+      "rot": 0,
+      "res": false,
+      "role": 36,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        9.0
+      ],
+      "crossable_door_tiles": 0,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 2,
+          "total": 2,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        }
+      },
+      "route_nodes": 241,
+      "cautions": {}
+    },
+    {
+      "id": "v07_21_guild_v07_25_fort_postern",
+      "at": [
+        -842,
+        -61,
+        728
+      ],
+      "rot": 1,
+      "res": false,
+      "role": 38,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        9.0
+      ],
+      "crossable_door_tiles": 0,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        }
+      },
+      "route_nodes": 277,
+      "cautions": {
+        "ladder_blocks": 8
+      }
+    },
+    {
+      "id": "v07_21_guild_v07_25_fort_postern",
+      "at": [
+        -936,
+        -61,
+        822
+      ],
+      "rot": 2,
+      "res": false,
+      "role": 38,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        9.0
+      ],
+      "crossable_door_tiles": 0,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        }
+      },
+      "route_nodes": 277,
+      "cautions": {
+        "ladder_blocks": 8
+      }
+    },
+    {
+      "id": "v07_21_guild_v07_25_fort_market",
+      "at": [
+        -1027,
+        -61,
+        728
+      ],
+      "rot": 3,
+      "res": false,
+      "role": 38,
+      "front_start": true,
+      "entered_middle": true,
+      "walk_height_relative": [
+        1.0,
+        9.0
+      ],
+      "crossable_door_tiles": 0,
+      "interactions": {
+        "bed": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        },
+        "job": {
+          "reached": 1,
+          "total": 1,
+          "unreached_examples": []
+        },
+        "interest": {
+          "reached": 0,
+          "total": 0,
+          "unreached_examples": []
+        }
+      },
+      "route_nodes": 278,
+      "cautions": {
+        "ladder_blocks": 12
+      }
+    }
+  ]
+}

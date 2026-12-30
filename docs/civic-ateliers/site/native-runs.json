@@ -1,0 +1,110 @@
+{
+  "superflatForced": {
+    "jar": "arch-audition-2-not-for-release.jar",
+    "sha256": "3f537c5db7ed2af3814d299f75256261c34277edbd2cc7a6e698e50f85006574",
+    "seed": 12345,
+    "type": "minecraft:flat",
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "samples": [
+      {
+        "x": -3032,
+        "z": 2200,
+        "begin": 10.96,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 20.674,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 126,
+        "pieces": 284,
+        "landmarks": {
+          "v07_24_atelier_abbey": 1,
+          "v07_24_atelier_fondaco": 1,
+          "v07_24_atelier_palace": 1
+        },
+        "piece_bounds": [
+          -3138,
+          -74,
+          2109,
+          -2920,
+          23,
+          2298
+        ],
+        "full_bounds": [
+          -197,
+          131,
+          -183,
+          143
+        ],
+        "chunk_counts": {
+          "minecraft:full": 195
+        },
+        "block_entities": 934,
+        "cover_seconds": 9.665,
+        "located": [
+          -3040,
+          2192
+        ],
+        "end": 30.378
+      }
+    ],
+    "wall_seconds": 34.676,
+    "max_rss_KiB": 901096,
+    "exitcode": 0
+  },
+  "normalWithoutRootTerrain": {
+    "jar": "terra-settlements-0.24.0-mc26.3-fabric.jar",
+    "sha256": "4f3c1af4d31f6205a35448da904a4c3118aefd7e635b87c720a1c360618913ac",
+    "seed": 12345,
+    "type": "minecraft:normal",
+    "qa_mod": null,
+    "reverse": false,
+    "prior_world_copy": false,
+    "samples": [
+      {
+        "x": 13784,
+        "z": 21784,
+        "begin": 23.899,
+        "anchor_status": "minecraft:full",
+        "start_read_s": 95.332,
+        "structures": [
+          "terra_settlements:city"
+        ],
+        "type": "terra_settlements:city",
+        "homes": 103,
+        "pieces": 265,
+        "landmarks": {},
+        "piece_bounds": [
+          13698,
+          49,
+          21684,
+          13883,
+          127,
+          21881
+        ],
+        "full_bounds": [
+          856,
+          1355,
+          867,
+          1367
+        ],
+        "chunk_counts": {
+          "minecraft:full": 156
+        },
+        "block_entities": 628,
+        "cover_seconds": 23.062000000000012,
+        "located": [
+          13776,
+          21776
+        ],
+        "end": 118.441
+      }
+    ],
+    "wall_seconds": 124.864,
+    "max_rss_KiB": 1335552,
+    "exitcode": 0
+  }
+}

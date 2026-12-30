@@ -1,0 +1,188 @@
+{
+  "type": "minecraft:normal",
+  "jar_sha": "9596040e00dc47e3811f8bd99b9aa2db6336acebfd69d6e9caf4a9afb07a1a4b",
+  "seed": 12345,
+  "city": [
+    13784,
+    21784
+  ],
+  "saved": {
+    "x": 13784,
+    "z": 21784,
+    "begin": 12.4,
+    "anchor_status": "minecraft:full",
+    "start_read_s": 52.84,
+    "structures": [
+      "terra_settlements:city"
+    ],
+    "type": "terra_settlements:city",
+    "homes": 125,
+    "pieces": 288,
+    "landmarks": {
+      "v07_24_cathedral": 1
+    },
+    "piece_bounds": [
+      13692,
+      49,
+      21674,
+      13875,
+      148,
+      21900
+    ],
+    "full_bounds": [
+      855,
+      1354,
+      867,
+      1368
+    ],
+    "chunk_counts": {
+      "minecraft:full": 195
+    },
+    "block_entities": 740,
+    "cover_seconds": 15.004999999999995,
+    "located": [
+      13776,
+      21776
+    ],
+    "end": 67.876
+  },
+  "runtime": {
+    "process_peak_rss_KiB": 949312,
+    "elapsed": 70.353,
+    "world_bytes": 11705804,
+    "environment": {
+      "Processors": 4,
+      "JVM_max_heap_MiB": 2500,
+      "render": "headless",
+      "cpu": "AMD EPYC 9V74 80-Core Processor"
+    }
+  },
+  "limited_road_and_job_measurement": {
+    "residence": {
+      "missing_full_lots": 0,
+      "residential": 125,
+      "resident_front_road_reachable": 125,
+      "resident_2high_door": 125,
+      "resident_has_reached_2high_door": 125,
+      "resident_door_and_reachable_bed_from_main_road": 125,
+      "resident_has_reachable_bed_inside": 125,
+      "resident_reachable_jobs_count": 269,
+      "resident_total_jobs_count": 269
+    },
+    "total_cells": 5992,
+    "clear": 5991,
+    "disconnected_clear": 0,
+    "model_intrusions": 0,
+    "overlap_voxels": 0,
+    "overlap_core_footprint": 0
+  },
+  "all_res_identifiers": {
+    "v22_row_guild_24": 10,
+    "v22_row_guild_17": 5,
+    "v22_row_guild_16": 4,
+    "v22_guild_06": 2,
+    "v22_row_guild_01": 10,
+    "v22_row_guild_18": 4,
+    "v22_row_guild_00": 5,
+    "v22_row_guild_23": 4,
+    "v22_guild_15": 1,
+    "v22_row_guild_05": 9,
+    "v22_row_guild_07": 8,
+    "v22_row_guild_19": 3,
+    "v22_row_guild_22": 5,
+    "v22_row_guild_02": 9,
+    "v22_row_guild_09": 10,
+    "v22_row_guild_26": 7,
+    "v22_row_guild_25": 9,
+    "v22_row_guild_13": 10,
+    "v22_guild_12": 4,
+    "v22_guild_08": 1,
+    "v22_row_guild_20": 3,
+    "v22_guild_14": 1,
+    "v22_guild_21": 1
+  },
+  "radial": [
+    {
+      "radius": [
+        0,
+        32
+      ],
+      "full_columns": 3205,
+      "area": 3205,
+      "roofed_pct": 28.0,
+      "connected_walk_pct": 21.9,
+      "doors": 13
+    },
+    {
+      "radius": [
+        32,
+        65
+      ],
+      "full_columns": 10032,
+      "area": 10032,
+      "roofed_pct": 24.7,
+      "connected_walk_pct": 17.0,
+      "doors": 21
+    },
+    {
+      "radius": [
+        65,
+        95
+      ],
+      "full_columns": 15096,
+      "area": 15096,
+      "roofed_pct": 31.5,
+      "connected_walk_pct": 18.8,
+      "doors": 66
+    }
+  ],
+  "native_static_shape_walk": {
+    "unknown_states": [],
+    "residences": 125,
+    "with_approachable_bed": 125,
+    "total_beds": 188,
+    "reached_beds": 188,
+    "total_work_or_utility": 727,
+    "reached_work_or_utility": 727,
+    "method": "Full saved chunk block collision shapes, cardinal centerline reach; 0.60\u00d71.80 with optional 1-block jump. Openable wooden doors/fence gates considered opened. No swimming/climbing/ladders, crouching or sideways shuffling; failures require review. Static game-registered collision boxes; no mob AI or GPU game capture. Job reach tests adjacency, not whether villager claimed it.",
+    "civic_shapes": [
+      {
+        "id": "v07_24_cathedral",
+        "at": [
+          13850,
+          64,
+          21802
+        ],
+        "rot": 2,
+        "res": false,
+        "role": 23,
+        "front_start": true,
+        "entered_middle": true,
+        "walk_height_relative": [
+          1.0,
+          3.56
+        ],
+        "crossable_door_tiles": 0,
+        "interactions": {
+          "bed": {
+            "reached": 0,
+            "total": 0,
+            "unreached_examples": []
+          },
+          "job": {
+            "reached": 1,
+            "total": 1,
+            "unreached_examples": []
+          },
+          "interest": {
+            "reached": 1,
+            "total": 1,
+            "unreached_examples": []
+          }
+        },
+        "route_nodes": 1781,
+        "cautions": {}
+      }
+    ]
+  }
+}
