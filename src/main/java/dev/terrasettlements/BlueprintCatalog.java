@@ -112,21 +112,26 @@ final class BlueprintCatalog {
             m.spawn=spawn==null?null:new int[]{-spawn[0],spawn[1],spawn[2]};m.validate();return m;
         }
         private void validate(){
-            int maxW="v19_trek_plains_cottage".equals(id)?37:35;
-            int maxD="v19_trek_plains_cottage".equals(id)?44:"v19_trek_wooden_manor".equals(id)?48:38;
-            if(id==null||!id.matches("[a-z0-9_]+")||source==null||roles==null||families==null||w<5||w>maxW||(w&1)==0||d<5||d>maxD||height>50||height<3||palette==null||blocks==null||blocks.length%4!=0||floor_mask==null)throw new IllegalStateException("Invalid blueprint descriptor "+id);
+            boolean monumental=id!=null && id.startsWith("v07_24_");
+            int maxH=monumental?84:50;
+            int maxW=monumental?55:"v19_trek_plains_cottage".equals(id)?37:35;
+            int maxD=monumental?60:"v19_trek_plains_cottage".equals(id)?44:"v19_trek_wooden_manor".equals(id)?48:38;
+            if(id==null||!id.matches("[a-z0-9_]+")||source==null||roles==null||families==null||w<5||w>maxW||(w&1)==0||d<5||d>maxD||height>maxH||height<3||palette==null||blocks==null||blocks.length%4!=0||floor_mask==null)throw new IllegalStateException("Invalid blueprint descriptor "+id);
             floor=new LinkedHashSet<>();columns=new LinkedHashMap<>();floorPresent=new HashSet<>();lowOccupancy=new HashSet<>();beds=0;
             for(int[] f:floor_mask){if(f.length!=2||Math.abs(f[0])>w/2+2||f[1]<-3||f[1]>d+1)throw new IllegalStateException("Bad floor mask "+id);floor.add(key(f[0],f[1]));}
             Set<String> occupied=new HashSet<>();
             for(int i=0;i<blocks.length;i+=4){
                 int u=blocks[i],h=blocks[i+1],v=blocks[i+2],idx=blocks[i+3];
-                if(Math.abs(u)>w/2+2||v< -3||v>d+1||h< -3||h>50||idx<0||idx>=palette.length)throw new IllegalStateException("Out of bounds blueprint "+id+" "+u+","+h+","+v);
+                if(Math.abs(u)>w/2+2||v< -3||v>d+1||h< -3||h>maxH||idx<0||idx>=palette.length)throw new IllegalStateException("Out of bounds blueprint "+id+" "+u+","+h+","+v);
                 if(!occupied.add(u+":"+h+":"+v))throw new IllegalStateException("Duplicate voxel "+id+" "+u+","+h+","+v);
                 String n=palette[idx].Name();
                 if(n.contains("command_block")||n.endsWith(":structure_block")||n.endsWith(":jigsaw")||n.endsWith(":spawner")||n.endsWith(":tnt")||n.endsWith(":nether_portal")||n.endsWith(":end_portal"))throw new IllegalStateException("Excluded special block "+n+" in "+id);
                 if(n.endsWith(":air")||n.endsWith(":structure_void"))continue;
                 if(n.endsWith("_bed")&&palette[idx].Properties()!=null&&"head".equals(palette[idx].Properties().get("part")))beds++;
-                long key=key(u,v);if(h==0)floorPresent.add(key);if(h==1||h==2)lowOccupancy.add(key);int[] range=columns.computeIfAbsent(key,k->new int[]{h,h});range[0]=Math.min(range[0],h);range[1]=Math.max(range[1],h);
+                long key=key(u,v);if(h==0)floorPresent.add(key);if(h==1||h==2)lowOccupancy.add(key);
+                int[] range=columns.get(key);
+                if(range==null)columns.put(key,new int[]{h,h});
+                else {range[0]=Math.min(range[0],h);range[1]=Math.max(range[1],h);}
             }
             if(floor.isEmpty()||columns.isEmpty())throw new IllegalStateException("Empty blueprint "+id);
         }

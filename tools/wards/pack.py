@@ -1,9 +1,9 @@
-"""Create the Fabric 26.3 overlay. Compare JVM references against the known 0.22 planner."""
+"""Create the Fabric 26.3 overlay. Compare JVM references against the known 0.23 planner."""
 from pathlib import Path
 import hashlib,subprocess as sp,sys,zipfile,re,json,os
 root=Path(__file__).resolve().parents[2];os.chdir(root)
 base,out=map(Path,sys.argv[1:])
-assert hashlib.sha256(base.read_bytes()).hexdigest()=='566f29a92526c77f354126a3c0000ad36e6f77e6d272f0e2e98b453d2ba7a78c'
+assert hashlib.sha256(base.read_bytes()).hexdigest()=='d2ca79a31a857582f0c3c23b2c6e182995f98a64e2ab62ae36c40ee67a8d2c5f'
 prefix='dev/terrasettlements/SettlementPlan$Planner'
 compiled=Path('build/wardtest')
 assets=Path('src/main/resources/assets/terra_settlements/blueprints')
@@ -22,17 +22,28 @@ print('Catalogue access additions:',added)
 verified=refs(compiled,catalogue)
 assert not (added-verified)
 assert not any(('net/minecraft/' in m or 'com/google/' in m) for m in added)
+sp.run(['java','--add-exports','java.base/jdk.internal.org.objectweb.asm=ALL-UNNAMED','tools/wards/overlay/MethodOverlay.java',base],check=True)
+over=Path('build/overlay24')
+for name in ['SettlementPiece','SettlementPiece$Builder','BlueprintCatalog$Blueprint']:
+ code='dev/terrasettlements/'+name
+ new=refs(over,code)-refs(base,code)
+ print('Reference check',name,new)
+ assert not new,new
 with zipfile.ZipFile(base) as z:
  patch={prefix+'.class':(compiled/(prefix+'.class')).read_bytes()}
  patch[catalogue+'.class']=(cc/(catalogue+'.class')).read_bytes()
- for f in [assets/'index.json',*assets.glob('v07_23_*.json'),Path('src/main/resources/fabric.mod.json')]:
+ for name in ['SettlementPiece','SettlementPiece$Builder','BlueprintCatalog$Blueprint']:
+  code='dev/terrasettlements/'+name+'.class'
+  patch[code]=(over/code).read_bytes()
+  assert patch[code][:8]==z.read(code)[:8]
+ for f in [assets/'index.json',*assets.glob('v07_24_*.json'),Path('src/main/resources/fabric.mod.json')]:
   patch[f.relative_to('src/main/resources').as_posix()]=f.read_bytes()
- assert len(patch)==19
+ assert len(patch)==11
  with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED) as dst:
   for n in z.namelist():
    if n not in patch:dst.writestr(n,z.read(n))
   for n,b in patch.items():dst.writestr(n,b)
 with zipfile.ZipFile(out) as z:
  assert z.testzip() is None
- assert json.loads(z.read('fabric.mod.json'))['version']=='0.23.0'
+ assert json.loads(z.read('fabric.mod.json'))['version']=='0.24.0'
  for n in json.loads(z.read('assets/terra_settlements/blueprints/index.json')):assert 'assets/terra_settlements/blueprints/'+n in z.namelist()

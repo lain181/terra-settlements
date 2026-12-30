@@ -968,7 +968,7 @@ final class SettlementPlan {
             fixtures.addAll(lights);
         }
 
-        int coreRadius(){if(metropolitan)return 79;if(city()&&!conservative)return fortified()?60:business()?46:44; if(city())return fortified()?52:business()?66:59; return new int[]{20,30,39,45}[tier];}
+        int coreRadius(){if(metropolitan)return 102;if(city()&&!conservative)return fortified()?60:business()?46:44; if(city())return fortified()?52:business()?66:59; return new int[]{20,30,39,45}[tier];}
         int reachRadius(){return new int[]{48,64,84,99}[tier];}
         double radial(int u,int v){return Math.hypot(u,v);}
         boolean within(int wx,int wz){
@@ -1267,7 +1267,7 @@ final class SettlementPlan {
         }
         boolean terrace(Node n){
             int r=distance(n);
-            if(metropolitan)return zone(n)<72 || zone(n)<88 && Math.floorMod(mix(regionalIdentity^key(n.u/28,n.v/28)),4)==0;
+            if(metropolitan)return zone(n)<104 || zone(n)<113 && Math.floorMod(mix(regionalIdentity^key(n.u/28,n.v/28)),4)!=0;
             return r<45 || bigCity() && r<82 && Math.floorMod(mix(regionalIdentity ^
                 key(Math.floorDiv(n.u,32),Math.floorDiv(n.v,32))),4)!=0;
         }
@@ -1308,9 +1308,9 @@ final class SettlementPlan {
                 int role=trade;
                 if(trade!=TOWNHOUSE&&trade!=EDGE_COTTAGE&&counts[trade]>=roleLimit(trade))role=TOWNHOUSE;
                 int copies=used.getOrDefault(bp.id,0);
-                if(copies>=5)continue;
+                if(copies>=(metropolitan&&row?10:5))continue;
                 int score=copies*13+Math.abs(bp.w-target)*3;
-                if(bp.w==5)score+=row?7:central?28:12;
+                if(bp.w==5)score+=row?(metropolitan?-5:7):central?28:12;
                 if(row&&rowSeries[j]==null)score+=34;
                 if(trade==wanted.role)score-=12;
                 if(dock&&trade==FISHERY)score-=19;
@@ -1413,7 +1413,7 @@ final class SettlementPlan {
             boolean canTight=bp!=null&&!author&&(isInner(n)||pairing)&&tier>=2&&(bp.w<=11||!conservative&&city()&&bp.w<=27);
             boolean tight=canTight&&extension==0;
             int dist=distance(n);
-            int setback=!conservative && city() && (metropolitan?zone(n)>82:dist>=74)?Math.floorMod(mix(seed^key(n.u/12,n.v/12)),3):0;
+            int setback=!conservative && city() && (metropolitan?zone(n)>99:dist>=74)?Math.floorMod(mix(seed^key(n.u/12,n.v/12)),3):0;
             boolean terraceLot=lot.blueprint.startsWith("v22_row_");
             int gap=roadWidth+(terraceLot?2:canTight?3:4)+extension+setback;
             if(terraceLot)tight=true;
@@ -1435,7 +1435,7 @@ final class SettlementPlan {
                 if((author||AlpineSiting.author(other.blueprint))&&ob.intersects(xa-2,za-2,xb+2,zb+2))return false;
                 // Enforce actual separation at the fringe even during infill.
                 // A failed sparse lot must not be retried at every other node.
-                if(!pairing && !conservative && city() && (metropolitan?zone(n)>96:dist>(bigCity()?87:68)) && (lot.resident || lot.role==BARN || lot.role==STABLE)) {
+                if(!pairing && !conservative && city() && (metropolitan?zone(n)>106:dist>(bigCity()?87:68)) && (lot.resident || lot.role==BARN || lot.role==STABLE)) {
                     int space=Math.min(6,2+(dist-68)/7);
                     if(ob.intersects(xa-space,za-space,xb+space,zb+space))return false;
                 }
@@ -2249,7 +2249,7 @@ final class SettlementPlan {
         // An extra plan on the existing city start. Use town identity, not
         // per-retry randomness. Eligibility stays unchanged on axis retries.
         boolean metropolitan;
-        static final int OUTER=124, FORUM=22;
+        static final int OUTER=132, FORUM=32;
         boolean broadPlain(){
             if(!city() || conservative || seed!=regionalIdentity || layoutSalt!=0 ||
                 palette!=Palette.VALLEY || shoreSide!=0 || Math.floorMod(mix(regionalIdentity^0x7a51d36bL),8)!=0)return false;
@@ -2258,14 +2258,14 @@ final class SettlementPlan {
             int gx=Math.floorMod(x>>4,33),gz=Math.floorMod(z>>4,33);
             if(gx<2||gx>18||gz<2||gz>18)return false;
             int h=at(x,z).ground,low=h,high=h;
-            if(h+54>terrain.maxY())return false;
-            int[] prev=new int[31];
-            for(int v=-120;v<=120;v+=8){
+            if(h+86>terrain.maxY())return false;
+            int[] prev=new int[33];
+            for(int v=-128;v<=128;v+=8){
                 int last=0;
-                for(int u=-120,j=0;u<=120;u+=8,j++){
+                for(int u=-128,j=0;u<=128;u+=8,j++){
                     Surface c=local(u,v);
-                    if(c.wet() || u!=-120&&Math.abs(last-c.ground)>3 ||
-                       v!=-120&&Math.abs(prev[j]-c.ground)>3)return false;
+                    if(c.wet() || u!=-128&&Math.abs(last-c.ground)>3 ||
+                       v!=-128&&Math.abs(prev[j]-c.ground)>3)return false;
                     if(Math.max(Math.abs(u),Math.abs(v))<=48 && Math.abs(c.ground-h)>3)return false;
                     low=Math.min(low,c.ground);high=Math.max(high,c.ground);
                     if(high-low>10)return false;
@@ -2285,21 +2285,21 @@ final class SettlementPlan {
             // Beside the fountain four kiosks have their own foundation.
             // Paving goes around them and never clears their posts.
             for(int u=-FORUM;u<=FORUM;u++)for(int v=-FORUM;v<=FORUM;v++){
-                var s=local(u,v);if(s.wet()||Math.abs(s.ground-y)>2)return false;
+                var s=local(u,v);if(s.wet()||Math.abs(s.ground-y)>3)return false;
                 int a=Math.abs(u),b=Math.abs(v);
-                if(a<=5&&b<=5||Math.abs(a-14)<=2&&Math.abs(b-14)<=2)continue;
-                int paving=a==b||a+b==19||Math.max(a,b)==8||Math.max(a,b)==19?1:2;
-                if(!roadCell(u,v,y,paving,2))return false;
+                if(a<=5&&b<=5||Math.abs(a-21)<=2&&Math.abs(b-21)<=2)continue;
+                int paving=a==b||a+b==23||a+b==24||Math.max(a,b)==10||Math.max(a,b)==28||Math.min(a,b)==4?1:2;
+                if(!roadCell(u,v,y,paving,3))return false;
             }
             buildings.add(fixture("v07_23_fountain",FOUNTAIN,X(0,-5),y,Z(0,-5),axis));
             for(int su:new int[]{-1,1})for(int sv:new int[]{-1,1}){
                 int i=(su>0?1:0)+(sv>0?2:0);
-                fixtures.add(fixture("v07_22_stall_"+i,STREET_TREE,X(14*su,12*sv),y,Z(14*su,12*sv),(axis+(sv>0?0:2))&3));
+                fixtures.add(fixture("v07_22_stall_"+i,STREET_TREE,X(21*su,19*sv),y,Z(21*su,19*sv),(axis+(sv>0?0:2))&3));
             }
-            return districtLot("v07_23_cathedral",CHAPEL,new Node(-FORUM,0,y),false,-1,0)
-                && districtLot("v07_23_palace",PARLIAMENT,new Node(0,-FORUM,y),true,-1,0)
-                && districtLot("v07_23_court",COURT,new Node(FORUM,0,y),false,1,0)
-                && districtLot("v07_23_exchange",GUILDHALL,new Node(0,FORUM,y),true,1,0);
+            return districtLot("v07_24_cathedral",CHAPEL,new Node(-FORUM,0,y),false,-1,0)
+                && districtLot("v07_24_palace",PARLIAMENT,new Node(0,-FORUM,y),true,-1,0)
+                && districtLot("v07_24_court",COURT,new Node(FORUM,0,y),false,1,0)
+                && districtLot("v07_24_exchange",GUILDHALL,new Node(0,FORUM,y),true,1,0);
         }
         boolean capitalRoads(){
             // A pair of exits at each side keeps vistas into the square open.
@@ -2308,29 +2308,28 @@ final class SettlementPlan {
                 int ux=rx(0,-1,turn),vz=rz(0,-1,turn);
                 int u=rx(side*FORUM,-FORUM,turn),v=rz(side*FORUM,-FORUM,turn);
                 boolean avenue=side>0;
-                var spine=trace(u,v,ux,vz,47,avenue?2:1,0,avenue?TRADE:CRAFT,0);
-                if(spine.size()<43)return false;
+                var spine=trace(u,v,ux,vz,67,avenue?2:1,0,avenue?TRADE:CRAFT,0);
+                if(spine.size()<64)return false;
                 Node a=spine.getLast();
                 int k=turn*2+(side>0?1:0);
-                trace(a.u,a.v,ux,vz,46+offset(420+k,5),1,6,EDGE,signedCurve(402+k,5));
+                trace(a.u,a.v,ux,vz,25+offset(420+k,3),1,4,EDGE,signedCurve(402+k,5));
             }
-            // The eastern and southern approaches have a shallower block.
+            // Lanes alongside the long nave run farther before circling its apse.
             for(int t=0;t<4;t++){
-                int first=new int[]{60,55,55,70}[t]+offset(712+t,2);
-                for(int i=0;i<2;i++){
-                    int far=i==0?first:Math.max(first+28,89+offset(801+t,3));
-                    int along=rx(1,0,t),across=rz(1,0,t);
+                int along=rx(1,0,t),across=rz(1,0,t);
+                for(int i=0;i<3;i++){
+                    int far=new int[]{60,88,115}[i]+offset(712+t+i*10,1);
                     for(int s:new int[]{-1,1}){
-                        int u=rx(22*s,-far,t),v=rz(22*s,-far,t);
+                        int u=rx(FORUM*s,-far,t),v=rz(FORUM*s,-far,t);
                         if(roadAt(u,v)==null){
-                            for(int shift=-7;shift<=7;shift++)if(roadAt(u+along*shift,v+across*shift)!=null){
+                            for(int shift=-6;shift<=6;shift++)if(roadAt(u+along*shift,v+across*shift)!=null){
                                 u+=along*shift;v+=across*shift;break;
                             }
                         }
                         if(roadAt(u,v)==null)continue;
-                        int length=(i==0?87:72)+offset(940+7*t+3*s+i,7);
-                        trace(u,v,along*s,across*s,length,1,3,i==0?CRAFT:QUIET,signedCurve(882+t*9+s,3));
-                        if(s==-1)trace(u,v,along,across,48,1,1,TRADE,0);
+                        int length=(i==2?70:(t%2==0?89:30))+offset(940+9*t+3*s+i,2);
+                        trace(u,v,along*s,across*s,length,1,2,i<2?CRAFT:QUIET,signedCurve(882+t*9+s,2));
+                        if(s==-1 && (i==2||i==1&&t!=3))trace(u,v,along,across,68,1,1,i==2?QUIET:TRADE,0);
                     }
                 }
             }
@@ -2344,23 +2343,23 @@ final class SettlementPlan {
             for(var lane:lanes)if(lane.district==EDGE){
                 int k=serial++;int s=(mix(seed^k)&1)==0?1:-1;
                 for(int i=lane.nodes.size()-3;i>=0;i-=2){
-                    Node n=lane.nodes.get(i);if(zone(n)<98)break;
+                    Node n=lane.nodes.get(i);if(zone(n)<109)break;
                     String id="v07_23_croft_"+(k%8);
                     if(districtLot(id,EDGE_COTTAGE,n,lane.horizontal,s,lane.width))break;
                 }
                 for(int i=lane.nodes.size()-10;i>=0;i-=3){
-                    Node n=lane.nodes.get(i);if(zone(n)<94)break;
+                    Node n=lane.nodes.get(i);if(zone(n)<106)break;
                     if(field(n,lane,-s,serial+15))break;
                 }
             }
             for(var lane:lanes)if(lane.district==QUIET||lane.district==CRAFT){
                 for(int i=lane.nodes.size()-5;i>6;i-=4){
                     var n=lane.nodes.get(i);
-                    if(zone(n)<84)break;
+                    if(zone(n)<111)break;
                     int side=lane.horizontal?Integer.signum(n.v):Integer.signum(n.u);
                     if(side==0)continue;
                     if(districtLot("v07_23_croft_"+(serial%8),EDGE_COTTAGE,n,lane.horizontal,side,lane.width)){
-                        serial++;i-=12;
+                        serial++;i-=16;
                         if(i>3)field(lane.nodes.get(i),lane,side,serial+45);
                     }
                 }
@@ -2370,14 +2369,14 @@ final class SettlementPlan {
             // Fill contiguous merchant fronts before the detached outer rows.
             for(int band=0;band<2;band++)for(Lane lane:lanes)for(int side:new int[]{-1,1}){
                 int i=start;
-                while(i<lane.nodes.size()-1&&homes<204){
+                while(i<lane.nodes.size()-1&&homes<256){
                     Node n=lane.nodes.get(i);
                     int r=zone(n);
-                    if(r>98||r<24||(band==0)!=(r<72)){i++;continue;}
+                    if(r>110||r<34||(band==0)!=(r<85)){i++;continue;}
                     int role=lane.district==TRADE?MERCHANT:lane.district==CRAFT?WEAVER:TOWNHOUSE;
                     if(streetHouse(n,lane.horizontal,side,lane.width,new Lot(role,7,9,10,true,""),lane.district!=TRADE)){
                         var b=buildings.getLast();
-                        i+=b.blueprint.startsWith("v22_row_")?b.w/2+3:b.w+4;
+                        i+=b.blueprint.startsWith("v22_row_")?b.w/2+2:b.w+4;
                     }else i+=2;
                 }
             }
@@ -2386,14 +2385,14 @@ final class SettlementPlan {
             metropolitan=true;kind=SettlementKind.CAPITAL;
             if(!civicSquare()||!capitalRoads())return Optional.empty();
             // Public gardens and a roofed weekly market on the cross streets.
-            if(!landmark("place_promenade_park",PARK,68,90))return Optional.empty();
-            landmark("place_covered_market",MARKET,74,93);
+            if(!landmark("place_promenade_park",PARK,74,105))return Optional.empty();
+            landmark("place_covered_market",MARKET,69,104);
             outskirts();
             if(countRole(EDGE_COTTAGE)<6||fields.size()<300)return Optional.empty();
             fillCapital(1);
             // Try the other parity along the same streets before fallback.
-            if(homes<135)fillCapital(2);
-            if(homes<135||innerHomes<32)return Optional.empty();
+            if(homes<202)fillCapital(2);
+            if(homes<175||innerHomes<40)return Optional.empty();
             pavedFrontages();streetLights();streetTrees();
             if(!connected()||fixtures.stream().noneMatch(b->b.role==LAMP))return Optional.empty();
             return finishPlan(at(x,z).ground);

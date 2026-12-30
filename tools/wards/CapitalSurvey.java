@@ -29,7 +29,7 @@ public class CapitalSurvey {
      return new Surface(h,h);
     }
     public boolean marine(int x,int y,int z){return coast&&column(x,z).wet();}
-    public int maxY(){return 319;}
+    public int maxY(){return spec[0].equals("ceiling")?159:319;}
    };
    var palette=spec[0].equals("snow")?Palette.SNOW:Palette.VALLEY;
    var result=testPlanAt(site,x0,z0,3,seed,index%2,coast?1:0,palette);
@@ -37,6 +37,15 @@ public class CapitalSurvey {
    var counts=new TreeMap<Integer,Integer>();int homes=0,farms=0,fields=0;boolean special=false,hasParts=false;
    try(var f=new PrintWriter("build/"+tag+".tsv")){
     for(var b:result.get().pieces()){
+     var box=b.getBoundingBox();
+     if(spec[0].equals("plain") &&
+        (Math.abs((box.minX()>>4)-(x0>>4))>8||Math.abs((box.maxX()>>4)-(x0>>4))>8||
+         Math.abs((box.minZ()>>4)-(z0>>4))>8||Math.abs((box.maxZ()>>4)-(z0>>4))>8))
+         throw new AssertionError("chunk range "+tag+" "+b.blueprint);
+     if(b.blueprint.startsWith("v07_24_")){
+       var model=BlueprintCatalog.byId(b.blueprint);
+       if(b.y+model.height>box.maxY()||b.y+model.height>site.maxY())throw new AssertionError("top "+b.blueprint);
+     }
      if(b.cells!=null){
       for(int i=0;i<b.cells.length;i+=4)f.println(b.role+" "+(b.cells[i]-x0)+" "+b.cells[i+1]+" "+(b.cells[i+2]-z0)+" "+b.cells[i+3]+" 1 1 false -");
       if(b.role==30)fields+=b.cells.length/4;
@@ -45,8 +54,8 @@ public class CapitalSurvey {
      f.println(b.role+" "+(b.x-x0)+" "+b.y+" "+(b.z-z0)+" "+b.r+" "+b.w+" "+b.d+" "+b.resident+" "+(b.blueprint.isEmpty()?"-":b.blueprint));
      if(b.resident)homes++;
      if(b.blueprint.contains("_croft_"))farms++;
-     hasParts|=b.blueprint.startsWith("v07_23_");
-     special|=b.blueprint.equals("v07_23_cathedral");
+     hasParts|=b.blueprint.startsWith("v07_23_")||b.blueprint.startsWith("v07_24_");
+     special|=b.blueprint.equals("v07_24_cathedral");
      counts.merge(b.role,1,Integer::sum);
     }
    }

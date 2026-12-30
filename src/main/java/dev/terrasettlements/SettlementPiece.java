@@ -74,7 +74,7 @@ final class SettlementPiece extends StructurePiece {
         for(int u:new int[]{-edge,edge})for(int v:new int[]{start,end}){
             int wx=x+rx(u,v,r),wz=z+rz(u,v,r);minX=Math.min(minX,wx);minZ=Math.min(minZ,wz);maxX=Math.max(maxX,wx);maxZ=Math.max(maxZ,wz);
         }
-        int height=detail?50:modern(role)?maxHeight(role):role==LIGHTHOUSE?23:role==TOWER?17:role==HALL?21:role==MILL?18:role==DOCK?4:role==COURTYARD?5:role==FARM?4:16;
+        int height=detail && blueprint.startsWith("v07_24_")?84:detail?50:modern(role)?maxHeight(role):role==LIGHTHOUSE?23:role==TOWER?17:role==HALL?21:role==MILL?18:role==DOCK?4:role==COURTYARD?5:role==FARM?4:16;
         return new SettlementPiece(role,p,x,y,z,w,d,r,seed,resident,detail,graded,crafted,null,grade,blueprint,new BoundingBox(minX,y-13,minZ,maxX,y+height,maxZ));
     }
     static List<SettlementPiece> roads(Palette p,Collection<Cell> all,long seed) {
@@ -1282,7 +1282,7 @@ final class SettlementPiece extends StructurePiece {
                 boolean deck=wharf&&bp.floorPresent.contains(e.getKey());
                 int lo=bp.floor(u,v)||deck?1:Math.max(1,bounds[0]);
                 int top=deck?Math.max(2,bounds[1]+1):bounds[1]+1;
-                for(int h=lo;h<=Math.min(50,top);h++)set(u,h,v,AIR);
+                for(int h=lo;h<=Math.min(84,top);h++)set(u,h,v,AIR);
             }
             for(int i=0;i<bp.blocks.length;i+=4){
                 int u=bp.blocks[i],h=bp.blocks[i+1],v=bp.blocks[i+2];BlockState state=bp.state(bp.blocks[i+3],r,p);
