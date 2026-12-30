@@ -20,9 +20,11 @@ with tempfile.TemporaryDirectory() as tmp, zipfile.ZipFile(base) as jar:
  stub(m+'state.properties.Property','public class Property<T extends Comparable<T>>{}')
  stub(m+'state.properties.EnumProperty','public class EnumProperty<T extends Enum<T>> extends Property<T>{}')
  stub(m+'state.properties.BlockStateProperties','public class BlockStateProperties{public static EnumProperty<net.minecraft.core.Direction> HORIZONTAL_FACING=new EnumProperty<>();}')
- stub(m+'state.BlockState','''import net.minecraft.world.level.block.state.properties.Property;
- public class BlockState{public Object facing;
- public <T extends Comparable<T>,V extends T> BlockState setValue(Property<T> p,V value){BlockState s=new BlockState();s.facing=value;return s;}}''')
+ stub(m+'state.BlockState','public class BlockState extends State<BlockState>{public Object facing;}')
+ stub(m+'state.State','''import net.minecraft.world.level.block.state.properties.Property;
+ public class State<S>{
+ @SuppressWarnings("unchecked")
+ public <T extends Comparable<T>,V extends T> S setValue(Property<T> p,V value){BlockState s=new BlockState();s.facing=value;return (S)s;}}''')
  stub(m+'Block','public class Block{public net.minecraft.world.level.block.state.BlockState defaultBlockState(){return new net.minecraft.world.level.block.state.BlockState();}}')
  stub(m+'Blocks','public class Blocks{'+''.join('public static Block '+n+'_'+k+'=new Block();' for n in ['STONE_BRICK','MUD_BRICK','COBBLESTONE'] for k in ['STAIRS','SLAB'])+'}')
  stub('dev.terrasettlements.Palette','import net.minecraft.world.level.block.state.BlockState; enum Palette{VALLEY,DESERT,BADLANDS,CHERRY,DARKWOOD,SAVANNA,MARSH,ATLANTIC,SNOW,HIGHLAND,BIRCH; final BlockState stairs=new BlockState(),slab=new BlockState();}')
