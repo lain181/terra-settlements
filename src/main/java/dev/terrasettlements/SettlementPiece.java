@@ -78,7 +78,7 @@ final class SettlementPiece extends StructurePiece {
         return new SettlementPiece(role,p,x,y,z,w,d,r,seed,resident,detail,graded,crafted,null,grade,blueprint,new BoundingBox(minX,y-13,minZ,maxX,y+height,maxZ));
     }
     static List<SettlementPiece> roads(Palette p,Collection<Cell> all,long seed) {
-        return cellPieces(ROAD,p,all,seed);
+        return cellPieces(ROAD,p,RoadSteps.plan(all),seed);
     }
     static List<SettlementPiece> fields(Palette p,Collection<Cell> all,long seed){
         return cellPieces(30,p,all,seed);
@@ -225,7 +225,7 @@ final class SettlementPiece extends StructurePiece {
                 int pattern=(int)(hash(x,y,z)&7);
                 BlockState s=style==2?(pattern<2?p.foundation:Blocks.STONE_BRICKS.defaultBlockState()):style==1?(pattern<3?p.foundation:Blocks.GRAVEL.defaultBlockState()):pattern<2?p.foundation:pattern<5?Blocks.PACKED_MUD.defaultBlockState():Blocks.COARSE_DIRT.defaultBlockState();
                 if(p==Palette.DESERT||p==Palette.BADLANDS)s=pattern<2?p.floor:p.foundation;
-                at(x,y,z,s);
+                at(x,y,z,RoadSurface.select(s,style,p));
                 for(int j=1;j<=4;j++)at(x,y+j,z,AIR);
             }
         }
