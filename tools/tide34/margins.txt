@@ -1,0 +1,74 @@
+# The Ninth Port|Девятый порт
+Harbor|Гавань
+Torn cuff|Оборванная манжета
+Sea salt on the outside. Flour on the inside.|Снаружи морская соль. Изнутри мука.
+A baker mended this with red thread.|Пекарь заштопал красной ниткой.
+Ferry|Переправа
+Toll rope|Верёвка для сбора пошлины
+At low tide the rope rises out of the water.|В отлив верёвка поднимается из воды.
+We found a toll knot tied on the underside.|Снизу на ней узел сборщика пошлины.
+Lake|Озеро
+Sounding lead|Грузило
+The lake is sixty feet deep on the inward breath.|На вдохе глубина озера шестьдесят футов.
+On the outward breath the lead taps a roof.|На выдохе грузило стучит по крыше.
+Fort|Крепость
+Kitchen bean|Фасолина с кухни
+The blind delegate gets a white bean with a nick.|Слепому послу дают белую фасолину с зарубкой.
+Last winter he bit it. They adjourned till spring.|Прошлой зимой он её раскусил. Заседание перенесли на весну.
+Pass|Перевал
+Bloody wedge|Клин в крови
+The pass clenches when a ship drives anchor.|Перевал сжимается, когда корабль бросает якорь.
+You can set a watch by the herring fleet.|По сельдяным лодкам хоть часы сверяй.
+Clearing|Просека
+Bell mold|Форма для отливки
+No tower in these woods. We cast the bell anyway.|В лесу нет башни. Колокол всё равно отлили.
+We lowered it into a hollow oak. It rang below us.|Спустили в дупло. Зазвонило под нами.
+Fields|Хутора
+Salt loaf|Солёный хлеб
+We bake two thumb-sized loaves for the Order every Friday.|Каждую пятницу печём Ордену два хлебца с палец.
+The miller brings back a third. The grain is blue.|Мельник приносит третий. Зерно синее.
+Road|Тракт
+Hangman's toll|Пошлина с палача
+The hangman claims expenses for a boy and a stool.|Палач требует дорожные на мальчика и табурет.
+The stool draws a larger allowance. Four legs.|Табурету положено больше. Четыре ноги.
+Abbey|Обитель
+Wax flake|Чешуйка воска
+Both verdicts were folded together before the wax set.|Оба приговора сложили вместе, пока воск был мягким.
+The insect's wings line up when the seals touch.|Крылья мошки сходятся, если прижать печати друг к другу.
+# The Night Shift|Ночная смена
+Harbor|Гавань
+Sack of salt|Мешочек соли
+The baker buys salt at dusk. His wife buys it after.|Пекарь берёт соль в сумерках. Его жена чуть позже.
+They both ask for the broken crystals. Less crunch.|Оба просят колотую. Меньше хрустит.
+Ferry|Переправа
+Half a ticket|Половина билета
+Last boat before the fire. A mother holding her baby.|Последняя лодка до пожара. Женщина с младенцем на руках.
+She promised the baker she'd be back for breakfast.|Она обещала пекарю вернуться к завтраку.
+Lake|Озеро
+Milk tooth|Молочный зуб
+She lost this at six. Her father saved her first curl.|Зуб выпал в шесть лет. Отец хранит первый локон.
+She asked us to leave both under his pillow.|Она просила положить и то и другое ему под подушку.
+Fort|Крепость
+Gate pin|Штырь от ворот
+The watch works on the hinges after dark.|Ночью стража чинит петли.
+We fit one pin a year. Any faster wakes the town.|По штырю в год. Чаще нельзя, город проснётся.
+Pass|Перевал
+Hammer wrapped in felt|Молоток в войлоке
+We send the gate crew a hammer every winter.|Каждую зиму шлём плотникам у ворот новый молоток.
+Each one comes back with a little handprint in soot.|На каждом по возвращении след маленькой ладони в саже.
+Clearing|Просека
+Cradle runner|Полоз колыбели
+The girl insists we leave the squeak.|Девушка просит оставить скрип.
+She says her mother listens for it after the gate shuts.|Говорит, мать прислушивается, когда ворота закроют.
+Fields|Хутора
+Flour tally|Мучная бирка
+Six loaves leave with the watch. Five come back stale.|Караул берёт шесть хлебов. Пять возвращает чёрствыми.
+The sixth goes to a girl with a hammer.|Шестой съедает девочка с молотком.
+Road|Тракт
+Cradle strap|Ремень колыбели
+The first watchman wore it over one shoulder.|Первый стражник носил ремень через плечо.
+His son keeps the custom. He fits inside it twice.|Сын носит так же. Ремень оборачивается дважды.
+Abbey|Обитель
+Wedding ribbon|Венчальная лента
+On their wedding day she salted the crust herself.|В день свадьбы она сама посолила корку.
+They split it. Neither touched the rest of the loaf.|Съели пополам. Мякиш так и остался.

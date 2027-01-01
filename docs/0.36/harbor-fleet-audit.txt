@@ -1,0 +1,13 @@
+geometry: 1534 blueprints; 34 declared roles; 0 foundation/voxel columns outside bounds
+port_10_0_3_COAST_1: homes=126 span=245x166 hull/box=0.799 inner/outer-residential=0.351/0.195 roads=6429/6429 doors=126 dry-public=8 procedural-houses=0 piers=2, max_fill/cut=1/1 issues={}
+port_11_0_3_COAST_1: homes=138 span=248x165 hull/box=0.797 inner/outer-residential=0.406/0.182 roads=6763/6763 doors=138 dry-public=7 procedural-houses=0 piers=2, max_fill/cut=1/1 issues={}
+port_12_0_3_COAST_1: homes=131 span=245x152 hull/box=0.806 inner/outer-residential=0.167/0.219 roads=5844/5844 doors=131 dry-public=11 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+port_1_0_3_COAST_1: homes=139 span=246x145 hull/box=0.868 inner/outer-residential=0.374/0.187 roads=5943/5943 doors=139 dry-public=8 procedural-houses=0 piers=2, max_fill/cut=1/1 issues={}
+port_2_0_3_COAST_1: homes=104 span=247x160 hull/box=0.807 inner/outer-residential=0.171/0.131 roads=5496/5496 doors=104 dry-public=11 procedural-houses=0 piers=3, max_fill/cut=1/1 issues={}
+port_3_0_3_COAST_1: homes=116 span=246x157 hull/box=0.812 inner/outer-residential=0.125/0.149 roads=5499/5499 doors=116 dry-public=11 procedural-houses=0 piers=3, max_fill/cut=1/1 issues={}
+port_4_0_3_COAST_1: homes=126 span=246x155 hull/box=0.802 inner/outer-residential=0.342/0.177 roads=5947/5947 doors=126 dry-public=7 procedural-houses=0 piers=2, max_fill/cut=1/1 issues={}
+port_5_0_3_COAST_1: homes=161 span=246x164 hull/box=0.834 inner/outer-residential=0.354/0.250 roads=7062/7062 doors=161 dry-public=8 procedural-houses=0 piers=2, max_fill/cut=1/1 issues={}
+port_6_0_3_COAST_1: homes=108 span=248x159 hull/box=0.830 inner/outer-residential=0.144/0.133 roads=5065/5065 doors=108 dry-public=11 procedural-houses=0 piers=2, max_fill/cut=1/1 issues={}
+port_7_0_3_COAST_1: homes=138 span=246x148 hull/box=0.848 inner/outer-residential=0.299/0.155 roads=5900/5900 doors=138 dry-public=9 procedural-houses=0 piers=2, max_fill/cut=1/1 issues={}
+port_8_0_3_COAST_1: homes=135 span=246x156 hull/box=0.828 inner/outer-residential=0.385/0.184 roads=6199/6199 doors=135 dry-public=7 procedural-houses=0 piers=3, max_fill/cut=1/1 issues={}
+port_9_0_3_COAST_1: homes=126 span=247x157 hull/box=0.776 inner/outer-residential=0.301/0.230 roads=5572/5572 doors=126 dry-public=7 procedural-houses=0 piers=3, max_fill/cut=1/1 issues={}

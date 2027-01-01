@@ -1,0 +1,1 @@
+{"required":true,"package":"dev.terraqa","compatibilityLevel":"JAVA_25","mixins":["WorldMixin"],"injectors":{"defaultRequire":1}}

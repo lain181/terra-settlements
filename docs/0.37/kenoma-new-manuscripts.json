@@ -1,0 +1,2016 @@
+[
+  {
+    "id": "life_planks",
+    "tier": 1,
+    "level": 1,
+    "type": "счёт подрядчика",
+    "sites": [
+      "PORT"
+    ],
+    "structure": [
+      "PORT"
+    ],
+    "location": "Расписки переднего двора старой пристани",
+    "rank": 0,
+    "voice": "resident",
+    "links": [
+      "boat",
+      "life_oyster"
+    ],
+    "clues": [
+      "oldquay"
+    ],
+    "dates": {
+      "event": 406,
+      "copy": 406,
+      "revision": 409
+    },
+    "event": 406,
+    "copy": 406,
+    "revision": 409,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_oyster",
+    "tier": 1,
+    "level": 1,
+    "type": "семейное письмо",
+    "sites": [
+      "PORT"
+    ],
+    "structure": [
+      "PORT"
+    ],
+    "location": "Стол матери портового хозяина на старых мостках",
+    "rank": 0,
+    "voice": "resident",
+    "links": [
+      "boat",
+      "life_planks"
+    ],
+    "clues": [
+      "oldquay"
+    ],
+    "dates": {
+      "event": 410,
+      "copy": 410,
+      "revision": null
+    },
+    "event": 410,
+    "copy": 410,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_chin",
+    "tier": 1,
+    "level": 1,
+    "type": "ценник с приписками",
+    "sites": [
+      "MARKET"
+    ],
+    "structure": [
+      "MARKET"
+    ],
+    "location": "Прилавок столичной мучной лавки",
+    "rank": 0,
+    "voice": "resident",
+    "links": [
+      "baker",
+      "life_shield"
+    ],
+    "clues": [
+      "twomints"
+    ],
+    "dates": {
+      "event": 386,
+      "copy": 386,
+      "revision": null
+    },
+    "event": 386,
+    "copy": 386,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_shield",
+    "tier": 1,
+    "level": 1,
+    "type": "письмо ученика",
+    "sites": [
+      "MARKET"
+    ],
+    "structure": [
+      "MARKET"
+    ],
+    "location": "Скамья за зданием суда, письмо каменщика",
+    "rank": 0,
+    "voice": "resident",
+    "links": [
+      "baker",
+      "life_chin"
+    ],
+    "clues": [
+      "twomints"
+    ],
+    "dates": {
+      "event": 386,
+      "copy": 386,
+      "revision": null
+    },
+    "event": 386,
+    "copy": 386,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_shiftbook",
+    "tier": 1,
+    "level": 1,
+    "type": "табель с припиской внучки",
+    "sites": [
+      "MINE",
+      "HOME"
+    ],
+    "structure": [
+      "MINE",
+      "HOME"
+    ],
+    "location": "Конторка при закрытом руднике у брода",
+    "rank": 0,
+    "voice": "resident",
+    "links": [
+      "life_bowl",
+      "begin",
+      "evidence_widow_chalk"
+    ],
+    "clues": [
+      "widows",
+      "mirror_pay_window",
+      "widow_last_shift_wages"
+    ],
+    "dates": {
+      "event": 342,
+      "copy": 342,
+      "revision": 411
+    },
+    "event": 342,
+    "copy": 342,
+    "revision": 411,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_bowl",
+    "tier": 1,
+    "level": 1,
+    "type": "письмо невесты",
+    "sites": [
+      "HOME",
+      "MINE"
+    ],
+    "structure": [
+      "HOME",
+      "MINE"
+    ],
+    "location": "Подоконник дома у брода",
+    "rank": 0,
+    "voice": "resident",
+    "links": [
+      "begin",
+      "life_shiftbook"
+    ],
+    "clues": [
+      "fordcustom"
+    ],
+    "dates": {
+      "event": 411,
+      "copy": 411,
+      "revision": null
+    },
+    "event": 411,
+    "copy": 411,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_waterbench",
+    "tier": 1,
+    "level": 1,
+    "type": "показание очевидца",
+    "sites": [
+      "MARKET",
+      "HOME"
+    ],
+    "structure": [
+      "MARKET",
+      "HOME"
+    ],
+    "location": "Рыночная скамья нижней улицы у реки",
+    "rank": 0,
+    "voice": "resident",
+    "links": [],
+    "clues": [
+      "floodbench"
+    ],
+    "dates": {
+      "event": 405,
+      "copy": 406,
+      "revision": null
+    },
+    "event": 405,
+    "copy": 406,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_mill",
+    "tier": 1,
+    "level": 1,
+    "type": "семейная запись",
+    "sites": [
+      "WORKSHOP",
+      "HOME"
+    ],
+    "structure": [
+      "WORKSHOP",
+      "HOME"
+    ],
+    "location": "Счётная книга мельницы, левый берег",
+    "rank": 0,
+    "voice": "resident",
+    "links": [
+      "evidence_shoe_stall"
+    ],
+    "clues": [
+      "millbells",
+      "parish_feeds_orphans"
+    ],
+    "dates": {
+      "event": 407,
+      "copy": 407,
+      "revision": null
+    },
+    "event": 407,
+    "copy": 407,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_gutter",
+    "tier": 1,
+    "level": 1,
+    "type": "запись о ремонте",
+    "sites": [
+      "WORKSHOP",
+      "HOME"
+    ],
+    "structure": [
+      "WORKSHOP",
+      "HOME"
+    ],
+    "location": "Скамья у прачечного двора за школой",
+    "rank": 0,
+    "voice": "resident",
+    "links": [],
+    "clues": [
+      "schoolroof"
+    ],
+    "dates": {
+      "event": 402,
+      "copy": 402,
+      "revision": null
+    },
+    "event": 402,
+    "copy": 402,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_dyepot",
+    "tier": 1,
+    "level": 1,
+    "type": "письмо красильщицы",
+    "sites": [
+      "WORKSHOP",
+      "HOME"
+    ],
+    "structure": [
+      "WORKSHOP",
+      "HOME"
+    ],
+    "location": "Письмо в мастерской красильщицы",
+    "rank": 0,
+    "voice": "resident",
+    "links": [
+      "pardon",
+      "seal4"
+    ],
+    "clues": [
+      "weddingcloth",
+      "coronation_multiple_neck_seams"
+    ],
+    "dates": {
+      "event": 409,
+      "copy": 409,
+      "revision": null
+    },
+    "event": 409,
+    "copy": 409,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована.",
+    "secondary_events": [
+      {
+        "event": "coronation (date unspecified in master)",
+        "basis": "Narrator remembers altering three released men’s collars."
+      }
+    ]
+  },
+  {
+    "id": "life_goats",
+    "tier": 1,
+    "level": 1,
+    "type": "возражение на протокол",
+    "sites": [
+      "HOME",
+      "MARKET"
+    ],
+    "structure": [
+      "HOME",
+      "MARKET"
+    ],
+    "location": "Калитка у рыночного огорода, дело о потраве",
+    "rank": 0,
+    "voice": "resident",
+    "links": [],
+    "clues": [
+      "goatgate"
+    ],
+    "dates": {
+      "event": 405,
+      "copy": 405,
+      "revision": null
+    },
+    "event": 405,
+    "copy": 405,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_toll",
+    "tier": 1,
+    "level": 1,
+    "type": "решение о ремонте",
+    "sites": [
+      "HOME",
+      "MARKET"
+    ],
+    "structure": [
+      "HOME",
+      "MARKET"
+    ],
+    "location": "Коморка возчика возле дорог горного поселения",
+    "rank": 0,
+    "voice": "resident",
+    "links": [
+      "life_bridgebag",
+      "verdict"
+    ],
+    "clues": [
+      "wheeltrack",
+      "erased_stone_name"
+    ],
+    "dates": {
+      "event": 399,
+      "copy": 399,
+      "revision": 400
+    },
+    "event": 399,
+    "copy": 399,
+    "revision": 400,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_pall",
+    "tier": 1,
+    "level": 1,
+    "type": "семейное воспоминание",
+    "sites": [
+      "CEMETERY",
+      "HOME"
+    ],
+    "structure": [
+      "CEMETERY",
+      "HOME"
+    ],
+    "location": "Дом племянницы у кладбища, бережно сложенный лист",
+    "rank": 0,
+    "voice": "resident",
+    "links": [],
+    "clues": [
+      "spoon"
+    ],
+    "dates": {
+      "event": 404,
+      "copy": 404,
+      "revision": null
+    },
+    "event": 404,
+    "copy": 404,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_apple",
+    "tier": 1,
+    "level": 1,
+    "type": "мировая запись",
+    "sites": [
+      "HOME",
+      "MARKET"
+    ],
+    "structure": [
+      "HOME",
+      "MARKET"
+    ],
+    "location": "Конюшня у стены старого сада",
+    "rank": 0,
+    "voice": "resident",
+    "links": [],
+    "clues": [
+      "saddle"
+    ],
+    "dates": {
+      "event": 392,
+      "copy": 398,
+      "revision": null
+    },
+    "event": 392,
+    "copy": 398,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_key",
+    "tier": 1,
+    "level": 1,
+    "type": "письмо хозяина",
+    "sites": [
+      "HOME"
+    ],
+    "structure": [
+      "HOME"
+    ],
+    "location": "Письмо новой жилице в комнате над лестницей",
+    "rank": 0,
+    "voice": "resident",
+    "links": [],
+    "clues": [
+      "benchstep"
+    ],
+    "dates": {
+      "event": 410,
+      "copy": 410,
+      "revision": null
+    },
+    "event": 410,
+    "copy": 410,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_gate_stub",
+    "tier": 2,
+    "level": 2,
+    "type": "письмо с квитанцией",
+    "sites": [
+      "ROAD"
+    ],
+    "structure": [
+      "ROAD"
+    ],
+    "location": "Сторожка западного тракта, квитанция за крышку",
+    "rank": 1,
+    "voice": "witness",
+    "links": [
+      "evidence_road_writ",
+      "evidence_candle_back",
+      "life_weight",
+      "runner",
+      "fire"
+    ],
+    "clues": [
+      "order47",
+      "numbered_judicial_order"
+    ],
+    "dates": {
+      "event": 319,
+      "copy": 319,
+      "revision": null
+    },
+    "event": 319,
+    "copy": 319,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_latch",
+    "tier": 2,
+    "level": 2,
+    "type": "инструкция сменщику",
+    "sites": [
+      "ROAD"
+    ],
+    "structure": [
+      "ROAD"
+    ],
+    "location": "Дорожная сторожка с нижними петлями",
+    "rank": 1,
+    "voice": "witness",
+    "links": [
+      "path0",
+      "brother",
+      "seal1"
+    ],
+    "clues": [
+      "bar",
+      "keeper_local_rank",
+      "forbidden_knock_count",
+      "same_voice_twice",
+      "two_hearths"
+    ],
+    "dates": {
+      "event": 390,
+      "copy": 410,
+      "revision": 411
+    },
+    "event": 390,
+    "copy": 410,
+    "revision": 411,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована.",
+    "secondary_events": [
+      {
+        "event": 411,
+        "basis": "Autumn marginal entry."
+      }
+    ]
+  },
+  {
+    "id": "life_grate",
+    "tier": 2,
+    "level": 2,
+    "type": "письмо звонаря",
+    "sites": [
+      "WAX"
+    ],
+    "structure": [
+      "WAX"
+    ],
+    "location": "Верстак звонаря при разобранной часовне",
+    "rank": 1,
+    "voice": "witness",
+    "links": [
+      "seal2",
+      "life_bellbed",
+      "ink"
+    ],
+    "clues": [
+      "grille",
+      "listener_physician_reports"
+    ],
+    "dates": {
+      "event": 407,
+      "copy": 407,
+      "revision": null
+    },
+    "event": 407,
+    "copy": 407,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_straps",
+    "tier": 2,
+    "level": 2,
+    "type": "заказ шорника",
+    "sites": [
+      "ROAD",
+      "WAX"
+    ],
+    "structure": [
+      "ROAD",
+      "WAX"
+    ],
+    "location": "Шорная у заставы восточной дороги",
+    "rank": 1,
+    "voice": "witness",
+    "links": [
+      "east",
+      "life_passcloth"
+    ],
+    "clues": [
+      "seventolls"
+    ],
+    "dates": {
+      "event": 127,
+      "copy": 127,
+      "revision": null
+    },
+    "event": 127,
+    "copy": 127,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_weight",
+    "tier": 2,
+    "level": 2,
+    "type": "приёмочная запись ученице",
+    "sites": [
+      "WAX"
+    ],
+    "structure": [
+      "WAX"
+    ],
+    "location": "Весы мастерской при свечном дворе",
+    "rank": 1,
+    "voice": "witness",
+    "links": [
+      "evidence_road_writ",
+      "evidence_candle_back",
+      "life_gate_stub"
+    ],
+    "clues": [
+      "order47"
+    ],
+    "dates": {
+      "event": 319,
+      "copy": 319,
+      "revision": null
+    },
+    "event": 319,
+    "copy": 319,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_bellbed",
+    "tier": 2,
+    "level": 2,
+    "type": "запись плотника",
+    "sites": [
+      "ROAD",
+      "WAX"
+    ],
+    "structure": [
+      "ROAD",
+      "WAX"
+    ],
+    "location": "Плотницкая у колокольни",
+    "rank": 1,
+    "voice": "witness",
+    "links": [
+      "life_grate"
+    ],
+    "clues": [
+      "bellgroove"
+    ],
+    "dates": {
+      "event": 384,
+      "copy": 384,
+      "revision": null
+    },
+    "event": 384,
+    "copy": 384,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_bridgebag",
+    "tier": 2,
+    "level": 2,
+    "type": "письмо возчика",
+    "sites": [
+      "ROAD"
+    ],
+    "structure": [
+      "ROAD"
+    ],
+    "location": "Сторожка второго соляного перевала",
+    "rank": 1,
+    "voice": "witness",
+    "links": [
+      "east",
+      "life_passcloth",
+      "life_straps"
+    ],
+    "clues": [
+      "seventolls"
+    ],
+    "dates": {
+      "event": 126,
+      "copy": 126,
+      "revision": null
+    },
+    "event": 126,
+    "copy": 126,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_wax",
+    "tier": 2,
+    "level": 2,
+    "type": "счёт свечной лавки",
+    "sites": [
+      "WAX"
+    ],
+    "structure": [
+      "WAX"
+    ],
+    "location": "Стол сменщика свечной лавки",
+    "rank": 1,
+    "voice": "witness",
+    "links": [
+      "life_bellbed"
+    ],
+    "clues": [
+      "doublewick"
+    ],
+    "dates": {
+      "event": 399,
+      "copy": 399,
+      "revision": null
+    },
+    "event": 399,
+    "copy": 399,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_burnt",
+    "tier": 2,
+    "level": 2,
+    "type": "объявление о находке",
+    "sites": [
+      "WAX"
+    ],
+    "structure": [
+      "WAX"
+    ],
+    "location": "Лавка переплётчика при часовне",
+    "rank": 1,
+    "voice": "witness",
+    "links": [
+      "fire"
+    ],
+    "clues": [
+      "fire284"
+    ],
+    "dates": {
+      "event": 284,
+      "copy": 285,
+      "revision": null
+    },
+    "event": 284,
+    "copy": 285,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_breadscale",
+    "tier": 2,
+    "level": 2,
+    "type": "записка у весов",
+    "sites": [
+      "ROAD",
+      "WAX"
+    ],
+    "structure": [
+      "ROAD",
+      "WAX"
+    ],
+    "location": "Весы у въезда в горное поселение",
+    "rank": 1,
+    "voice": "witness",
+    "links": [
+      "shaft",
+      "life_mold",
+      "path1",
+      "mason",
+      "seal5"
+    ],
+    "clues": [
+      "flasks",
+      "untouched_necessities",
+      "no_sleep_witness"
+    ],
+    "dates": {
+      "event": 342,
+      "copy": 342,
+      "revision": null
+    },
+    "event": 342,
+    "copy": 342,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_passcloth",
+    "tier": 3,
+    "level": 3,
+    "type": "вещественная опись",
+    "sites": [
+      "ARCHIVE"
+    ],
+    "structure": [
+      "ARCHIVE"
+    ],
+    "location": "Скрытый архив старого горного суда",
+    "rank": 1,
+    "voice": "witness",
+    "links": [
+      "east",
+      "life_straps",
+      "life_bridgebag"
+    ],
+    "clues": [
+      "seventolls"
+    ],
+    "dates": {
+      "event": 128,
+      "copy": 129,
+      "revision": null
+    },
+    "event": 128,
+    "copy": 129,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_mold",
+    "tier": 3,
+    "level": 3,
+    "type": "письмо с вещами отца",
+    "sites": [
+      "HIDDEN_MINE"
+    ],
+    "structure": [
+      "HIDDEN_MINE"
+    ],
+    "location": "Нижняя шахтная контора у брода",
+    "rank": 1,
+    "voice": "witness",
+    "links": [
+      "shaft",
+      "mason",
+      "life_breadscale"
+    ],
+    "clues": [
+      "seam342"
+    ],
+    "dates": {
+      "event": 342,
+      "copy": 342,
+      "revision": null
+    },
+    "event": 342,
+    "copy": 342,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_bell_hour",
+    "tier": 3,
+    "level": 3,
+    "type": "показание и сверка",
+    "sites": [
+      "UNDERCROFT",
+      "ARCHIVE"
+    ],
+    "structure": [
+      "UNDERCROFT",
+      "ARCHIVE"
+    ],
+    "location": "Архив под городом, показания о пожаре 204 года",
+    "rank": 1,
+    "voice": "witness",
+    "links": [
+      "fire",
+      "evidence_four_carts"
+    ],
+    "clues": [
+      "fire204",
+      "three_week_siege",
+      "monastery_levies",
+      "four_fires204"
+    ],
+    "dates": {
+      "event": 204,
+      "copy": 250,
+      "revision": 250
+    },
+    "event": 204,
+    "copy": 250,
+    "revision": 250,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_hollowlint",
+    "tier": 3,
+    "level": 3,
+    "type": "письмо дочери переписчика",
+    "sites": [
+      "ARCHIVE",
+      "UNDERCROFT"
+    ],
+    "structure": [
+      "ARCHIVE",
+      "UNDERCROFT"
+    ],
+    "location": "Переплётная над нижним скрипторием",
+    "rank": 1,
+    "voice": "witness",
+    "links": [
+      "scribe",
+      "fire",
+      "evidence_empty_desks"
+    ],
+    "clues": [
+      "fire241",
+      "plague_fire_cover_story241"
+    ],
+    "dates": {
+      "event": 241,
+      "copy": 244,
+      "revision": null
+    },
+    "event": 241,
+    "copy": 244,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "life_seven_stitch",
+    "tier": 4,
+    "level": 4,
+    "type": "письмо к ключнице с оттиском",
+    "sites": [
+      "DEEP_GALLERY"
+    ],
+    "structure": [
+      "DEEP_GALLERY"
+    ],
+    "location": "Ризница часовни ниже пола, сундук для покровов",
+    "rank": 0,
+    "voice": "witness",
+    "links": [
+      "agatha",
+      "trial",
+      "post",
+      "path2"
+    ],
+    "clues": [
+      "silence403",
+      "shrouds403"
+    ],
+    "dates": {
+      "event": 403,
+      "copy": 404,
+      "revision": null
+    },
+    "event": 403,
+    "copy": 404,
+    "revision": null,
+    "dating_basis": "Авторская датировка от Великого Мора; «копия» у подлинника обозначает год записи. null: позднейшая редакция не засвидетельствована."
+  },
+  {
+    "id": "evidence_road_writ",
+    "tier": 2,
+    "sites": [
+      "ROAD"
+    ],
+    "structure": [
+      "ROAD"
+    ],
+    "location": "Сторожка западного тракта, экземпляр пристава в книге проездов.",
+    "rank": 0,
+    "voice": "witness",
+    "clues": [
+      "order47",
+      "seizure319"
+    ],
+    "links": [
+      "evidence_candle_back",
+      "life_gate_stub",
+      "runner"
+    ],
+    "dates": {
+      "event": 319,
+      "copy": 319,
+      "revision": null
+    },
+    "event": 319,
+    "copy": 319,
+    "revision": null,
+    "dating_basis": "Заголовок подлинного постановления № 47: 319. Отдельная правка не засвидетельствована.",
+    "level": 2,
+    "type": "служебная расписка"
+  },
+  {
+    "id": "evidence_candle_back",
+    "tier": 2,
+    "sites": [
+      "WAX"
+    ],
+    "structure": [
+      "WAX"
+    ],
+    "location": "Свечной двор, оборот расходной книги у весов.",
+    "rank": 3,
+    "voice": "witness",
+    "clues": [
+      "order47",
+      "seizure319"
+    ],
+    "links": [
+      "evidence_road_writ",
+      "runner"
+    ],
+    "dates": {
+      "event": 319,
+      "copy": 319,
+      "revision": 320
+    },
+    "event": 319,
+    "copy": 319,
+    "revision": 320,
+    "dating_basis": "Лицевая и оборотная записи за 319-й, датированная заверительная помета казначея 320-го.",
+    "level": 2,
+    "type": "оборот расходной книги"
+  },
+  {
+    "id": "evidence_hem_gauge",
+    "tier": 4,
+    "sites": [
+      "DEEP_GALLERY"
+    ],
+    "structure": [
+      "DEEP_GALLERY"
+    ],
+    "location": "Чертёжная ниша у нижней галереи, пенал мерной рамы у стены.",
+    "rank": 0,
+    "voice": "witness",
+    "clues": [
+      "reading_advance",
+      "finite_stack",
+      "expedition"
+    ],
+    "links": [
+      "evidence_choir_knots",
+      "ink",
+      "seal7"
+    ],
+    "dates": {
+      "event": 401,
+      "copy": 402,
+      "revision": 402
+    },
+    "event": 401,
+    "copy": 402,
+    "revision": 402,
+    "dating_basis": "401-й на полевой раме экспедиции; датированная переписка и вшитые мерки 402-го. Начальника партии не следует считать Чтецом.",
+    "level": 4,
+    "type": "полевой чертёж и сшитые мерки"
+  },
+  {
+    "id": "evidence_choir_knots",
+    "tier": 3,
+    "sites": [
+      "UNDERCROFT"
+    ],
+    "structure": [
+      "UNDERCROFT"
+    ],
+    "location": "Подземелье хора, под нижним краем пюпитра переписчицы партий.",
+    "rank": 4,
+    "voice": "witness",
+    "clues": [
+      "reading_advance",
+      "rehearsal_control"
+    ],
+    "links": [
+      "evidence_hem_gauge",
+      "ink",
+      "seal4"
+    ],
+    "dates": {
+      "event": 399,
+      "copy": 400,
+      "revision": 400
+    },
+    "event": 399,
+    "copy": 400,
+    "revision": 400,
+    "dating_basis": "Датированная просьба кантору 399-го. Список с пришитым шнурком и отметкой о девятом скреже 400-го.",
+    "level": 3,
+    "type": "письмо певчей с приложением"
+  },
+  {
+    "id": "evidence_open_court",
+    "tier": 1,
+    "sites": [
+      "MARKET",
+      "WORKSHOP"
+    ],
+    "structure": [
+      "MARKET",
+      "WORKSHOP"
+    ],
+    "location": "Стол городского писца у дверей суда.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "two_kings",
+      "courthouse_arms"
+    ],
+    "links": [
+      "baker",
+      "evidence_mint_scales"
+    ],
+    "dates": {
+      "event": 386,
+      "copy": 387,
+      "revision": 387
+    },
+    "event": 386,
+    "copy": 387,
+    "revision": 387,
+    "dating_basis": "Заявление горожанки 386-го, ответ и чистовой список 387-го.",
+    "level": 1,
+    "type": "городское прошение"
+  },
+  {
+    "id": "evidence_mint_scales",
+    "tier": 1,
+    "sites": [
+      "MARKET",
+      "WORKSHOP"
+    ],
+    "structure": [
+      "MARKET",
+      "WORKSHOP"
+    ],
+    "location": "Палата рыночных весов, футляр разновесов.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "two_kings",
+      "equal_coin"
+    ],
+    "links": [
+      "baker",
+      "evidence_open_court"
+    ],
+    "dates": {
+      "event": 385,
+      "copy": 385,
+      "revision": null
+    },
+    "event": 385,
+    "copy": 385,
+    "revision": null,
+    "dating_basis": "Датированный подлинник. Отдельный поздний список или вмешательство не засвидетельствованы.",
+    "level": 1,
+    "type": "памятка для испытания монет"
+  },
+  {
+    "id": "evidence_bride_box",
+    "tier": 1,
+    "sites": [
+      "HOME",
+      "MARKET"
+    ],
+    "structure": [
+      "HOME",
+      "MARKET"
+    ],
+    "location": "Семейный ларец над лавкой, отделение с договором о приданом.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "two_kings",
+      "market_contract"
+    ],
+    "links": [
+      "evidence_mint_scales",
+      "baker"
+    ],
+    "dates": {
+      "event": 387,
+      "copy": 387,
+      "revision": null
+    },
+    "event": 387,
+    "copy": 387,
+    "revision": null,
+    "dating_basis": "Датированный подлинник. Отдельный поздний список или вмешательство не засвидетельствованы.",
+    "level": 1,
+    "type": "приданое, письмо матери"
+  },
+  {
+    "id": "evidence_bridge_apron",
+    "tier": 1,
+    "sites": [
+      "HOME",
+      "MARKET"
+    ],
+    "structure": [
+      "HOME",
+      "MARKET"
+    ],
+    "location": "Запертый ящик семьи красильщика у городского моста.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "siege204",
+      "bridge_staples"
+    ],
+    "links": [
+      "fire",
+      "evidence_four_carts"
+    ],
+    "dates": {
+      "event": 204,
+      "copy": 225,
+      "revision": 225
+    },
+    "event": 204,
+    "copy": 225,
+    "revision": 225,
+    "dating_basis": "Осада 204-го, письмо отца дочери к свадьбе в 225-м. Последующая правка не засвидетельствована.",
+    "level": 1,
+    "type": "свадебное письмо"
+  },
+  {
+    "id": "evidence_widow_chalk",
+    "tier": 1,
+    "sites": [
+      "MINE",
+      "MARKET"
+    ],
+    "structure": [
+      "MINE",
+      "MARKET"
+    ],
+    "location": "Шахтёрская весовая у брода, ящик копий табеля.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "widow_roll",
+      "ford_mirror"
+    ],
+    "links": [
+      "ford",
+      "evidence_blue_cuff"
+    ],
+    "dates": {
+      "event": 342,
+      "copy": 411,
+      "revision": 411
+    },
+    "event": 342,
+    "copy": 411,
+    "revision": 411,
+    "dating_basis": "Спор о сменах при закрытии шахты 342-го, отметка об извлечении документа и возвращении зеркала в 411-м.",
+    "level": 1,
+    "type": "иск о доступе к табелю"
+  },
+  {
+    "id": "evidence_tide_ladder",
+    "tier": 1,
+    "sites": [
+      "PORT",
+      "MARKET"
+    ],
+    "structure": [
+      "PORT",
+      "MARKET"
+    ],
+    "location": "Стол лодочного старшины.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "old_pier",
+      "boards",
+      "saturday_trade"
+    ],
+    "links": [
+      "boat",
+      "evidence_oyster_pan"
+    ],
+    "dates": {
+      "event": 406,
+      "copy": 409,
+      "revision": 409
+    },
+    "event": 406,
+    "copy": 409,
+    "revision": 409,
+    "dating_basis": "Письмо 406-го и решение на стойке 409-го.",
+    "level": 1,
+    "type": "письмо лодочника с решением"
+  },
+  {
+    "id": "evidence_oyster_pan",
+    "tier": 1,
+    "sites": [
+      "PORT",
+      "HOME"
+    ],
+    "structure": [
+      "PORT",
+      "HOME"
+    ],
+    "location": "Над лавкой варёных устриц.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "old_pier",
+      "family_stall"
+    ],
+    "links": [
+      "boat",
+      "evidence_tide_ladder"
+    ],
+    "dates": {
+      "event": 410,
+      "copy": 410,
+      "revision": null
+    },
+    "event": 410,
+    "copy": 410,
+    "revision": null,
+    "dating_basis": "Завершающая приписка самой продавщицы 410-го.",
+    "level": 1,
+    "type": "семейный рецепт"
+  },
+  {
+    "id": "evidence_blue_cuff",
+    "tier": 1,
+    "sites": [
+      "MINE",
+      "HOME"
+    ],
+    "structure": [
+      "MINE",
+      "HOME"
+    ],
+    "location": "Рудничный дом, шкаф невостребованного белья.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "mine342",
+      "unpaid_linen"
+    ],
+    "links": [
+      "shaft",
+      "evidence_widow_chalk"
+    ],
+    "dates": {
+      "event": 342,
+      "copy": 411,
+      "revision": 411
+    },
+    "event": 342,
+    "copy": 411,
+    "revision": 411,
+    "dating_basis": "Письмо при закрытии шахты и новая датированная бирка на предмете.",
+    "level": 1,
+    "type": "письмо и бельевая бирка"
+  },
+  {
+    "id": "evidence_party_wall",
+    "tier": 1,
+    "sites": [
+      "HOME",
+      "WORKSHOP"
+    ],
+    "structure": [
+      "HOME",
+      "WORKSHOP"
+    ],
+    "location": "Дом с общей межевой стеной.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "party_wall",
+      "alley_covenant"
+    ],
+    "links": [
+      "evidence_bride_box",
+      "evidence_barrow_width"
+    ],
+    "dates": {
+      "event": 407,
+      "copy": 407,
+      "revision": null
+    },
+    "event": 407,
+    "copy": 407,
+    "revision": null,
+    "dating_basis": "Датированная договорная запись с участием обеих сторон.",
+    "level": 1,
+    "type": "полюбовная запись"
+  },
+  {
+    "id": "evidence_barrow_width",
+    "tier": 1,
+    "sites": [
+      "MARKET",
+      "WORKSHOP"
+    ],
+    "structure": [
+      "MARKET",
+      "WORKSHOP"
+    ],
+    "location": "Рыночная будка, план стока.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "street_width",
+      "drainage"
+    ],
+    "links": [
+      "evidence_party_wall",
+      "evidence_water_ladle"
+    ],
+    "dates": {
+      "event": 408,
+      "copy": 408,
+      "revision": null
+    },
+    "event": 408,
+    "copy": 408,
+    "revision": null,
+    "dating_basis": "Дата и критерий приемки указаны в исходном заявлении.",
+    "level": 1,
+    "type": "акт измерения улицы"
+  },
+  {
+    "id": "evidence_water_ladle",
+    "tier": 1,
+    "sites": [
+      "HOME",
+      "WORKSHOP"
+    ],
+    "structure": [
+      "HOME",
+      "WORKSHOP"
+    ],
+    "location": "У родника, за дощечкой с очередью полива.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "terrace_spring",
+      "water_rights"
+    ],
+    "links": [
+      "evidence_barrow_width",
+      "evidence_party_wall"
+    ],
+    "dates": {
+      "event": 405,
+      "copy": 405,
+      "revision": null
+    },
+    "event": 405,
+    "copy": 405,
+    "revision": null,
+    "dating_basis": "Памятка отца за 405-й, хранится в оригинале.",
+    "level": 1,
+    "type": "памятка поливальщика"
+  },
+  {
+    "id": "evidence_geese_quill",
+    "tier": 1,
+    "sites": [
+      "HOME",
+      "MARKET"
+    ],
+    "structure": [
+      "HOME",
+      "MARKET"
+    ],
+    "location": "Класс над муниципальной лавкой.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "village_letter",
+      "ordinary_bell"
+    ],
+    "links": [
+      "evidence_barrow_width",
+      "baker"
+    ],
+    "dates": {
+      "event": 410,
+      "copy": 410,
+      "revision": null
+    },
+    "event": 410,
+    "copy": 410,
+    "revision": null,
+    "dating_basis": "Подлинник с датированной припиской учителя.",
+    "level": 1,
+    "type": "жалоба и шуточная грамота"
+  },
+  {
+    "id": "evidence_salt_apron",
+    "tier": 1,
+    "sites": [
+      "MARKET",
+      "PORT"
+    ],
+    "structure": [
+      "MARKET",
+      "PORT"
+    ],
+    "location": "Рыночный ящик старых образцов соли.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "two_salt_passes",
+      "war_civilian"
+    ],
+    "links": [
+      "east",
+      "evidence_seven_stubs"
+    ],
+    "dates": {
+      "event": 124,
+      "copy": 128,
+      "revision": 128
+    },
+    "event": 124,
+    "copy": 128,
+    "revision": 128,
+    "dating_basis": "Личное письмо 124-го и повторно использованный оборот 128-го.",
+    "level": 1,
+    "type": "указание торговки"
+  },
+  {
+    "id": "evidence_year_zero",
+    "tier": 1,
+    "sites": [
+      "CEMETERY",
+      "HOME"
+    ],
+    "structure": [
+      "CEMETERY",
+      "HOME"
+    ],
+    "location": "Дом семьи могильщика, оборот листа о наследстве.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "plague_burials",
+      "calendar"
+    ],
+    "links": [
+      "last",
+      "evidence_well_rope"
+    ],
+    "dates": {
+      "event": 0,
+      "copy": 19,
+      "revision": 19
+    },
+    "event": 0,
+    "copy": 19,
+    "revision": 19,
+    "dating_basis": "Погребение в год Мора; устная запись, перечитанная завещательнице в 19-м.",
+    "level": 1,
+    "type": "устное завещание"
+  },
+  {
+    "id": "evidence_shoe_stall",
+    "tier": 1,
+    "sites": [
+      "WORKSHOP",
+      "HOME"
+    ],
+    "structure": [
+      "WORKSHOP",
+      "HOME"
+    ],
+    "location": "Счётный шкаф над сапожной мастерской.",
+    "rank": 0,
+    "voice": "resident",
+    "clues": [
+      "parish_relief",
+      "charity"
+    ],
+    "links": [
+      "west",
+      "evidence_blue_cuff"
+    ],
+    "dates": {
+      "event": 411,
+      "copy": 411,
+      "revision": null
+    },
+    "event": 411,
+    "copy": 411,
+    "revision": null,
+    "dating_basis": "Приходской запрос и подписанный ответ 411-го.",
+    "level": 1,
+    "type": "сапожный заказ"
+  },
+  {
+    "id": "evidence_four_carts",
+    "tier": 2,
+    "sites": [
+      "WAX",
+      "ROAD"
+    ],
+    "structure": [
+      "WAX",
+      "ROAD"
+    ],
+    "location": "Сторожка у моста; записка из дела об утрате четырёх возов.",
+    "rank": 0,
+    "voice": "witness",
+    "clues": [
+      "siege204",
+      "deliberate_fire"
+    ],
+    "links": [
+      "fire",
+      "evidence_bridge_apron"
+    ],
+    "dates": {
+      "event": 204,
+      "copy": 206,
+      "revision": 206
+    },
+    "event": 204,
+    "copy": 206,
+    "revision": 206,
+    "dating_basis": "Дело об утрате 204-го, решение 206-го.",
+    "level": 2,
+    "type": "возмещение военных убытков"
+  },
+  {
+    "id": "evidence_painted_shutter",
+    "tier": 2,
+    "sites": [
+      "WAX",
+      "ROAD"
+    ],
+    "structure": [
+      "WAX",
+      "ROAD"
+    ],
+    "location": "Свечной двор, конверт со счётом за ставень и краску.",
+    "rank": 0,
+    "voice": "witness",
+    "clues": [
+      "closed_lower_floor241",
+      "false_plague_fire"
+    ],
+    "links": [
+      "scribe",
+      "evidence_empty_desks"
+    ],
+    "dates": {
+      "event": 241,
+      "copy": 242,
+      "revision": 242
+    },
+    "event": 241,
+    "copy": 242,
+    "revision": 242,
+    "dating_basis": "Счёт маляра 241-го и окончательный расчёт 242-го, никаких догадок о тех, кто за стеной.",
+    "level": 2,
+    "type": "счёт маляра"
+  },
+  {
+    "id": "evidence_swan_glue",
+    "tier": 2,
+    "sites": [
+      "WAX",
+      "ROAD"
+    ],
+    "structure": [
+      "WAX",
+      "ROAD"
+    ],
+    "location": "Верстак переплётчика в придорожной мастерской.",
+    "rank": 0,
+    "voice": "witness",
+    "clues": [
+      "archive_fire284",
+      "two_folios",
+      "true_fire"
+    ],
+    "links": [
+      "fire",
+      "evidence_paired_quire"
+    ],
+    "dates": {
+      "event": 284,
+      "copy": 285,
+      "revision": 285
+    },
+    "event": 284,
+    "copy": 285,
+    "revision": 285,
+    "dating_basis": "Рабочее отправление 284-го, окончательная отметка переплётчика 285-го.",
+    "level": 2,
+    "type": "письмо реставратора"
+  },
+  {
+    "id": "evidence_seven_stubs",
+    "tier": 2,
+    "sites": [
+      "ROAD"
+    ],
+    "structure": [
+      "ROAD"
+    ],
+    "location": "Таможенная сторожка, колодка с раздельными счётными палочками.",
+    "rank": 0,
+    "voice": "witness",
+    "clues": [
+      "two_salt_passes",
+      "seven_receipts"
+    ],
+    "links": [
+      "east",
+      "evidence_salt_apron",
+      "west"
+    ],
+    "dates": {
+      "event": 125,
+      "copy": 129,
+      "revision": 129
+    },
+    "event": 125,
+    "copy": 129,
+    "revision": 129,
+    "dating_basis": "Сезонная инструкция 125-го, акт 129-го.",
+    "level": 2,
+    "type": "таможенная инструкция"
+  },
+  {
+    "id": "evidence_back_hinge",
+    "tier": 2,
+    "sites": [
+      "ROAD",
+      "WAX"
+    ],
+    "structure": [
+      "ROAD",
+      "WAX"
+    ],
+    "location": "У мастерской на тракте, книга выданных ссудных петель.",
+    "rank": 0,
+    "voice": "witness",
+    "clues": [
+      "judge356",
+      "judge358",
+      "door_metre"
+    ],
+    "links": [
+      "door",
+      "evidence_west_writ"
+    ],
+    "dates": {
+      "event": 356,
+      "copy": 358,
+      "revision": 359
+    },
+    "event": 356,
+    "copy": 358,
+    "revision": 359,
+    "dating_basis": "Заклад 356-го, возврат за предметом 358-го и адресная приписка 359-го.",
+    "level": 2,
+    "type": "книга выданных петель"
+  },
+  {
+    "id": "evidence_copper_mouth",
+    "tier": 2,
+    "sites": [
+      "WAX",
+      "ROAD"
+    ],
+    "structure": [
+      "WAX",
+      "ROAD"
+    ],
+    "location": "Крытая медницкая мастерская; подкладной лист под чертежом воронки.",
+    "rank": 0,
+    "voice": "witness",
+    "clues": [
+      "pipe398",
+      "closure404",
+      "expedition"
+    ],
+    "links": [
+      "post",
+      "evidence_hem_gauge"
+    ],
+    "dates": {
+      "event": 398,
+      "copy": 404,
+      "revision": 404
+    },
+    "event": 398,
+    "copy": 404,
+    "revision": 404,
+    "dating_basis": "Мастерская помета при заказе 398-го, окончательный расчёт 404-го.",
+    "level": 2,
+    "type": "раскрой подкладки"
+  },
+  {
+    "id": "evidence_wax_moth",
+    "tier": 2,
+    "sites": [
+      "WAX",
+      "ROAD"
+    ],
+    "structure": [
+      "WAX",
+      "ROAD"
+    ],
+    "location": "Обрушенная колокольня, у хозяйского кольца с ключами.",
+    "rank": 0,
+    "voice": "witness",
+    "clues": [
+      "choir_channels",
+      "outside_gate"
+    ],
+    "links": [
+      "singer",
+      "seal2",
+      "runner"
+    ],
+    "dates": {
+      "event": 410,
+      "copy": 411,
+      "revision": 411
+    },
+    "event": 410,
+    "copy": 411,
+    "revision": 411,
+    "dating_basis": "Заявка хозяина кухни и подпись закончившего починку мастера.",
+    "level": 2,
+    "type": "акт починки дымохода"
+  },
+  {
+    "id": "evidence_empty_desks",
+    "tier": 3,
+    "sites": [
+      "ARCHIVE",
+      "UNDERCROFT"
+    ],
+    "structure": [
+      "ARCHIVE",
+      "UNDERCROFT"
+    ],
+    "location": "Тайный скрипторий: книга расхода пергамента, отделение у лестницы.",
+    "rank": 4,
+    "voice": "witness",
+    "clues": [
+      "rebellion241",
+      "order_lines",
+      "intact_shelves"
+    ],
+    "links": [
+      "scribe",
+      "fire",
+      "evidence_painted_shutter"
+    ],
+    "dates": {
+      "event": 241,
+      "copy": 242,
+      "revision": 242
+    },
+    "event": 241,
+    "copy": 242,
+    "revision": 242,
+    "dating_basis": "Ведомость 241-го, наблюдение через сохранившееся окошко и списывание для учителя в 242-м.",
+    "level": 3,
+    "type": "приход бумаги"
+  },
+  {
+    "id": "evidence_paired_quire",
+    "tier": 3,
+    "sites": [
+      "ARCHIVE",
+      "UNDERCROFT"
+    ],
+    "structure": [
+      "ARCHIVE",
+      "UNDERCROFT"
+    ],
+    "location": "В монастырской библиотеке, пакет возвратных листков.",
+    "rank": 4,
+    "voice": "witness",
+    "clues": [
+      "archive_fire284",
+      "seventh_suppressed",
+      "blank_response"
+    ],
+    "links": [
+      "seal2",
+      "fire",
+      "evidence_swan_glue",
+      "seal7"
+    ],
+    "dates": {
+      "event": 284,
+      "copy": 288,
+      "revision": 288
+    },
+    "event": 284,
+    "copy": 288,
+    "revision": 288,
+    "dating_basis": "Утрата двух листов в 284-м, заверение независимой улики по второй заявке в 288-м.",
+    "level": 3,
+    "type": "письмо о сверке"
+  },
+  {
+    "id": "evidence_well_rope",
+    "tier": 3,
+    "sites": [
+      "ARCHIVE",
+      "UNDERCROFT"
+    ],
+    "structure": [
+      "ARCHIVE",
+      "UNDERCROFT"
+    ],
+    "location": "Подвал старой богадельни, узел с остатками колодезной верёвки.",
+    "rank": 0,
+    "voice": "witness",
+    "clues": [
+      "shore34",
+      "seven_copies",
+      "matched_seams",
+      "panikhida_origin"
+    ],
+    "links": [
+      "last",
+      "seal7",
+      "evidence_year_zero"
+    ],
+    "dates": {
+      "event": 34,
+      "copy": 77,
+      "revision": 77
+    },
+    "event": 34,
+    "copy": 77,
+    "revision": 77,
+    "dating_basis": "Событие 34-го; подписанный рисунком устный рассказ очевидца в 77-м.",
+    "level": 3,
+    "type": "записанное устное свидетельство"
+  },
+  {
+    "id": "evidence_west_writ",
+    "tier": 3,
+    "sites": [
+      "ARCHIVE",
+      "UNDERCROFT"
+    ],
+    "structure": [
+      "ARCHIVE",
+      "UNDERCROFT"
+    ],
+    "location": "Запертая библиотечная полка над нижним караулом.",
+    "rank": 4,
+    "voice": "witness",
+    "clues": [
+      "judge356",
+      "judge358",
+      "missing_sixth"
+    ],
+    "links": [
+      "door",
+      "evidence_back_hinge",
+      "seal6"
+    ],
+    "dates": {
+      "event": 356,
+      "copy": 358,
+      "revision": 359
+    },
+    "event": 356,
+    "copy": 358,
+    "revision": 359,
+    "dating_basis": "Раздельные авторские отметки о взятии списка 356-го, дверях 358-го и описи 359-го. Причину ухода не устанавливает.",
+    "level": 3,
+    "type": "книга выдач"
+  }
+]

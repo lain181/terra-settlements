@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terra Settlements · Two Inquests</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+:root{--accent:#e0bb71;--ink:#302a22;--red:#883c2d;--rule:#ffffff35;--pale:#e6d9bb;--ground:#122f30;color-scheme:dark}
+body{margin:0;color:var(--pale);background:radial-gradient(ellipse at 68% 12%,#ffffff0d,transparent 58%),linear-gradient(112deg,transparent 44%,#0002),var(--ground);min-height:100vh;font:17px/1.5 Georgia,serif}
+body.baker{--ground:#282337;--accent:#f1bc86}
+main{width:min(1080px,93%);margin:auto;padding:22px 0}
+button,select{background:transparent;color:inherit;font:inherit;border:1px solid var(--rule);padding:9px 14px;cursor:pointer;min-height:42px}
+button:focus-visible,select:focus-visible{outline:3px solid #d48741;outline-offset:3px}
+button:hover:enabled{color:var(--accent);border-color:var(--accent)}
+button:disabled{opacity:.42;cursor:default}
+header,footer,.row,.switch{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{border-bottom:1px solid var(--rule);padding-bottom:15px}
+.meta,small,button,select{font:600 12px/1.4 system-ui,sans-serif;letter-spacing:.085em}
+.meta,small{text-transform:uppercase}small{display:block}
+header button{min-width:52px}
+#brand{font-size:12px;letter-spacing:.18em}
+.switch{margin:20px auto;gap:12px}.switch button{display:flex;align-items:center;justify-content:center;gap:13px;width:50%;font:normal clamp(18px,2.4vw,27px)/1.2 Georgia,serif;letter-spacing:0;padding:16px 8px}
+.switch button[aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:#cdad6910}
+svg{width:44px;height:44px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+#desk{display:grid;grid-template-columns:1fr .84fr;gap:25px;align-items:start}
+#desk>*{min-width:0}
+.sheet{position:relative;background:linear-gradient(116deg,#b3904f26,transparent 21%,#9463260b 82%,#7d512419),#f1e7cf;color:var(--ink);box-shadow:0 3px #ab986e,0 5px #645539,0 18px 36px #0003;padding:30px 35px;overflow-wrap:anywhere}
+.sheet:after{content:'';position:absolute;inset:10px;border:1px solid #78512b42;pointer-events:none}
+.sheet small{color:#75562c}article{min-height:410px;display:flex;flex-direction:column}
+.sheet h1{font:normal clamp(30px,3.8vw,46px)/1.08 Georgia,serif;letter-spacing:-.03em;margin:28px 0 17px}
+.text{font-size:clamp(21px,2.2vw,26px);line-height:1.4;white-space:pre-line;margin:0 0 24px}
+.seal{color:var(--red);font-size:19px}
+.sheet .edge{margin-top:auto;border-top:1px solid #8e6e4059;padding-top:16px;flex-wrap:wrap}
+.sheet button{color:var(--red);border-color:#934b3677}
+.sheet button:hover:enabled{background:var(--red);color:white;border-color:var(--red)}
+#nav{margin:18px 0;gap:9px}#nav button{min-height:48px}
+#next{background:var(--accent);color:var(--ink);border-color:transparent;flex:1}
+#next:hover{filter:brightness(1.09);color:var(--ink)}
+#bar{display:flex;gap:3px;margin:12px 0 0}#bar i{flex:1;background:var(--rule);height:3px}#bar .passed{background:var(--accent)}
+aside{padding:10px 0}
+aside .row{margin-bottom:13px}
+aside .meta{color:var(--accent)}
+#sideText{padding:20px 18px;border:1px solid var(--rule);min-height:180px;margin-bottom:24px}
+#sideText small{color:var(--accent)}
+h2{font-size:26px;font-weight:normal;line-height:1.14;margin:12px 0}
+#other{white-space:pre-line;margin:0;font-size:19px;line-height:1.47}
+#choose{width:100%;margin-bottom:12px;letter-spacing:.02em}option{color:var(--ink);background:#f1e7cf}
+#towns{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}#towns button{padding:8px 2px;letter-spacing:0;font-weight:500;font-size:13px}
+#towns button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+footer{margin-top:22px;border-top:1px solid var(--rule);padding-top:15px;color:#c3bca9;flex-wrap:wrap}
+footer button{border:none;padding:6px}#hint{font:14px/1.4 system-ui,sans-serif;margin:8px 0 0;color:#d4ceba}
+@media(max-width:780px){
+main{padding-top:11px;width:94%}#desk{grid-template-columns:1fr;gap:0}
+.switch{margin:12px 0;gap:6px}.switch button{gap:7px;min-height:61px;padding:8px 5px}
+svg{width:29px;height:29px}header{padding-bottom:10px}.sheet{padding:24px 23px}
+article{min-height:324px}.sheet h1{margin-top:15px}#nav{margin:14px 0 10px}
+header #brand{font-size:10px;letter-spacing:.08em}#sideText{margin-bottom:15px;min-height:0}
+.meta,small,button{font-size:11px}.sheet .edge{gap:8px}.sheet button{padding:8px}.row{gap:8px}
+}
+</style></head>
+<body><main>
+<header><div class="meta" id="brand">Terra Settlements　 /　 0.34</div><button id="lang">RU</button></header>
+<nav class="switch">
+<button id="story0"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2v5m-4-1a4 4 0 1 1 8 0M8 32q6-4 6-14a10 10 0 0 1 20 0q0 10 6 14H8ZM13 27h22M20 33q4 8 8 0M20 13q-3 3-3 8M2 39q6-4 11 0t11 0 11 0 11 0M2 44q6-4 11 0t11 0 11 0 11 0"/></svg><span id="s0"></span></button>
+<button id="story1"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M31 4a18 18 0 1 0 12 23A17 17 0 0 1 31 4ZM5 43H43M11 39h26M28 22v13M22 30h12M16 21l3-5-3-5-3 5ZM39 6v10M34 11h10"/></svg><span id="s1"></span></button>
+</nav>
+<div id="desk">
+<div><article class="sheet" aria-live="polite">
+<div class="row"><small id="where"></small><span class="seal">❧</span><small id="index"></small></div>
+<h1 id="head"></h1><p class="text" id="text"></p>
+<div class="edge row"><small id="case"></small><button id="pin"></button></div>
+</article>
+<div id="bar"></div>
+<div class="row" id="nav"><button id="prev"></button><button id="next"></button></div>
+<select id="choose" aria-label="Folio / Лист"></select></div>
+<aside><div class="row"><div id="compare" class="meta"></div><button id="remove"></button></div>
+<div id="sideText" aria-live="polite"><small id="source"></small><h2 id="sub"></h2><p id="other"></p></div>
+<small class="meta" id="exhibits"></small>
+<div id="towns"></div><p id="hint"></p></aside>
+</div>
+<footer><small id="foot"></small><button id="reset"></button></footer>
+</main><script>
+const data=FOLIO_JSON,$=k=>document.getElementById(k),put=(k,v)=>$(k).textContent=v;
+const key='tide34-v1',num=x=>String(x+1).padStart(2,'0');
+let lang=0,arc=0,pos=[0,0],side=[null,null];
+const valid=(n,len)=>Number.isInteger(n)&&n>=0&&n<len;
+try{
+ const s=JSON.parse(localStorage.getItem(key));
+ if(s){
+   if(s.lang===1)lang=1;if(s.arc===1)arc=1;
+   for(let i=0;i<2;i++){
+    const len=data[0][i].leaves.length;
+    if(valid(s.pos?.[i],len))pos[i]=s.pos[i];
+    if(valid(s.side?.[i],len+9))side[i]=s.side[i]
+   }
+ }
+}catch{}
+const tr=(a,b)=>lang?b:a;
+const sections=[['Gate','Ворота'],['Shop','Лавка'],['Archive','Архив'],['Witness I','Свидетель I'],['Witness II','Свидетель II'],['Original','Подлинник'],['Cache','Тайник'],['Ledger','Книга учёта'],['Last leaves','Последние листы']];
+function draw(){
+ const t=data[lang][arc],pages=t.leaves,n=pages.length,i=pos[arc],q=side[arc],atEnd=i===n-1;
+ const [part,leaf]=pages[i],[heading,body]=leaf.split('\n\n');
+ document.documentElement.lang=lang?'ru':'en';document.title=t.title+' · Terra Settlements';
+ document.body.classList.toggle('baker',arc===1);
+ for(let a=0;a<2;a++){put('s'+a,data[lang][a].title);$('story'+a).setAttribute('aria-pressed',String(arc===a))}
+ put('lang',tr('RU','EN'));put('case',t.title);put('where',sections[part][lang]);put('index',num(i)+' / '+n);
+ put('head',heading);put('text',body);
+ put('pin',q===i?tr('Unpin','Открепить'):tr('Pin this page','Закрепить лист'));
+ put('prev',tr('← Back','← Назад'));$('prev').disabled=!i;
+ put('next',atEnd?tr('Back to the first leaf','К первому листу'):tr('Turn the page →','Перевернуть →'));
+ $('bar').replaceChildren();$('choose').replaceChildren();
+ pages.forEach(([p,s],j)=>{
+   const tick=document.createElement('i');if(j<=i)tick.className='passed';$('bar').append(tick);
+   $('choose').add(new Option(num(j)+'   '+(j<=i?s.split('\n')[0]:sections[p][lang]),j))
+ });$('choose').value=i;
+ put('compare',tr('Reading desk','Сопоставить'));$('remove').hidden=q===null;put('remove',tr('Clear','Убрать'));
+ if(q===null){
+   put('source',tr('Field note','Помета'));put('sub',tr('Keep both versions.','Сохрани обе версии.'));
+   put('other',tr('Pin a page here to compare it with a later account. Choose a place below to see what turned up there.','Закрепи здесь лист, чтобы сверить его с другими показаниями. Внизу можно выбрать место и изучить местную улику.'))
+ }else{
+   const [label,copy]=q<n?[sections[pages[q][0]][lang]+' · '+num(q),pages[q][1]]:t.notes[q-n];
+   const [h,b]=copy.split('\n\n');put('source',label);put('sub',h);put('other',b)
+ }
+ put('exhibits',tr('Local evidence','Местные улики'));$('towns').replaceChildren();
+ t.notes.forEach(([area],j)=>{
+   const b=document.createElement('button');b.textContent=area;b.setAttribute('aria-pressed',String(q===n+j));
+   b.onclick=()=>{side[arc]=n+j;draw();$('sideText').scrollIntoView({block:'nearest'})};$('towns').append(b)
+ });
+ put('hint',tr('Some exhibits give away later discoveries.','Отдельные улики раскрывают поздние находки.'));
+ put('foot',tr('Two inquests · City archives','Два расследования · Городские архивы'));
+ put('reset',tr('Reset bookmarks','Сбросить закладки'));
+ try{localStorage.setItem(key,JSON.stringify({lang,arc,pos,side}))}catch{}
+}
+function openLeaf(i){pos[arc]=i;draw();if(innerWidth<781)$('where').scrollIntoView({block:'nearest'})}
+for(let a=0;a<2;a++)$('story'+a).onclick=()=>{arc=a;draw()};
+$('lang').onclick=()=>{lang=1-lang;draw()};
+$('pin').onclick=()=>{side[arc]=side[arc]===pos[arc]?null:pos[arc];draw()};
+$('remove').onclick=()=>{side[arc]=null;draw()};
+$('next').onclick=()=>openLeaf((pos[arc]+1)%data[lang][arc].leaves.length);
+$('prev').onclick=()=>openLeaf(Math.max(0,pos[arc]-1));
+$('choose').onchange=e=>openLeaf(+e.target.value);
+$('reset').onclick=()=>{if(confirm(tr('Reset both bookmarks?','Сбросить обе закладки?'))){pos=[0,0];side=[null,null];draw()}};
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT'||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='ArrowRight')$('next').click();if(e.key==='ArrowLeft')$('prev').click()});
+draw();
+</script></body></html>

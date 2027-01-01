@@ -18,7 +18,7 @@ public final class SettlementStructure extends Structure {
         var plan=SettlementPlan.create(context,tier);
         if(plan.isEmpty())return Optional.empty();
         var built=plan.get();
-        return Optional.of(new GenerationStub(new BlockPos(built.x(),built.y()+1,built.z()), b->built.pieces().forEach(b::addPiece)));
+        return Optional.of(new GenerationStub(new BlockPos(built.x(),built.y()+1,built.z()), b->{built.pieces().forEach(b::addPiece); Reliquary.plan(built,tier,context.seed(),context.chunkPos(),context.heightAccessor().getMinY()).ifPresent(b::addPiece);}));
     }
     @Override public StructureType<?> type(){return TerraSettlements.STRUCTURE;}
 }

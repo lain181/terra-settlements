@@ -56,29 +56,30 @@ final class TerrainFit {
     }
     /**
      * A buildable connected plain, not an axis-perfect 257-square flat tile.
-     * Each quadrant must have land; one cliff, river or grove outside a district
+     * Ignore inaccessible corners outside the city; one cliff, river or grove
      * needn't erase the whole city. No filled/flattened tiles are generated.
      */
     static boolean connectedPlain(PlainSurvey s,int cx,int cz){
         final int edge=17,mid=8,n=edge*edge;int[] ys=new int[n],queue=new int[n];
         boolean[] traversable=new boolean[n],seen=new boolean[n];
-        int centre=s.ground(cx,cz),wet=0,grassy=0;
+        int centre=s.ground(cx,cz);boolean[] grass=new boolean[n];
         if(!s.openPlain(cx,centre,cz)||s.top(cx,cz)>centre)return false;
         for(int j=0;j<edge;j++)for(int i=0;i<edge;i++){
             int wx=cx+(i-mid)*16,wz=cz+(j-mid)*16,k=j*edge+i;
             int y=s.ground(wx,wz);ys[k]=y;
-            if(s.top(wx,wz)>y)wet++;
-            else traversable[k]=Math.abs(y-centre)<=16;
+            traversable[k]=s.top(wx,wz)<=y&&Math.abs(y-centre)<=16;
             // Five rows/columns spanning ±96, 48-block spacing; hills beyond
             // this contiguous agricultural catchment don't change its identity.
-            if(i%3==2&&j%3==2&&s.openPlain(wx,y,wz))grassy++;
+            if(i%3==2&&j%3==2&&traversable[k])grass[k]=s.openPlain(wx,y,wz);
         }
-        if(wet*100>8*n || grassy<13)return false;
+        if(!traversable[mid*edge+mid])return false;
         int first=mid*edge+mid,head=0,tail=1;seen[first]=true;queue[0]=first;
-        int[] quadrants=new int[4];
+        int grassHits=0,tagHits=0;long sumX=0,sumZ=0,sumXX=0,sumZZ=0,sumXZ=0;
         while(head<tail){
             int k=queue[head++],iz=k/edge,ix=k%edge,wx=cx+(ix-mid)*16,wz=cz+(iz-mid)*16;
-            if(ix!=mid&&iz!=mid)quadrants[(ix>mid?1:0)+(iz>mid?2:0)]++;
+            int px=ix-mid,pz=iz-mid;
+            sumX+=px;sumZ+=pz;sumXX+=px*px;sumZZ+=pz*pz;sumXZ+=px*pz;
+            if(ix%3==2&&iz%3==2){tagHits++;if(grass[k])grassHits++;}
             for(int d=0;d<4;d++){
                 int di=(d==0?1:d==1?-1:0),dj=(d==2?1:d==3?-1:0);
                 int i=ix+di,j=iz+dj; if(i<0||j<0||i>=edge||j>=edge)continue;
@@ -88,9 +89,13 @@ final class TerrainFit {
                 seen[q]=true;queue[tail++]=q;
             }
         }
-        if(tail*100<70*n)return false;
-        for(int q:quadrants)if(q<32)return false;
-        int arms=0;for(int d:new int[]{6,-6,6*edge,-6*edge})if(seen[first+d])arms++;
-        return arms>=3;
+        if(tail<128||grassHits<8||grassHits*2<tagHits)return false;
+        // An elongated valley may hold a city. A one-road ledge cannot. The
+        // smaller principal spread checks real available depth irrespective of
+        // orientation; unlike four equal quadrants it admits bends and headlands.
+        double xx=(double)sumXX/tail-Math.pow((double)sumX/tail,2);
+        double zz=(double)sumZZ/tail-Math.pow((double)sumZ/tail,2);
+        double xz=(double)sumXZ/tail-((double)sumX/tail)*((double)sumZ/tail);
+        return (xx+zz-Math.hypot(xx-zz,2*xz))*.5>=4.0;
     }
 }

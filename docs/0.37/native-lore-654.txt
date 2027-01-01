@@ -1,0 +1,11 @@
+EAST [179, -14] sole-candidate natural=1 hatch=BlockPos{x=2874, y=63, z=-220} bilingual-matrix=BlockPos{x=2873, y=44, z=-215} shaft=16
+HOME 654 BlockPos{x=271, y=63, z=-499}
+PUBLIC BlockPos{x=296, y=64, z=-509} MARKET [evidence_mint_scales, evidence_open_court] repeat=unchanged
+PUBLIC BlockPos{x=247, y=64, z=-511} WORKSHOP [life_mill] repeat=unchanged
+MINE-LOCKER BlockPos{x=2305, y=108, z=-500} shaft
+WITNESS 654 agatha hatch=BlockPos{x=2304, y=109, z=-500} book=BlockPos{x=2290, y=85, z=-498} start=[144, -32] 403 access=natural
+WITNESS 654 life_seven_stitch hatch=BlockPos{x=148, y=65, z=304} book=BlockPos{x=164, y=42, z=307} start=[9, 18] 403 access=natural
+WITNESS 654 evidence_hem_gauge hatch=BlockPos{x=662, y=125, z=1056} book=BlockPos{x=649, y=-50, z=1054} start=[41, 66] 403 access=natural
+WITNESS 654 evidence_choir_knots hatch=BlockPos{x=1249, y=68, z=-203} book=BlockPos{x=1236, y=45, z=-199} start=[77, -13] 403 access=natural
+ORIGINAL BlockPos{x=5104, y=-48, z=3794} epilogue natural=1,hidden=1
+SUCCESS seed=654 trials=8 two separate starts per outcome, four separate starts in total

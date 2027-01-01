@@ -1,0 +1,30 @@
+case	houses_28	houses_29	roads_28	roads_29	origin	trade	charter	region	edition	tiles
+native_12345_1	149	231	6508	8353	wayside	grain	see	guild	29	74
+valley_5_0	98	109	5141	5455	pass	wool	commons	guild	16	71
+pass_5_1	104	107	4749	4854	pass	wool	commons	guild	16	69
+slope_5_0	101	106	5016	5158	pass	wool	commons	guild	16	82
+fork_5_0	123	141	5078	5532	pass	wool	commons	guild	16	82
+bay_5_0	169	250	7495	9127	lakeshore	freight	customs	guild	11	76
+flat_3_0	189	257	13664	14765	grange	wool	commons	guild	27	88
+flat_5_0	190	288	8062	9759	grange	wool	crown	guild	27	82
+river_5_0	168	210	7164	8058	lakeshore	freight	customs	guild	11	49
+isle_5_0	64	63	3406	3403	lakeshore	freight	customs	guild	11	106
+snow_5_0	131	227	7164	9101	grange	wool	crown	crest	24	76
+ordinary_5_1_2	17	17	1791	1791						0
+ordinary_5_0_1	4	4	612	612						0
+flat_5_0_3_JUNGLE	69	183	5864	8158	grange	wool	crown	lagoon	27	120
+flat_5_0_3_COAST	131	239	7114	9274	grange	wool	crown	quay	26	82
+flat_5_0_3_DESERT	73	170	5682	8170	grange	wool	crown	sun	24	120
+flat_5_0_3_TAIGA	131	225	7188	8579	clearing	timber	crown	pine	20	82
+port_5_0_3_COAST_1		192		7756	haven	freight	customs	quay	1	63
+ford_7_0_3_VALLEY_1		203		7427	ferry	freight	customs	quay	4	70
+flat_44_0		281		9016	wayside	mercers	march	guild	30	48
+flat_22_1		245		8166	priory	wool	see	guild	33	93
+flat_654_1		282		9851	wayside	grain	commons	guild	30	92
+flat_88599380_0		290		9511	priory	grain	see	guild	35	88
+pass_90693293_1		106		4640	pass	metal	march	guild	19	69
+valley_708788_0		108		4934	hillfort	metal	march	guild	12	70
+ford_7_0_3_VALLEY_0		158		6463	ferry	freight	customs	guild	6	103
+ford_5_0_3_VALLEY_0		160		7018	ferry	freight	customs	guild	7	73
+bend_5_0		200		7207	ferry	freight	customs	guild	7	149
+bend_654_0		201		7736	ferry	fish	customs	guild	5	55

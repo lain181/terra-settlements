@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"terra_qa","version":"1.0.0","name":"Probe","entrypoints":{"main":["dev.terrasettlements.Probe"]},"mixins":["probe.mixins.json"]}

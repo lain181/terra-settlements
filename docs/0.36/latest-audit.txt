@@ -1,0 +1,22 @@
+geometry: 1534 blueprints; 34 declared roles; 0 foundation/voxel columns outside bounds
+bay_2_0: homes=176 span=237x244 hull/box=0.716 inner/outer-residential=0.379/0.172 roads=6589/6589 doors=176 dry-public=10 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+flat_13_0: homes=219 span=247x243 hull/box=0.797 inner/outer-residential=0.418/0.237 roads=7826/7826 doors=219 dry-public=13 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+flat_3_0: homes=175 span=227x239 hull/box=0.815 inner/outer-residential=0.000/0.029 roads=12350/12350 doors=175 dry-public=9 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+flat_5_0: homes=219 span=248x245 hull/box=0.811 inner/outer-residential=0.351/0.206 roads=9138/9138 doors=219 dry-public=14 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+flat_6_0: homes=35 span=116x116 hull/box=0.745 inner/outer-residential=0.091/0.153 roads=3019/3019 doors=35 dry-public=10 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+flat_7_0: homes=244 span=243x242 hull/box=0.829 inner/outer-residential=0.386/0.190 roads=9592/9592 doors=244 dry-public=11 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+flat_8_0: homes=225 span=244x238 hull/box=0.825 inner/outer-residential=0.379/0.201 roads=8914/8914 doors=225 dry-public=13 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+fork_5_0: homes=114 span=247x174 hull/box=0.701 inner/outer-residential=0.338/0.152 roads=4859/4859 doors=114 dry-public=12 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+isle_7_0: homes=47 span=131x128 hull/box=0.671 inner/outer-residential=0.175/0.200 roads=2856/2856 doors=47 dry-public=11 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+level_4_0: homes=194 span=244x234 hull/box=0.798 inner/outer-residential=0.000/0.034 roads=12390/12390 doors=194 dry-public=9 procedural-houses=0 piers=0, max_fill/cut=0/0 issues={}
+native_12345_1: homes=160 span=244x231 hull/box=0.671 inner/outer-residential=0.281/0.193 roads=6484/6484 doors=160 dry-public=9 procedural-houses=0 piers=0, max_fill/cut=4/1 issues={}
+ordinary_4_1_0: homes=3 span=12x21 hull/box=0.456 inner/outer-residential=0.089/0.000 roads=288/288 doors=3 dry-public=1 procedural-houses=0 piers=0, max_fill/cut=0/1 issues={}
+ordinary_654_1_2: homes=19 span=89x112 hull/box=0.649 inner/outer-residential=0.125/0.106 roads=1795/1795 doors=19 dry-public=5 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_1: homes=5 span=46x52 hull/box=0.390 inner/outer-residential=0.124/0.006 roads=659/659 doors=5 dry-public=1 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+pass_6_1: homes=77 span=125x249 hull/box=0.703 inner/outer-residential=0.141/0.068 roads=3331/3331 doors=77 dry-public=14 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+port_5_0_3_COAST_1: homes=161 span=246x164 hull/box=0.834 inner/outer-residential=0.354/0.250 roads=7062/7062 doors=161 dry-public=8 procedural-houses=0 piers=2, max_fill/cut=1/1 issues={}
+port_654_0_1_COAST_1: homes=10 span=73x70 hull/box=0.598 inner/outer-residential=0.207/0.034 roads=818/818 doors=10 dry-public=0 procedural-houses=0 piers=1, max_fill/cut=1/1 issues={}
+river_2_0: homes=151 span=187x214 hull/box=0.798 inner/outer-residential=0.376/0.227 roads=6125/6125 doors=151 dry-public=13 procedural-houses=0 piers=1, max_fill/cut=1/1 issues={}
+slope_8_0: homes=120 span=234x186 hull/box=0.532 inner/outer-residential=0.385/0.181 roads=4677/4677 doors=120 dry-public=7 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+snow_5_0: homes=223 span=246x244 hull/box=0.817 inner/outer-residential=0.306/0.225 roads=8894/8894 doors=223 dry-public=12 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+valley_5_0: homes=81 span=249x100 hull/box=0.747 inner/outer-residential=0.346/0.140 roads=4036/4036 doors=81 dry-public=10 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}

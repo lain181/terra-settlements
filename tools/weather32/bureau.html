@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Бюро ясной погоды — Полуденный эфир</title>
+<style>
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{--ink:#172e29;--a:#b44831;--mint:#b6e0c3;--line:#456056;--white:#f5efd9}
+body{margin:0;color:var(--white);background:radial-gradient(ellipse at 18% 0%,#28453e,#112620 70%);min-height:100vh;font:16px/1.45 Arial,sans-serif}
+main{width:min(1140px,93%);margin:auto;padding:26px 0}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:18px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;font:600 clamp(17px,2.4vw,25px)/1.1 Georgia,serif}
+svg{width:48px;color:#edb65f;flex:none}
+small,button,select,.mono{font:13px/1.45 'Courier New',monospace;letter-spacing:.03em}
+small{display:block;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+button,select{cursor:pointer;border:1px solid #6f8e80;background:#223d36;color:var(--white);padding:10px 14px;border-radius:4px;min-height:43px}
+button:hover,select:hover{border-color:var(--white);filter:brightness(1.13)}:focus-visible{outline:3px solid #e09549;outline-offset:3px}
+.strip{margin:21px 0;display:grid;grid-template-columns:repeat(9,1fr);gap:7px}
+.strip button{display:flex;flex-direction:column;align-items:center;padding:9px 2px;color:#bdd2c5;background:#162d27;min-width:0;border-color:var(--line)}
+.strip button[aria-current=true]{border-color:#e5b472;background:#344a3c;color:#ffe4ad}
+.strip strong{font-size:21px;line-height:1.2}.strip span{font-size:12px;margin-top:3px}
+section{display:grid;grid-template-columns:46% 1fr;gap:22px;align-items:start}
+section>*{min-width:0}
+article{position:relative;background:repeating-linear-gradient(0deg,#393f2510 0 1px,transparent 1px 28px),linear-gradient(125deg,#faf1da,#e7dcc1);color:var(--ink);box-shadow:0 10px 20px #0003,0 4px #9a917c;padding:28px 32px;border-radius:2px}
+.folio{color:#78553e}.stamp{transform:rotate(-5deg);padding:4px 9px;border:2px solid currentColor;font:bold 12px monospace;letter-spacing:1px;color:#a33c2c}
+h1{font:normal clamp(30px,3.8vw,47px)/1.02 Georgia,serif;letter-spacing:-.04em;margin:28px 0 12px}
+p{margin:8px 0 18px;font:17px/1.42 Georgia,serif}
+.note{border-top:1px solid #92795282;padding-top:17px;margin-top:21px}
+blockquote{font:normal 23px/1.34 Georgia,serif;margin:8px 0 18px}
+.pencil{color:#255c63}.pencil p{font-style:italic;font-size:19px}
+article select{width:100%;margin:7px 0;color:var(--ink);border-color:#80705a;background:#ede2c9;font-weight:bold}
+details{border-top:1px solid #a48d69;margin:18px 0 12px;padding-top:11px}
+summary{font:bold 13px/1.5 monospace;cursor:pointer}details small{margin-top:16px}
+aside{padding:18px;border:1px solid #566e60;border-radius:16px;background:linear-gradient(150deg,#32473e,#1d342e);box-shadow:0 14px 22px #0002,inset 0 2px #ffffff13}
+.screen{background:linear-gradient(#051714a8,#071d18ee),url(data:image/jpeg;base64,PHOTO_JPG) center/cover;box-shadow:inset 0 1px 32px #000;border:7px solid #0b1815;border-radius:28px;position:relative;overflow:hidden;padding:22px 24px;color:#d4f7dc}
+.screen:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 3px,#01150d35 3px 4px);pointer-events:none}
+.dot:before{content:'';display:inline-block;width:8px;height:8px;background:#ff794c;border-radius:50%;box-shadow:0 0 12px #fa5;margin-right:8px}
+.screen .row{padding-bottom:14px;border-bottom:1px solid #b8e4ba47}
+.screen p{font:17px/1.38 'Courier New',monospace;margin:5px 0 14px;text-shadow:0 0 7px #afffcd3b}
+.screen small{color:#9fc6b4}.screen .director{color:#ffd091}
+#transcript{padding-top:16px}#transcript p:last-child{margin-bottom:3px}
+.panel{padding:18px 6px 3px}
+#frames{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#frames b{display:block;font:600 25px/1.3 monospace;letter-spacing:.22em;color:#e8f4dc}
+#frames small{color:#aac9b7}
+#question{font:15px/1.4 Arial,sans-serif;margin:12px 0;color:#e2edde}
+#keys{display:flex;flex-wrap:wrap;gap:8px}
+#keys button{background:#e2d9be;color:#16251e;box-shadow:0 3px #8e8266;border:0;font-size:17px;font-weight:bold;flex:1}
+#keys button.mark{background:#a7e4ba}#keys button.bad{background:#f2a089}
+#next,#phone{background:#f4bd6d;color:#1b2b23;font-weight:bold;width:100%;border:0;margin-top:12px}
+#phone{margin:0 0 18px}#keys.end button{flex:auto;font-size:14px}
+footer{margin-top:25px;border-top:1px solid var(--line);padding-top:14px;color:#a9c5b7;flex-wrap:wrap}
+footer button{font-size:12px;background:none;border:0;padding:4px}
+@media(max-width:820px){
+main{width:94%;padding:15px 0}section{grid-template-columns:1fr;gap:19px}.strip{gap:4px;margin:12px 0}
+.strip span{display:none}.strip strong{font-size:16px}article{padding:20px}aside{padding:10px}
+h1{margin-top:18px}blockquote{font-size:20px}.stamp{font-size:10px}svg{width:36px}.brand{gap:8px}
+header small{font-size:10px;text-align:right}.screen{padding:17px 14px}.screen p{font-size:16px}.screen small,small{font-size:11px}
+header{padding-bottom:12px}footer{gap:3px}.panel{padding:14px 6px}#keys button{padding:9px}
+}
+</style></head>
+<body><main>
+<header><div class="brand"><svg viewBox="0 0 64 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3">
+<path d="M2 32H62M10 39H54M20 46H44M6 22L17 26M15 10L22 19M32 2V14M49 10L42 19M58 22L47 26"/>
+<path d="M18 32A14 14 0 0 1 46 32"/><circle cx="32" cy="29" r="4" fill="currentColor"/></svg>Бюро ясной погоды</div>
+<small id="progress">Полуденный эфир</small></header>
+<nav class="strip" id="strip" aria-label="Девять сводок"></nav>
+<button hidden id="phone">Входящий звонок · 12.00</button>
+<section>
+<article>
+<div class="row"><small class="folio" id="folio"></small><span class="stamp">ВНУТРЕННЕЕ</span></div>
+<h1 id="title"></h1><p id="lead"></p>
+<div class="note"><small>Директор · Аркадий Ильич</small><blockquote id="memo"></blockquote></div>
+<div class="pencil"><small>Зоя · на полях</small><p id="reply"></p></div>
+<details id="folder"><summary>Улики и показания</summary><div id="evidence"></div></details>
+<label><small id="place"></small><select id="cases"></select></label>
+</article>
+<aside id="receiver">
+<div class="screen" aria-live="polite">
+<div class="row"><small id="channel" class="dot"></small><small id="clock"></small></div>
+<div id="transcript"></div>
+</div>
+<div class="panel">
+<div id="frames"><div><small>Прямой эфир</small><b id="a"></b></div><div><small>Повтор</small><b id="b"></b></div></div>
+<p role="status" id="question"></p><div id="keys"></div>
+<button id="next" hidden></button>
+</div></aside>
+</section>
+<footer><small>Terra Settlements　/　0.32　·　Текстовый эфир</small><button id="reset">Сбросить записи</button></footer>
+</main><script>
+const {cases,tapes,call,endings}=BUREAU_JSON;
+const $=id=>document.getElementById(id),put=(id,val)=>$(id).textContent=val;
+const storage='weather32.v1',number=i=>String(i+1).padStart(2,'0');
+const answer=t=>[...t.a].find((letter,i)=>letter!==t.b[i]);
+const initial=[18,19,20,30,40,68,60,25,71];
+let picked=[...initial],positions=Array(9).fill(''),area=0,mode='tape',ending=null;
+try{
+ const s=JSON.parse(localStorage.getItem(storage));
+ if(s&&s.picked.length===9&&s.positions.length===9){
+   for(let j=0;j<9;j++){
+     if(Number.isInteger(s.picked[j])&&cases[s.picked[j]]?.origin===j)picked[j]=s.picked[j];
+     if(s.positions[j]===answer(tapes[j]))positions[j]=s.positions[j];
+   }
+   if(Number.isInteger(s.area)&&tapes[s.area])area=s.area;
+ }
+}catch{}
+const count=()=>positions.filter(Boolean).length;
+function save(){try{localStorage.setItem(storage,JSON.stringify({picked,positions,area}))}catch{}}
+function button(parent,label,fn){
+ const b=document.createElement('button');b.textContent=label;b.onclick=fn;$(parent).append(b);return b
+}
+function line(parent,tag,body,director=false){
+ const h=document.createElement('small'),p=document.createElement('p');
+ h.textContent=tag;if(director)h.className='director';
+ p.textContent=body;$(parent).append(h,p)
+}
+function tune(i){
+ area=i;mode='tape';save();render();if(innerWidth<=820)$('strip').scrollIntoView()
+}
+function ring(){
+ if(count()!==9)return;
+ mode='call';render();$('receiver').scrollIntoView({block:'nearest'})
+}
+function render(){
+ const t=tapes[area],c=cases[picked[area]],done=count()===9,reading=mode==='tape';
+ put('progress','Полуденный эфир · '+count()+' / 9');
+ $('strip').replaceChildren();$('keys').replaceChildren();$('cases').replaceChildren();
+ $('transcript').replaceChildren();$('evidence').replaceChildren();
+ $('phone').hidden=!done||!reading;
+ tapes.forEach((v,i)=>{
+   const b=button('strip','',()=>tune(i)),n=document.createElement('strong'),tag=document.createElement('span');
+   n.textContent=positions[i]||number(i);tag.textContent=v.area;
+   b.setAttribute('aria-label',number(i)+' '+v.area+' '+positions[i]);
+   b.setAttribute('aria-current',String(i===area&&reading));b.append(n,tag)
+ });
+ put('folio','Дело '+number(picked[area])+' · '+t.area);
+ put('title',c.title);put('lead',c.intro);put('memo',c.boss);put('reply',c.zoya);
+ $('folder').open=false;
+ line('evidence','Лавка',c.records[0]);line('evidence','Архив · '+c.item,c.records[1]);
+ c.voices.forEach((v,j)=>line('evidence',['Свидетель','Подмена','Нижняя станция'][j],v));
+ line('evidence','Тайник',c.secret);
+ put('place',c.town+' · Дела района');
+ cases.forEach((v,i)=>{if(v.origin===area)$('cases').add(new Option(v.series+' / '+v.title,i))});
+ $('cases').value=picked[area];$('next').hidden=true;$('frames').hidden=!reading;
+ $('keys').className=reading?'':'end';put('clock',reading?'11.59':mode==='call'?'12.00':'12.01');
+ if(reading){
+   put('channel',t.area+' · '+number(area)+'/09');
+   t.script.forEach((v,i)=>line('transcript',['Запись Зои','Аркадий Ильич','На обороте'][i],v,i===1));
+   put('a',t.a);put('b',t.b);
+   put('question','Какая буква исчезла при повторе?');
+   for(const letter of new Set(t.a)){
+     const b=button('keys',letter,()=>{
+       if(positions[area])return;
+       if(letter!==answer(t)){b.className='bad';put('question','Эта буква осталась. Сверь оба кадра.');return}
+       positions[area]=letter;save();render()
+     });
+     if(positions[area]){b.disabled=true;if(positions[area]===letter)b.className='mark'}
+   }
+   if(positions[area]){
+     put('question',done?'На ленте осталось «'+positions.join('')+'».':'Буква «'+positions[area]+'» записана. Осталось '+(9-count())+'.');
+     $('next').hidden=false;put('next',done?'Звонит телефон →':'Следующая сводка →');
+     $('next').onclick=done?ring:()=>{
+       let i=(area+1)%9;while(positions[i])i=(i+1)%9;tune(i)
+     }
+   }
+ }else if(mode==='call'){
+   put('channel','Входящий звонок');line('transcript','Номер твоего дома',call);
+   put('question','На ленте «'+positions.join('')+'». Что сделаешь?');
+   endings.forEach(([label],i)=>button('keys',label,()=>{mode='end';ending=i;render()}))
+ }else{
+   const [label,first,last]=endings[ending];
+   put('channel','Эфир окончен');line('transcript',label,first);line('transcript','После сигнала',last);
+   put('question','Конец записи.');button('keys','Перемотать',ring);button('keys','К сводкам',()=>tune(area))
+ }
+}
+$('cases').onchange=e=>{picked[area]=Number(e.target.value);save();render()};
+$('phone').onclick=ring;
+$('reset').onclick=()=>{if(confirm('Стереть девять букв и начать сначала?')){
+ picked=[...initial];positions.fill('');tune(0)
+}};
+render();
+</script></body></html>

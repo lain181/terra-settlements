@@ -1,0 +1,20 @@
+[09:21:50] [Server thread/INFO]: [STDOUT]: PROBE seed 654 net.minecraft.world.level.levelgen.NoiseBasedChunkGenerator@6b88afeb
+[09:21:50] [Server thread/INFO]: [STDOUT]: PROBE msg City · Twin Hearths
+[09:21:50] [Server thread/INFO]: [STDOUT]: PROBE 0 #3 Site[pos=BlockPos{x=682, y=71, z=-514}, group=0, tier=3]
+[09:21:51] [Server thread/INFO]: [STDOUT]: PROBE hatch=Block{minecraft:waxed_oxidized_copper_trapdoor}[facing=east,half=top,open=false,powered=false,waterlogged=false]
+[09:21:51] [Server thread/INFO]: [STDOUT]: PROBE barrels 6 [baker, boat, brother, ford, jetty, path0, seal1, seal6]
+[09:21:51] [Server thread/INFO]: [STDOUT]: PROBE msg City · Lower Choir
+[09:21:51] [Server thread/INFO]: [STDOUT]: PROBE 1 #1 Site[pos=BlockPos{x=1245, y=68, z=-207}, group=1, tier=3]
+[09:21:51] [Server thread/INFO]: [STDOUT]: PROBE hatch=Block{minecraft:waxed_oxidized_copper_trapdoor}[facing=east,half=top,open=false,powered=false,waterlogged=false]
+[09:21:51] [Server thread/INFO]: [STDOUT]: PROBE barrels 4 [baker, boat, brother, choir, fire, ford, jetty, pardon, path0, path1, scribe, seal1, seal2, seal4, seal6, singer]
+[09:21:51] [Server thread/INFO]: [STDOUT]: PROBE msg Village · The Seam
+[09:21:51] [Server thread/INFO]: [STDOUT]: PROBE 2 #1 Site[pos=BlockPos{x=575, y=92, z=-787}, group=2, tier=1]
+[09:21:51] [Server thread/INFO]: [STDOUT]: PROBE hatch=Block{minecraft:waxed_oxidized_copper_trapdoor}[facing=east,half=top,open=false,powered=false,waterlogged=false]
+[09:21:51] [Server thread/INFO]: [STDOUT]: PROBE barrels 4 [agatha, baker, boat, brother, choir, drop, fire, ford, jetty, mason, pardon, path0, path1, path2, scribe, seal1, seal2, seal3, seal4, seal5, seal6, shaft, singer, trial]
+[09:21:51] [Server thread/INFO]: [STDOUT]: PROBE msg Village · Copper Post
+[09:21:51] [Server thread/INFO]: [STDOUT]: PROBE 3 #3 Site[pos=BlockPos{x=-338, y=77, z=-386}, group=3, tier=1]
+[09:21:52] [Server thread/INFO]: [STDOUT]: PROBE hatch=Block{minecraft:waxed_oxidized_copper_trapdoor}[facing=east,half=top,open=false,powered=false,waterlogged=false]
+[09:21:52] [Server thread/INFO]: [STDOUT]: PROBE barrels 4 [agatha, apoc, artist, baker, boat, brother, choir, door, drop, fire, ford, jetty, last, mason, pardon, path0, path1, path2, path3, post, scribe, seal1, seal2, seal3, seal4, seal5, seal6, seal7, shaft, singer, trial, verdict]
+[09:21:52] [Server thread/INFO]: [STDOUT]: PROBE msg Market town · The Seam
+[09:21:52] [Server thread/INFO]: [STDOUT]: PROBE 4 #4 Site[pos=BlockPos{x=271, y=63, z=-499}, group=2, tier=2]
+[09:21:52] [Server thread/INFO]: [STDOUT]: PROBE SUCCESS

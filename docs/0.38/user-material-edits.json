@@ -1,0 +1,42 @@
+{
+  "v17_fantasy_posting_inn": {
+    "derived": "v17_fantasy_posting_inn_lime38",
+    "oldsha": "a2315e5bfa02bb41286eeca5d6b76bf615089b03aeb5a57e789a731f1a785c5f",
+    "newsha": "3bf6e441498d7472eb255beed31b60a231aaed837b6521bbd0516d22c07dd128",
+    "exactBlockChanges": {
+      "smooth_sandstone": 62
+    },
+    "substitutions": {
+      "smooth_sandstone": "white_terracotta"
+    },
+    "unchanged": "Every coordinate, all states/properties except above block types, footprint, spawn, ID, roles, credits."
+  },
+  "v19_trek_plains_cottage": {
+    "derived": "v19_trek_plains_cottage_lime38",
+    "oldsha": "f82078aeddd7cc65bec53a5e8fe211b9527d1a136e15c26dc1f0b2da0deadd3d",
+    "newsha": "cec8a8a918133cb4cda5295347f9e8a307fd9913f4fa69acb1ef327d3793bf2e",
+    "exactBlockChanges": {
+      "smooth_sandstone": 189,
+      "smooth_sandstone_stairs": 55,
+      "sand": 137
+    },
+    "substitutions": {
+      "smooth_sandstone": "white_terracotta",
+      "smooth_sandstone_stairs": "smooth_quartz_stairs",
+      "sand": "white_terracotta"
+    },
+    "unchanged": "Every coordinate, all states/properties except above block types, footprint, spawn, ID, roles, credits."
+  },
+  "v21_guild_03": {
+    "derived": "v21_guild_03_lime38",
+    "oldsha": "419ff72a93f2cb18aad88c9703d36627bcc6d2716746efd35588d52ab9257815",
+    "newsha": "219eadbcf020aa1d15b03813949e280396f0ffe17ce1688d956691d9d55802c1",
+    "exactBlockChanges": {
+      "calcite": 136
+    },
+    "substitutions": {
+      "calcite": "white_concrete"
+    },
+    "unchanged": "Every coordinate, all states/properties except above block types, footprint, spawn, ID, roles, credits."
+  }
+}

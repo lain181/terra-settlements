@@ -1,0 +1,5 @@
+ROOFS native material faces=6 NBT roundtrip assigned=100 original={brick=27, dark_prismarine=82, jungle=28} finished={JUNGLE=100, brick=9, dark_prismarine=17, jungle=11}
+walkable doorway v28_row_lagoon_24 1240 70 -189
+walkable doorway v28_lagoon_25 1173 65 -129
+walkable doorway v37_close_lagoon_7 1170 68 -230
+SUCCESS seed=654 startChunk=77,-13 houses=138 span=213x174 distinctBlueprints=62 roles=[5, 7, 8, 11, 12, 13, 14, 15, 16, 17, 18, 19, 23, 24, 26, 27, 29, 30, 33, 34, 35, 39, 47] elapsedSeconds=50.60

@@ -50,6 +50,8 @@ final class SettlementPiece extends StructurePiece {
     final boolean contour; // Old saved starts without Contour keep their exact grade writer.
     final boolean crafted;
     final int lifeVersion;
+    final boolean loreShelves; // only new starts gain local parish/dock furnishings
+    int roofFinish; // immutable after planning; missing in 0.35 and older starts
     final String blueprint;
     final int[] cells,grade;
     final byte[] publicWay; // null for old serialized streets and non-street pieces
@@ -119,7 +121,7 @@ final class SettlementPiece extends StructurePiece {
     }
     private SettlementPiece(int role,Palette p,int x,int y,int z,int w,int d,int r,long seed,boolean resident,boolean detail,boolean graded,boolean crafted,int[] cells,int[] grade,byte[] way,String blueprint,BoundingBox bb){
         super(TerraSettlements.PIECE,0,bb);this.publicWay=way;
-        this.role=role;this.p=p;this.x=x;this.y=y;this.z=z;this.w=w;this.d=d;this.r=r;this.seed=seed;this.resident=resident;this.detail=detail;this.graded=graded;this.crafted=crafted;this.cells=cells;this.grade=grade;this.blueprint=blueprint;this.contour=graded&&grade!=null;this.lifeVersion=InteriorLife.newStockVersion(blueprint,role);
+        this.role=role;this.p=p;this.x=x;this.y=y;this.z=z;this.w=w;this.d=d;this.r=r;this.seed=seed;this.resident=resident;this.detail=detail;this.graded=graded;this.crafted=crafted;this.cells=cells;this.grade=grade;this.blueprint=blueprint;this.contour=graded&&grade!=null;this.loreShelves=true;this.lifeVersion=InteriorLife.newStockVersion(blueprint,role);
     }
     SettlementPiece(StructurePieceSerializationContext ctx,CompoundTag n){
         super(TerraSettlements.PIECE,n);
@@ -127,9 +129,13 @@ final class SettlementPiece extends StructurePiece {
         x=n.getIntOr("X",boundingBox.minX());y=n.getIntOr("Y",boundingBox.minY()+13);z=n.getIntOr("Z",boundingBox.minZ());
         w=n.getIntOr("W",7);d=n.getIntOr("D",9);r=n.getIntOr("Rot",0)&3;seed=n.getLongOr("Seed",0);
         resident=n.getIntOr("Resident",0)==1;detail=n.getIntOr("Detail",0)==1;graded=n.getIntOr("GradeVersion",0)==1;crafted=n.getIntOr("CraftVersion",0)==1;cells=n.getIntArray("Cells").orElse(null);grade=n.getIntArray("GradeCells").orElse(null);blueprint=n.getStringOr("BlueprintId","");contour=n.getIntOr("Contour",0)==1;lifeVersion=n.getIntOr("LifeVersion",0);
+        loreShelves=n.getBooleanOr("KenomaShelves37",false);
+        roofFinish=VernacularRoof.saved(n.getIntOr("RoofFinish36",0));
         byte[] way=n.getByteArray("StreetV1").orElse(null);publicWay=way!=null&&cells!=null&&way.length==cells.length/4?way:null;
     }
     @Override protected void addAdditionalSaveData(StructurePieceSerializationContext ctx,CompoundTag n){
+        if(loreShelves&&!blueprint.isEmpty())n.putBoolean("KenomaShelves37",true);
+        if(roofFinish>0)n.putInt("RoofFinish36",roofFinish);
         n.putInt("Role",role);n.putInt("Palette",p.ordinal());n.putInt("X",x);n.putInt("Y",y);n.putInt("Z",z);n.putInt("W",w);n.putInt("D",d);
         n.putInt("Rot",r);n.putLong("Seed",seed);n.putInt("Resident",resident?1:0);if(detail)n.putInt("Detail",1);if(graded)n.putInt("GradeVersion",1);if(contour)n.putInt("Contour",1);if(crafted)n.putInt("CraftVersion",1);if(!blueprint.isEmpty())n.putString("BlueprintId",blueprint);if(lifeVersion!=0)n.putInt("LifeVersion",lifeVersion);if(grade!=null)n.putIntArray("GradeCells",grade);if(cells!=null)n.putIntArray("Cells",cells);if(publicWay!=null)n.putByteArray("StreetV1",publicWay);
     }
@@ -139,7 +145,8 @@ final class SettlementPiece extends StructurePiece {
         if(!blueprint.isEmpty()){
             var model=BlueprintCatalog.byId(blueprint);
             if(model==null)throw new IllegalStateException("Missing saved settlement blueprint "+blueprint);
-            b.blueprintUrban(model);return;
+            b.blueprintUrban(model);
+            if(loreShelves)KenomaShelves.fixture(this,model,level,clip);return;
         }
         switch(role){
             case GardenPlots.ROLE->GardenPlots.place(this,level,clip);
@@ -297,7 +304,7 @@ final class SettlementPiece extends StructurePiece {
                 int pattern=(int)(hash(x,y,z)&7);
                 BlockState s=style==2?(pattern<2?p.foundation:Blocks.STONE_BRICKS.defaultBlockState()):style==1?(pattern<3?p.foundation:Blocks.GRAVEL.defaultBlockState()):pattern<2?p.foundation:pattern<5?Blocks.PACKED_MUD.defaultBlockState():Blocks.COARSE_DIRT.defaultBlockState();
                 if(p==Palette.DESERT||p==Palette.BADLANDS)s=pattern<2?p.floor:p.foundation;
-                at(x,y,z,publicWay==null?RoadSurface.select(s,style,p):StreetWorks.surface(publicWay[i/4]&15,style,p,seed,x,z));
+                at(x,y,z,publicWay==null?RoadSurface.select(s,style,p):TrailPaving.surface(publicWay[i/4]&15,style,p,seed,x,z));
                 for(int j=1;j<=4;j++)at(x,y+j,z,AIR);
             }
         }
@@ -1342,7 +1349,12 @@ final class SettlementPiece extends StructurePiece {
             // berths and shallows open. Older land-based blueprints retain
             // their original masonry grading, and legacy docks use dock().
             boolean wharf=role==DOCK&&bp.id.startsWith("v07_10_port_");
+            // Vanilla calls this writer for each intersecting chunk. Rotation is
+            // a signed axis permutation: the inverse of two opposite clip corners
+            // is an exact inclusive local rectangle. Keep final Y / piece checks.
+            var window=BlueprintWindow.forClip(x,z,r,clip.minX(),clip.minZ(),clip.maxX(),clip.maxZ());
             for(int[] f:bp.floor_mask){
+                if(!window.contains(f[0],f[1]))continue;
                 BlockPos g=global(f[0],0,f[1]);
                 footing(g.getX(),g.getY(),g.getZ(),wharf?13:12,
                         wharf?Blocks.STRIPPED_SPRUCE_LOG.defaultBlockState():p.foundation);
@@ -1351,6 +1363,7 @@ final class SettlementPiece extends StructurePiece {
             }
             for(var e:bp.columns.entrySet()){
                 int u=(int)(e.getKey()>>32),v=(int)(long)e.getKey();int[] bounds=e.getValue();
+                if(!window.contains(u,v))continue;
                 boolean deck=wharf&&bp.floorPresent.contains(e.getKey());
                 int lo=bp.floor(u,v)||deck?1:Math.max(1,bounds[0]);
                 int top=deck?Math.max(2,bounds[1]+1):bounds[1]+1;
@@ -1359,9 +1372,14 @@ final class SettlementPiece extends StructurePiece {
             // Compute on source voxels only. No chunk reads to locate an
             // adjoining store, and no mutations to an authored floor, bed
             // or workstation. Missing LifeVersion is an existing old piece.
+            var roof=roofFinish>0?VernacularRoof.original(bp.id):null;
+            var tone=roof==null?null:VernacularRoof.IDS[roofFinish];
             var stock=InteriorLife.forPiece(lifeVersion,bp,seed,resident,role).orElse(null);
             for(int i=0;i<bp.blocks.length;i+=4){
-                int u=bp.blocks[i],h=bp.blocks[i+1],v=bp.blocks[i+2];BlockState state=bp.state(bp.blocks[i+3],r,p);
+                int u=bp.blocks[i],h=bp.blocks[i+1],v=bp.blocks[i+2];
+                if(!window.contains(u,v))continue;
+                BlockState state=bp.state(bp.blocks[i+3],r,p);
+                if(roof!=null&&roof.faces().get(i/4))state=tone.apply(state);
                 if(state.is(Blocks.STRUCTURE_VOID))continue;
                 BlockPos q=global(u,h,v);if(!contains(q))continue;
                 // A boat ladder may extend below the water line. Do not cut
@@ -1375,9 +1393,9 @@ final class SettlementPiece extends StructurePiece {
                 at(q.getX(),q.getY(),q.getZ(),state);
                 if(lifeVersion==0&&state.is(Blocks.CHEST))
                     RandomizableContainer.setBlockEntityLootTable(level,RandomSource.create(hash(u,h,v)),q,SUPPLIES);
-                if(stock!=null&&stock.position().equals(new InteriorLife.At(u,h,v))&&
+                if(stock!=null&&Chronicle.stocked(stock.position().equals(new InteriorLife.At(u,h,v)),SettlementPiece.this,u,h,v)&&
                     (state.is(Blocks.CHEST)||state.is(Blocks.BARREL))) {
-                    var table=ResourceKey.create(Registries.LOOT_TABLE,TerraSettlements.id("chests/"+stock.trade().table()));
+                    var table=ResourceKey.create(Registries.LOOT_TABLE,TerraSettlements.id("chests/"+Chronicle.loot(stock.trade().table(),SettlementPiece.this,u,h,v)));
                     RandomizableContainer.setBlockEntityLootTable(level,RandomSource.create(hash(u,h,v)),q,table);
                 }
             }

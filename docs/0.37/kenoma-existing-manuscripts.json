@@ -1,0 +1,946 @@
+[
+  {
+    "id": "begin",
+    "dates": {
+      "event": "411",
+      "copy": "411",
+      "revision": null
+    },
+    "tier": 1,
+    "sites": [
+      "HOME"
+    ],
+    "title_ru": "Хлеб у брода",
+    "type": "письмо дочери перевозчика",
+    "location": "семейное письмо у нового читателя либо книгопродавца",
+    "links": [
+      "ford",
+      "boat"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 1,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "path0",
+    "dates": {
+      "event": null,
+      "copy": null,
+      "revision": null
+    },
+    "tier": 2,
+    "sites": [
+      "ROAD"
+    ],
+    "title_ru": "Письмо звонарю",
+    "type": "письмо звонарю",
+    "location": "ящик накладных в Двух очагах",
+    "links": [
+      "path1",
+      "life_passcloth"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 2,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "path1",
+    "dates": {
+      "event": "342",
+      "copy": "342",
+      "revision": null
+    },
+    "tier": 2,
+    "sites": [
+      "WAX"
+    ],
+    "title_ru": "Пайки на троих",
+    "type": "письмо о возвращённых пайках",
+    "location": "шкаф старой часовни",
+    "links": [
+      "shaft",
+      "path2"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 2,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "path2",
+    "dates": {
+      "event": null,
+      "copy": null,
+      "revision": null
+    },
+    "tier": 3,
+    "sites": [
+      "HIDDEN_MINE"
+    ],
+    "title_ru": "Последняя смена",
+    "type": "записка сменщику",
+    "location": "закрытая комната Забоя",
+    "links": [
+      "mason",
+      "drop"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 3,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "path3",
+    "dates": {
+      "event": "398–404",
+      "copy": null,
+      "revision": null
+    },
+    "tier": 3,
+    "sites": [
+      "ARCHIVE"
+    ],
+    "title_ru": "Обратный рейс",
+    "type": "накладная на возврат",
+    "location": "переписка при нижней галерее",
+    "links": [
+      "post",
+      "artist"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 3,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "atlas",
+    "dates": {
+      "event": null,
+      "copy": null,
+      "revision": null
+    },
+    "tier": 2,
+    "sites": [
+      "ROAD"
+    ],
+    "title_ru": "Торговая дорога",
+    "type": "дорожные пометы для дочери",
+    "location": "тракт",
+    "links": [
+      "boat",
+      "runner"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 2,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "east",
+    "dates": {
+      "event": "128",
+      "copy": "128",
+      "revision": "228"
+    },
+    "tier": 3,
+    "sites": [
+      "EASTERN_SEAL"
+    ],
+    "title_ru": "Восточная печать",
+    "type": "судебная крепостная опись",
+    "location": "единственный восточный форт; бочка рядом с матрицей",
+    "links": [
+      "west",
+      "pass"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 3,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "west",
+    "dates": {
+      "event": "128",
+      "copy": "128",
+      "revision": ">284"
+    },
+    "tier": 3,
+    "sites": [
+      "ARCHIVE"
+    ],
+    "title_ru": "Западная скамья",
+    "type": "семейный счёт",
+    "location": "закрытая архивная полка",
+    "links": [
+      "east",
+      "last"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 3,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "ink",
+    "dates": {
+      "event": "403",
+      "copy": null,
+      "revision": null
+    },
+    "tier": 4,
+    "sites": [
+      "DEEP_GALLERY"
+    ],
+    "title_ru": "Семеро без сна",
+    "type": "листы помощника лекаря",
+    "location": "дальняя полка нижней галереи",
+    "links": [
+      "agatha",
+      "trial"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 4,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "seal1",
+    "dates": {
+      "event": null,
+      "copy": null,
+      "revision": null
+    },
+    "tier": 4,
+    "sites": [
+      "BLACK_DOOR"
+    ],
+    "title_ru": "I · Владычество",
+    "type": "выдержки из I Свитка",
+    "location": "ниша у Чёрной двери",
+    "links": [
+      "evidence_choir_knots",
+      "singer"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 4,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "seal2",
+    "dates": {
+      "event": "284",
+      "copy": null,
+      "revision": null
+    },
+    "tier": 3,
+    "sites": [
+      "UNDERCROFT"
+    ],
+    "title_ru": "Пропущенный ответ",
+    "type": "выдержки из II Свитка",
+    "location": "подклет часовни",
+    "links": [
+      "evidence_choir_knots",
+      "choir"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 3,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "seal3",
+    "dates": {
+      "event": "176–401",
+      "copy": null,
+      "revision": null
+    },
+    "tier": 3,
+    "sites": [
+      "HIDDEN_MINE"
+    ],
+    "title_ru": "Зазор под ободком",
+    "type": "выдержки из III Свитка",
+    "location": "закрытый горный забой",
+    "links": [
+      "drop",
+      "life_mold"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 3,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "seal4",
+    "dates": {
+      "event": null,
+      "copy": null,
+      "revision": null
+    },
+    "tier": 4,
+    "sites": [
+      "DEEP_GALLERY"
+    ],
+    "title_ru": "IV · Гнев",
+    "type": "выдержки из IV Свитка",
+    "location": "нижние галереи",
+    "links": [
+      "pardon",
+      "verdict"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 4,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "seal5",
+    "dates": {
+      "event": "342",
+      "copy": null,
+      "revision": null
+    },
+    "tier": 4,
+    "sites": [
+      "DEEP_GALLERY"
+    ],
+    "title_ru": "V · Нужда",
+    "type": "выдержки из V Свитка",
+    "location": "нижние галереи",
+    "links": [
+      "shaft",
+      "mason"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 4,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "seal6",
+    "dates": {
+      "event": "411",
+      "copy": null,
+      "revision": "411"
+    },
+    "tier": 4,
+    "sites": [
+      "BLACK_DOOR"
+    ],
+    "title_ru": "VI · Скрытность",
+    "type": "выдержки из VI Свитка",
+    "location": "ниша у Чёрной двери",
+    "links": [
+      "door",
+      "evidence_west_writ"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 4,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "seal7",
+    "dates": {
+      "event": "398–403",
+      "copy": null,
+      "revision": null
+    },
+    "tier": 5,
+    "sites": [
+      "THRONE_NICHE"
+    ],
+    "title_ru": "VII · Безгласный",
+    "type": "выдержки из VII Свитка",
+    "location": "запечатанная ниша Престола",
+    "links": [
+      "artist",
+      "epilogue"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 5,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "ford",
+    "dates": {
+      "event": "411",
+      "copy": "411",
+      "revision": null
+    },
+    "tier": 1,
+    "sites": [
+      "HOME",
+      "PORT"
+    ],
+    "title_ru": "Четвёртая доска",
+    "type": "приходская ведомость",
+    "location": "семейный архив; портовая полка/склад",
+    "links": [
+      "begin",
+      "brother"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 1,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "brother",
+    "dates": {
+      "event": null,
+      "copy": null,
+      "revision": null
+    },
+    "tier": 1,
+    "sites": [
+      "HOME"
+    ],
+    "title_ru": "С другой стороны печи",
+    "type": "семейное письмо",
+    "location": "семейный архив",
+    "links": [
+      "ford",
+      "begin"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 1,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "jetty",
+    "dates": {
+      "event": "411",
+      "copy": null,
+      "revision": null
+    },
+    "tier": 1,
+    "sites": [
+      "PORT"
+    ],
+    "title_ru": "Половина жетона",
+    "type": "портовая запись",
+    "location": "портовая полка/склад",
+    "links": [
+      "boat",
+      "life_planks"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 1,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "boat",
+    "dates": {
+      "event": "406–409",
+      "copy": null,
+      "revision": null
+    },
+    "tier": 1,
+    "sites": [
+      "PORT"
+    ],
+    "title_ru": "Устричная лавка",
+    "type": "счёт за переправу",
+    "location": "портовая полка/склад",
+    "links": [
+      "life_planks",
+      "evidence_tide_ladder"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 1,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "baker",
+    "dates": {
+      "event": "379–386",
+      "copy": null,
+      "revision": null
+    },
+    "tier": 1,
+    "sites": [
+      "WORKSHOP",
+      "MARKET"
+    ],
+    "title_ru": "Два короля",
+    "type": "письмо пекаря",
+    "location": "ремесленная мастерская; торговый двор",
+    "links": [
+      "life_chin",
+      "evidence_mint_scales"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 1,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "scribe",
+    "dates": {
+      "event": "241",
+      "copy": "241",
+      "revision": null
+    },
+    "tier": 3,
+    "sites": [
+      "ARCHIVE",
+      "UNDERCROFT"
+    ],
+    "links": [
+      "life_hollowlint",
+      "evidence_empty_desks"
+    ],
+    "clues": [
+      "couriered_rubbing"
+    ],
+    "title_ru": "Воск под лестницей",
+    "type": "свидетельство о переписчике",
+    "location": "закрытая архивная полка; подклет часовни",
+    "rank": null,
+    "voice": "manuscript",
+    "level": 3,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "fire",
+    "dates": {
+      "event": "204..319",
+      "copy": ">319",
+      "revision": null
+    },
+    "tier": 3,
+    "sites": [
+      "ARCHIVE"
+    ],
+    "links": [
+      "runner",
+      "evidence_road_writ",
+      "evidence_candle_back",
+      "life_gate_stub",
+      "life_bell_hour"
+    ],
+    "clues": [
+      "order47"
+    ],
+    "title_ru": "Два пожара",
+    "type": "история разнесённых копий",
+    "location": "закрытая архивная полка",
+    "rank": null,
+    "voice": "manuscript",
+    "level": 3,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "choir",
+    "dates": {
+      "event": "403",
+      "copy": "403",
+      "revision": null
+    },
+    "tier": 4,
+    "sites": [
+      "DEEP_GALLERY"
+    ],
+    "title_ru": "Рука хормейстера",
+    "type": "заметка на обороте нот",
+    "location": "нижние галереи",
+    "links": [
+      "evidence_choir_knots",
+      "trial"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 4,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "singer",
+    "dates": {
+      "event": "84",
+      "copy": null,
+      "revision": null
+    },
+    "tier": 2,
+    "sites": [
+      "WAX"
+    ],
+    "title_ru": "Второй ряд",
+    "type": "письмо певчего сыну",
+    "location": "свечной двор",
+    "links": [
+      "choir",
+      "seal2"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 2,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "pardon",
+    "dates": {
+      "event": null,
+      "copy": null,
+      "revision": null
+    },
+    "tier": 1,
+    "sites": [
+      "CEMETERY",
+      "MARKET"
+    ],
+    "title_ru": "Тридцать один",
+    "type": "письмо сестре после помилования",
+    "location": "приходской реестр; торговый двор",
+    "links": [
+      "seal4",
+      "verdict"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 1,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "shaft",
+    "dates": {
+      "event": "342",
+      "copy": "342",
+      "revision": null
+    },
+    "tier": 1,
+    "sites": [
+      "MINE"
+    ],
+    "title_ru": "Корзина рудокопов",
+    "type": "опись пайков",
+    "location": "у входа в шахту",
+    "links": [
+      "path1",
+      "seal5"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 1,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "mason",
+    "dates": {
+      "event": "342",
+      "copy": null,
+      "revision": null
+    },
+    "tier": 3,
+    "sites": [
+      "HIDDEN_MINE"
+    ],
+    "title_ru": "Восьмые сутки",
+    "type": "тетрадь каменщика",
+    "location": "закрытый горный забой",
+    "links": [
+      "shaft",
+      "path2"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 3,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "drop",
+    "dates": {
+      "event": 176,
+      "copy": 263,
+      "revision": 401
+    },
+    "tier": 3,
+    "sites": [
+      "HIDDEN_MINE"
+    ],
+    "links": [
+      "seal3",
+      "artist"
+    ],
+    "clues": [
+      "three_surveyors",
+      "fixed_three_pins",
+      "same_drop"
+    ],
+    "title_ru": "Три рисунка",
+    "type": "письмо землемеру",
+    "location": "закрытый горный забой",
+    "rank": null,
+    "voice": "manuscript",
+    "level": 3,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "agatha",
+    "dates": {
+      "event": "403",
+      "copy": "403",
+      "revision": null
+    },
+    "tier": 4,
+    "sites": [
+      "DEEP_GALLERY"
+    ],
+    "title_ru": "Письмо Агаты",
+    "type": "письмо из палаты",
+    "location": "палата шахтного лазарета",
+    "links": [
+      "life_seven_stitch",
+      "trial"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 4,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "trial",
+    "dates": {
+      "event": "403",
+      "copy": "404?",
+      "revision": null
+    },
+    "tier": 4,
+    "sites": [
+      "BLACK_DOOR"
+    ],
+    "title_ru": "Вторая пауза",
+    "type": "письмо сменщику нижнего хора",
+    "location": "ниша у Чёрной двери",
+    "links": [
+      "agatha",
+      "evidence_hem_gauge"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 4,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "post",
+    "dates": {
+      "event": "398,403,404",
+      "copy": "404",
+      "revision": "404"
+    },
+    "tier": 4,
+    "sites": [
+      "DEEP_GALLERY"
+    ],
+    "title_ru": "У медной трубы",
+    "type": "журнал верхнего поста",
+    "location": "нижние галереи",
+    "links": [
+      "evidence_hem_gauge",
+      "artist"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 4,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "verdict",
+    "dates": {
+      "event": "до Мора",
+      "copy": null,
+      "revision": null
+    },
+    "tier": 5,
+    "sites": [
+      "THRONE_NICHE"
+    ],
+    "title_ru": "Приговор Града",
+    "type": "письмо о приговоре",
+    "location": "запечатанная ниша Престола",
+    "links": [
+      "seal4",
+      "apoc"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 5,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "last",
+    "dates": {
+      "event": "0,34,128",
+      "copy": ">128",
+      "revision": null
+    },
+    "tier": 3,
+    "sites": [
+      "ARCHIVE"
+    ],
+    "title_ru": "Солёный берег",
+    "type": "приписки на старом календаре",
+    "location": "закрытая архивная полка",
+    "links": [
+      "east",
+      "evidence_year_zero"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 3,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "door",
+    "dates": {
+      "event": "356–358",
+      "copy": "358+",
+      "revision": null
+    },
+    "tier": 4,
+    "sites": [
+      "BLACK_DOOR"
+    ],
+    "title_ru": "Дверь Судии",
+    "type": "ответ смотрителя",
+    "location": "ниша у Чёрной двери",
+    "links": [
+      "seal6",
+      "evidence_west_writ"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 4,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "apoc",
+    "dates": {
+      "event": null,
+      "copy": null,
+      "revision": null
+    },
+    "tier": 5,
+    "sites": [
+      "THRONE_NICHE"
+    ],
+    "title_ru": "О Кеноме",
+    "type": "апокриф из двойной стены",
+    "location": "запечатанная ниша Престола",
+    "links": [
+      "verdict",
+      "seal7"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 5,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "artist",
+    "dates": {
+      "event": "398–403",
+      "copy": null,
+      "revision": null
+    },
+    "tier": 5,
+    "sites": [
+      "THRONE_NICHE"
+    ],
+    "title_ru": "Четвёртый набросок",
+    "type": "записка рисовальщика",
+    "location": "запечатанная ниша Престола",
+    "links": [
+      "post",
+      "seal7"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 5,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "epilogue",
+    "dates": {
+      "event": "409",
+      "copy": "409",
+      "revision": null
+    },
+    "tier": 5,
+    "sites": [
+      "THRONE_NICHE"
+    ],
+    "title_ru": "Шов на обороте",
+    "type": "письмо переплётчика",
+    "location": "запечатанная ниша Престола",
+    "links": [
+      "seal7",
+      "artist"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 5,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "runner",
+    "dates": {
+      "event": "319..411",
+      "copy": null,
+      "revision": null
+    },
+    "tier": 2,
+    "sites": [
+      "ROAD"
+    ],
+    "links": [
+      "fire",
+      "evidence_road_writ",
+      "life_gate_stub",
+      "pass"
+    ],
+    "clues": [
+      "order47"
+    ],
+    "title_ru": "Второй выход",
+    "type": "письмо подмастерью",
+    "location": "тракт",
+    "rank": null,
+    "voice": "manuscript",
+    "level": 2,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  },
+  {
+    "id": "pass",
+    "dates": {
+      "event": "228?",
+      "copy": "228?",
+      "revision": null
+    },
+    "tier": 2,
+    "sites": [
+      "ROAD",
+      "WAX"
+    ],
+    "title_ru": "Кусок печати",
+    "type": "тетрадь каменщика",
+    "location": "тракт; свечной двор",
+    "links": [
+      "east",
+      "runner"
+    ],
+    "rank": null,
+    "voice": "manuscript",
+    "level": 2,
+    "dating_basis": "По тексту. null — дата/степень автора не установлена. Связи редакторские, не обязательный квест."
+  }
+]

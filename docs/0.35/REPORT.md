@@ -1,0 +1,14 @@
+# Kenoma 0.35.0 verification
+
+The release is compiled from the supplied 0.34.0 sources with JDK 25 against the 26.3 server, Fabric Loader 0.20.1 and Fabric API 0.166.2+26.3. The release classes were tested on Fabric GameTest, normal overworld preset with structures enabled, seeds 654 and 88599380. The origin for the first query was 0,75,0. Each following query started at the previous trapdoor. Tests use a server-side player fixture, not a graphical client. The test-only mixin sets the seed and enables structures in the disposable GameTest world. It is excluded from the release. Only local test results are included here.
+
+Two-stage testing. The new terrain tests used the release bytecode and 109 book pages. Three later textual additions and wording fixes changed only the two language dictionaries and the server fallback text. The 112-page release JAR was run on the saved 654 world from the earlier round. That older save predates the optional exits. Both fresh worlds exercise the exits. The probe's explicit PROBE SUCCESS line is required because the vanilla empty game test alone does not exercise any mod mechanics.
+
+Verified startup, initial item method called twice, route search via actual chunk futures, five addresses, page append, compass binding and reassignment, hatch and continuous ladder columns, postern ladders and passable north gallery, serialized piece anchor, barrel contents, all seven distinct seals, both villager offer lists after repeated injection and one-time inventory reward. The probe calls the effects functions directly to check server API use. It does not simulate GUI interaction, opening every individual container, multiple connected clients, audio perception, client-side item rendering or other worldgen mods. Built-in service discovery was offline in the sandbox. No player authentication or EULA change was needed to run the developer GameTest.
+
+The maximal bitmap width estimate for both languages yields 11 wrapped lines on the longest coordinate page, at most 9 for authored pages. The helper uses local 26.3 font assets. Existing data pack files, blueprints and old localization keys were compared against the input JAR. The 12 new item models resolve to 16×16 RGBA sprites. HTML guide controls were checked at 390 and 1100 px wide. Its schematics use the saved 88599380 blocks, not client screenshots. Rebuild them with nbtlib and tools/kenoma/plates.py WORLD TESTLOG.
+
+Cold plans can be expensive. Some cities took around two minutes in this environment. The scan can continue in the player's inventory. No promise of fixed times or of available unlooted caches in a shared world. Creature sounds are not used for the Patriarch. No remote services, modpack downloads or server commands are required during gameplay.
+
+SHA256 of the release JAR
+3ffedb4bb5b324fa29f7f111d226c28099880a8f1d36b7e2e9276d7f79dfa678

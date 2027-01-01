@@ -7,7 +7,7 @@ import java.util.Set;
  * terrain or saved settlement IDs are changed by classifying a site. */
 final class AlpineSiting {
     enum Profile { NONE, MOUNTAIN, SNOWY_MOUNTAIN;
-        boolean allows(String id) {return this!=NONE && switch(id){
+        boolean allows(String id) {return this!=NONE && switch(FavoriteArchitecture.base(id)){
             // Fixed source snow belongs to the cold climate, not summer meadows.
             case "v19_trek_snow_cottage" -> this==SNOWY_MOUNTAIN;
             case "v19_trek_plains_cottage" -> this==MOUNTAIN;

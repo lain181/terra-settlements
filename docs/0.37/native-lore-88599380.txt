@@ -1,0 +1,10 @@
+EAST [194, 15] sole-candidate natural=1 hatch=BlockPos{x=3109, y=62, z=244} bilingual-matrix=BlockPos{x=3108, y=59, z=249} shaft=0
+HOME 88599380 BlockPos{x=-251, y=63, z=305}
+PUBLIC BlockPos{x=-236, y=68, z=350} HOME [brother] repeat=unchanged
+PUBLIC BlockPos{x=-266, y=67, z=334} WORKSHOP [life_mill] repeat=unchanged
+MINE-LOCKER BlockPos{x=-2418, y=86, z=815} shaft
+WITNESS 88599380 agatha hatch=BlockPos{x=-2419, y=87, z=815} book=BlockPos{x=-2433, y=63, z=817} start=[-152, 50] 403 access=natural
+WITNESS 88599380 life_seven_stitch hatch=BlockPos{x=1275, y=63, z=81} book=BlockPos{x=1291, y=40, z=84} start=[79, 5] 403 access=natural
+WITNESS 88599380 evidence_hem_gauge hatch=BlockPos{x=-220, y=62, z=576} book=BlockPos{x=-233, y=-50, z=574} start=[-14, 36] 403 access=natural
+WITNESS 88599380 evidence_choir_knots hatch=BlockPos{x=108, y=67, z=320} book=BlockPos{x=95, y=44, z=324} start=[6, 19] 403 access=natural
+SUCCESS seed=88599380 trials=5 two separate starts per outcome, four separate starts in total

@@ -1,0 +1,7 @@
+geometry: 1582 blueprints; 34 declared roles; 0 foundation/voxel columns outside bounds
+flat_3_0: homes=180 span=227x239 hull/box=0.815 inner/outer-residential=0.000/0.033 roads=12371/12371 doors=180 dry-public=9 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+flat_5_0: homes=240 span=248x245 hull/box=0.811 inner/outer-residential=0.433/0.239 roads=9271/9271 doors=240 dry-public=14 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+flat_6_0: homes=50 span=116x137 hull/box=0.711 inner/outer-residential=0.113/0.184 roads=3035/3035 doors=50 dry-public=10 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+native_12345_1: homes=195 span=244x231 hull/box=0.671 inner/outer-residential=0.330/0.291 roads=6795/6795 doors=195 dry-public=9 procedural-houses=0 piers=0, max_fill/cut=4/1 issues={}
+port_8_0_3_COAST_1: homes=160 span=246x159 hull/box=0.820 inner/outer-residential=0.438/0.249 roads=6404/6404 doors=160 dry-public=7 procedural-houses=0 piers=3, max_fill/cut=1/1 issues={}
+valley_5_0: homes=95 span=249x112 hull/box=0.707 inner/outer-residential=0.382/0.165 roads=4158/4158 doors=95 dry-public=10 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}

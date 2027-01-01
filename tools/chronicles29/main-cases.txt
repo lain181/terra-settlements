@@ -1,0 +1,2 @@
+native_12345_1 valley_5_0 pass_5_1 slope_5_0 fork_5_0 bay_5_0 flat_3_0 flat_5_0 river_5_0 isle_5_0 snow_5_0 ordinary_5_1_2 ordinary_5_0_1
+flat_5_0_3_JUNGLE flat_5_0_3_COAST flat_5_0_3_DESERT flat_5_0_3_TAIGA

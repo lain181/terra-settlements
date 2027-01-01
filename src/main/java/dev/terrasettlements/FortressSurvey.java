@@ -54,9 +54,15 @@ final class FortressSurvey {
             height[t]=at(0,68,t).ground();
         }
         setting=wetDirs>=2?Setting.HEADLAND:wetDirs==1?Setting.RIVER:maxH-minH>=12?Setting.RIDGE:Setting.INLAND;
+        // Grow the longer pair of curtains towards the widest dry ledge. On
+        // open ground an old trade gate, not four matching radii, sets the axis.
+        int gradeNS=profile(0,68,0,9)+profile(0,68,2,9)+Math.abs(height[0]-height[2])*4;
+        int gradeEW=profile(0,68,1,9)+profile(0,68,3,9)+Math.abs(height[1]-height[3])*4;
+        int longAxis=Math.abs(gradeNS-gradeEW)<12?die(512,2):gradeNS<=gradeEW?0:1;
+        int deepBend=die(543,4);
         for(int t=0;t<4;t++){
             Point p=xy(0,78,t);int work=dist(history.workyard(),p),trade=dist(history.exchange(),p);
-            int want=86+(Math.min(work,trade)<65?5:0)-(dist(history.crofts(),p)<49?11:0)
+            int want=((t&1)==longAxis?88:69)+(Math.min(work,trade)<65?5:0)-(dist(history.crofts(),p)<49?11:0)
                 -(wet[t]>0?Math.max(5,93-shoreRadius[t]):0)-((setting==Setting.RIDGE&&height[t]<site.at(0,0).ground()-3)?9:0);
             if(setting==Setting.RIDGE)want-=8+Math.min(14,Math.abs(height[t]-site.at(0,0).ground()));
             want=Math.clamp(want+die(7+t,9)-4,36,92);
@@ -85,8 +91,8 @@ final class FortressSurvey {
                 int a=12+11*i,h=12+11*j;
                 if(Math.abs(h-radius[t])>i*10||Math.abs(a-radius[prev])>j*10)continue;
                 Point p=xy(-a,h,t);
-                int wantA=Math.clamp(radius[prev]-18+die(420+t,15)-7,44,78);
-                int wantH=Math.clamp(radius[t]-17+die(458+t,17)-8,44,78);
+                int wantA=Math.clamp(radius[prev]-(t==deepBend?31:16)+die(420+t,19)-9,39,78);
+                int wantH=Math.clamp(radius[t]-(t==deepBend?14:23)+die(458+t,19)-9,39,78);
                 int ward=dist(history.crofts(),p)<49?-9:dist(history.workyard(),p)<51?7:0;
                 int score=profile(-a,h,t,4)*3+Math.abs(a-wantA-ward)+Math.abs(h-wantH-ward);
                 if(score<low){low=score;n[t][0]=i;n[prev][1]=j;}

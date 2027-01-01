@@ -1,0 +1,18 @@
+DEAD|READ|The tide went out. Somebody left a ladder against the moon.|We faked the moon, Tess. The landing was real.|A guy in coveralls climbed down. His boots were wet.
+НОЧЬ|ДОЧЬ|Начался отлив. Кто-то забыл у Луны стремянку.|Мы подделали Луну, Тесс. Высадка была настоящая.|Слез мужик в комбинезоне. Из ботинок лилась вода.
+BONE|BANE|The ferryman took him to an island missing from every chart.|I put it on the map once. It started getting mail.|The return address was my bedroom. I was still asleep inside.
+ЛЕС|ЛИС|Паромщик отвёз его на остров, которого нет на картах.|Я однажды нанёс его на карту. Туда пошли письма.|Обратный адрес — моя спальня. Внутри я ещё спала.
+TWIN|TWIG|A flock of geese over the lake announced a traffic jam.|We tried pigeons first. They kept selling the footage.|I heard Dad whistling on the police band. Through a goose.
+ДОМ|ДЫМ|Стая гусей над озером передала сводку пробок.|Начинали с голубей. Сволочи продавали записи на сторону.|На частоте полиции папа насвистывал песенку. Через гуся.
+TOLL|ROLL|Under the fort, nine governors sat plugged into one outlet.|Don't unplug Ohio. He just got his daughter back.|Every governor had my third-grade picture on his desk.
+ТЕНЬ|ЛЕНЬ|Под крепостью девять губернаторов сидели на одной розетке.|Не отключай Огайо. Ему только что вернули дочь.|На каждом столе моя школьная фотография. Третий класс.
+HEAR|HEAT|Up here you can see the seams between the states.|We fold the country in half at night. Saves on heating.|On the other side, Dad was still driving home.
+ВОЛК|ПОЛК|С перевала видны швы между штатами.|На ночь складываем страну пополам. Экономим на отоплении.|На изнанке папа всё ещё ехал домой.
+WELL|WALL|The trees play a laugh track whenever the sky flickers.|If folks think it's a show, they stay through the credits.|The credits listed my dad nine times. Same role.
+СВЕТ|СВЯТ|Когда небо мигает, лес включает закадровый смех.|Подумают, что это шоу. Досидят до титров.|В титрах девять раз указан папа. Роль одна.
+PORT|FORT|The crop circles are fingerprints. The county fits inside one ridge.|We bought that hand a wedding ring. Cheapest way to negotiate.|It turned the whole sky over to admire the stone.
+ПЕЧЬ|ПЕТЬ|Круги на полях — отпечатки пальцев. В бороздке помещается округ.|Купили этой руке обручальное кольцо. Так дешевле договариваться.|Она перевернула небо, чтобы рассмотреть камень.
+LIES|DIES|A pay phone on the interstate rang in Dad's voice.|Tess, he only gets one call. That's in the prenup.|All nine governors picked up. A tenth voice started counting.
+МАТЬ|МЫТЬ|На шоссе зазвонил автомат. Папиным голосом.|Тесс, у него один звонок. Так в брачном договоре.|Все девять сняли трубку. Десятый голос начал считать.
+YOUR|TOUR|The chapel keeps the original marriage license under glass.|I walked Earth down the aisle. Your dad caught the bouquet.|The bride's signature is a wet circle. It's getting smaller.
+КРАЙ|КРАН|Под стеклом в часовне лежит свидетельство о браке.|Я вёл Землю к алтарю. Твой папа поймал букет.|Подпись невесты — мокрый круг. Он уменьшается.

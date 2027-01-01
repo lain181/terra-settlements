@@ -1,0 +1,11 @@
+{
+  "placement": {
+    "type": "terra_settlements:eastern_singleton"
+  },
+  "structures": [
+    {
+      "structure": "terra_settlements:eastern_ruin",
+      "weight": 1
+    }
+  ]
+}

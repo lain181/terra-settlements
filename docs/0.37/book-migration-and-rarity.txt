@@ -1,0 +1,3 @@
+PROVENANCE_OK corpus=[0, 38, 25, 20, 12, 5] sampled=100000 sealed=794 originals=[artist, epilogue, verdict, seal7, apoc] witnesses=[74751, 6342, 6378, 6298, 6231]
+BOOK_EDITION_OK fromRevision=0 books=40 originalAndCopies=120 addressed=9
+BOOK_EDITION_OK fromRevision=2 books=40 originalAndCopies=120 addressed=9

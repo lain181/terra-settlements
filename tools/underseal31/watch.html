@@ -1,0 +1,101 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Вахта 00 • Под печатью</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a0f10;color:#e9ebdf;font:16px/1.53 Arial,sans-serif;--amber:#f7ae68;--mint:#9ed3c5;--dim:#a1ada9;--edge:#37423f}main{max-width:1180px;width:92%;margin:auto;padding:28px 0}
+button,select{font:inherit;color:inherit;cursor:pointer;background:#172021;border:1px solid #485553;border-radius:4px;padding:12px 18px}button:hover,select:hover{border-color:var(--mint)}button:focus-visible,select:focus-visible{outline:2px solid var(--amber)}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{border-bottom:1px solid var(--edge);padding-bottom:18px}.mono,small,button,select{font:13px/1.5 monospace;letter-spacing:.04em}.mark{font:bold 23px monospace;letter-spacing:2px}.mark b,.amber{color:var(--amber)}.muted,small{color:var(--dim)}.mint{color:var(--mint)}.gap{flex:1}
+h1{font:normal clamp(38px,4.3vw,64px)/1.12 Georgia,serif;letter-spacing:-.03em;margin:12px 0 30px}.title{margin-top:32px}.grid{display:grid;grid-template-columns:46% 1fr;border:1px solid var(--edge);background:#101718;min-height:510px}
+aside{background:#121b1c;display:flex;flex-direction:column;border-right:1px solid var(--edge)}.screen{position:relative;overflow:hidden;background:#050909;flex:1;min-height:310px;isolation:isolate}.screen:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0713137a,transparent 35%,transparent 55%,#040c0ded),url(data:image/jpeg;base64,WALL_JPG) center/cover;filter:saturate(.6);z-index:-1}
+.screen:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(#04130e44 0 1px, transparent 2px 4px);pointer-events:none}
+#cam{position:absolute;inset:20px auto auto 22px;text-shadow:0 1px 5px #000}.lamp{display:inline-block;width:9px;height:9px;background:#ff7453;border-radius:50%;box-shadow:0 0 8px #f54d2e;margin-right:8px}
+#caption{position:absolute;bottom:20px;left:22px;right:20px;letter-spacing:.1em}#sweep{position:absolute;inset:0;background:linear-gradient(transparent,#c9fbef12,transparent);height:17%;animation:sweep 8s linear infinite;pointer-events:none}
+@keyframes sweep{from{transform:translateY(-120%)}to{transform:translateY(630%)}}@keyframes blink{0%{filter:brightness(.5) contrast(3);transform:translateX(-1%)}100%{filter:none;transform:none}}.jump{animation:blink .24s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+#dial{padding:21px 24px 24px}.freq{display:flex;gap:12px;margin-top:12px}.freq button{font-size:20px;flex:1;padding:12px 2px;background:#263332;border-bottom:4px solid #060909}.freq button[aria-pressed=true]{background:var(--amber);color:#18211e}.freq button:disabled{opacity:.42;cursor:default}
+article{padding:30px 34px;display:flex;flex-direction:column}nav{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--edge);margin-bottom:26px}nav button{background:none;border:none;padding:5px 10px 12px;color:var(--dim);border-bottom:2px solid transparent;border-radius:0}nav button.on{border-color:var(--amber);color:var(--amber)}
+p{margin:10px 0 23px}#readout{flex:1}blockquote{font:normal 23px/1.46 Georgia,serif;margin:12px 0 26px;color:#ffebcb}#hint{color:var(--mint);border-left:2px solid #699188;padding-left:14px;margin:17px 0 22px}.primary{background:#eeb16f;color:#142222;font-weight:bold;border:0;padding:14px 20px}.primary:hover{background:#ffca91}.bottom{align-items:flex-end;flex-wrap:wrap}.index{padding:22px 0;display:grid;grid-template-columns:1fr 1fr;gap:18px}.index select{width:100%;margin-top:8px;font-size:15px}.stamps{display:flex;gap:5px;margin:8px 0;flex-wrap:wrap}.stamps span{display:inline-grid;place-items:center;min-width:31px;height:32px;border:1px solid var(--edge);color:var(--dim);padding:4px 7px;font:14px monospace}.stamps .found{background:#1e3934;color:#bee6d5}
+footer{padding-top:20px;border-top:1px solid var(--edge);color:var(--dim)}footer button{padding:6px 12px}#secret{display:none}.found{color:var(--mint)}#memory{margin-bottom:6px}
+@media(max-width:820px){main{padding:14px 0 22px}.grid,.index{grid-template-columns:1fr}aside{border-right:none}.screen{min-height:185px}.mark{font-size:17px}header{gap:7px}.wide{display:none}header button{padding:7px 10px}.title{margin-top:20px}h1{margin-bottom:16px;font-size:34px}#dial{padding:12px 16px}.freq{margin-top:7px;gap:6px}.freq button{font-size:16px;padding:7px 0}article{padding:16px}nav{gap:0;justify-content:space-between;margin-bottom:15px}nav button{padding:6px 3px 8px;font-size:12px;letter-spacing:0}blockquote{font-size:21px;margin-bottom:16px}.index{padding:16px 0}#cam,#caption{font-size:11px}footer{flex-wrap:wrap}.bottom{align-items:center}#hint{font-size:15px}.mono,small{font-size:12px}}
+.index label{display:block;margin-bottom:12px}.index>*{min-width:0}select{max-width:100%}#counter{white-space:nowrap}#seals span{font-size:13px}.grid>*{min-width:0}#readout{overflow-wrap:anywhere}#next{min-height:44px}@media(max-width:480px){.title{font-size:11px}.row{gap:8px}.mark{letter-spacing:0}.screen{min-height:140px}}
+</style>
+<main><header><span class="mark">ВАХТА <b>00</b></span><small class="wide">ПОД ПЕЧАТЬЮ　·　ГОРОДСКОЙ АРХИВ</small><span class="gap"></span><button id="sound">Шум выключен</button><button id="pick">Дела ↓</button></header>
+<div class="title mono row"><span id="town" class="mint"></span><span class="amber" id="counter"></span></div><h1 id="case"></h1>
+<section class="grid">
+<aside><div class="screen" id="screen"><div id="cam" class="mono"><i class="lamp"></i> КАМЕРА 03 &nbsp; / &nbsp; АРХИВ</div><div id="sweep"></div><div class="mono" id="caption">ВЕРХНЯЯ АППАРАТНАЯ</div></div>
+<div id="dial"><div class="row"><small>ПРИЁМНИК</small><small id="status"></small></div><div class="freq"><button>01</button><button>02</button><button>03</button></div></div></aside>
+<article><nav><button>Ворота</button><button>Лавка</button><button>Архив</button><button>Эфир</button></nav>
+<div id="readout" aria-live="polite"></div><div class="row bottom"><small id="memory"></small><button class="primary" id="next"></button></div></article></section>
+<div class="index"><div><label><small>СЕРИЯ</small><select id="series"></select></label><label><small>ДЕЛО</small><select id="cases"></select></label></div><div><div class="row"><small>СЛОВА НА ВОСКЕ</small><small id="count"></small></div><div class="stamps" id="words"></div><small id="sealCount"></small><div class="stamps" id="seals"></div><button id="secret">Прочесть запись 00</button></div></div>
+<footer><small>TERRA SETTLEMENTS &nbsp; / &nbsp; 0.31 &nbsp; · &nbsp; Текстовая версия</small><button id="clear">Сбросить записи</button></footer></main>
+<script>
+const data=DATA_JSON,words=WORDS_JSON,$=id=>document.getElementById(id),keys=[...document.querySelectorAll('.freq button')],tabs=[...document.querySelectorAll('nav button')],num=i=>String(i).padStart(2,'0');
+let saved={};try{saved=JSON.parse(localStorage.getItem('underseal31')||'{}')}catch{}
+let ix=25,step=0,line=0,sound=false,ctx;
+function hiss(){
+ if(!sound)return;
+ try{ctx??=new AudioContext();ctx.resume();let n=ctx.sampleRate*.24|0,b=ctx.createBuffer(1,n,ctx.sampleRate),v=b.getChannelData(0),last=0;
+ for(let i=0;i<n;i++)v[i]=(last=last*.74+.26*(Math.random()-.5))*.19*(1-i/n);let src=ctx.createBufferSource();src.buffer=b;src.connect(ctx.destination);src.start()}catch{}
+}
+const final=FINAL_JSON;
+if(!saved||typeof saved!=='object'||Array.isArray(saved))saved={};
+function options(el,items,selected){
+ el.options.length=0;
+ for(const [text,value] of items)el.add(new Option(text,value));
+ el.value=selected;
+}
+const slot=(i,w,show)=>'<span'+(show?' class="found"':'')+'>'+(show?w:num(i+1))+'</span>';
+function draw(){
+ const t=data[ix],start=ix-t.origin,group=data.slice(start,start+9),radio=step===3,voice=t.radio[line-1];
+ const stamps=new Set(data.filter((_,k)=>saved[k]).map(d=>d.origin));
+ const solved=g=>data.slice(g,g+9).filter((_,j)=>saved[g+j]).length;
+ $('screen').classList.remove('jump');void $('screen').offsetWidth;$('screen').classList.add('jump');
+ $('counter').textContent=num(ix+1)+' / 72';$('town').textContent=t.series+'   ·   '+t.town+'   ·   '+t.area;$('case').textContent=t.title;
+ options($('series'),data.flatMap((d,i)=>d.origin===0?[[d.series+'  ·  '+solved(i)+'/9',i]]:[]),start);
+ options($('cases'),group.map((d,i)=>[(saved[start+i]?'✓ ':'')+num(i+1)+'   '+d.title,start+i]),ix);
+ $('status').textContent=radio?(line?'Канал '+num(line):'Выбери канал'):step<2?'Закрыт':'Архив';
+ $('caption').textContent=step===5?'НУЛЕВАЯ ДОРОЖКА':step===4?'ТАЙНИК':radio?(line?'ПЕРЕХВАТ   /   '+num(line):'СЛЫШНО ДЫХАНИЕ'):'ВЕРХНЯЯ АППАРАТНАЯ';
+ keys.forEach((b,i)=>{b.disabled=step<2;b.setAttribute('aria-pressed',String(radio&&line===i+1))});
+ tabs.forEach((b,i)=>b.classList.toggle('on',i===step));
+ $('count').textContent=stamps.size+' / 9';$('words').innerHTML=words.map((w,i)=>slot(i,w,stamps.has(i))).join('');
+ $('sealCount').textContent=t.series.toUpperCase()+'   ·   '+solved(start)+' / 9';
+ $('seals').innerHTML=group.map((d,i)=>slot(i,d.seal,saved[start+i])).join('');
+ $('secret').style.display=stamps.size===9?'inline-block':'none';
+ $('memory').textContent=step<2?'На бочке '+['','одна свеча','две свечи','три свечи'][t.lamps[step]]:step>=4?'Под печатью':'Свечи  /  '+t.lamps.join('  ·  ');
+ let view='',next='';
+ if(step<3){
+   const h=['Свечи выдают ложный канал. Запомни число.','Ещё один ложный канал. Запомни и его.','Вычеркни оба числа свечей. На оставшемся канале человек.'];
+   view='<small class="amber">УЛИКА   /   '+num(step+1)+'</small><blockquote>'+t.evidence[step]+'</blockquote>'+(step===2?'<small class="amber">ИЗЪЯТО</small><p>'+t.item+'</p>':'')+'<div id="hint">'+h[step]+'</div>';
+   next=['К лавке →','В архив →','Настроить приёмник →'][step]
+ }else if(step===5){
+   view='<small class="amber">ВАЛИК 00</small><blockquote>'+final.replaceAll('\n','<br>')+'</blockquote>';next='К началу дела'
+ }else if(step===4){
+   view='<small class="amber">ИЗ ТАЙНИКА   /   '+t.area+'</small><blockquote>'+t.secret+'</blockquote><div id="hint">'+
+     (solved(start)===9?group.map(d=>d.seal).join(' '):'Слово '+(t.origin+1)+'/9   ·   «'+t.seal+'»')+'</div>';
+   next='Следующее дело →'
+ }else if(!line){
+   view='<small class="mint">ВХОДЯЩИЙ СИГНАЛ</small><blockquote>Все трое знают твоё имя. Один ещё дышит.</blockquote><p>Выбери канал без свечей.</p>';next='Сверить улики'
+ }else{
+   view='<small class="amber">РАСШИФРОВКА   /   '+num(line)+'</small><blockquote>'+voice.line+'</blockquote><div id="hint">'+(voice.human?'Живой голос. На воске слово «'+words[t.origin]+'».':'Подмена. Попробуй другую частоту.')+'</div>';
+   next=voice.human?'Вскрыть тайник →':'К приёмнику'
+ }
+ $('readout').innerHTML=view;$('next').textContent=next;
+}
+function go(k,s=0,l=0){
+ ix=k;step=s;line=l;hiss();
+ if(step===3&&l&&data[k].radio[l-1].human){saved[k]=1;try{localStorage.setItem('underseal31',JSON.stringify(saved))}catch{}}
+ draw();if(innerWidth<=820)document.querySelector(s>=2?'#dial':'.title').scrollIntoView()
+}
+$('series').onchange=$('cases').onchange=e=>{go(+e.target.value);scrollTo(0,0)};
+tabs.forEach((b,i)=>b.onclick=()=>go(ix,i));keys.forEach((b,i)=>b.onclick=()=>go(ix,3,i+1));
+$('next').onclick=()=>{
+ if(step<3)go(ix,step+1);
+ else if(step===4){go((ix+1)%data.length);scrollTo(0,0)}
+ else if(step===5||!line)go(ix);
+ else go(ix,data[ix].radio[line-1].human?4:3)
+};
+$('secret').onclick=()=>{if($('secret').style.display==='none')return;go(ix,5);if(innerWidth>820)scrollTo(0,0)};
+$('sound').onclick=()=>{sound=!sound;$('sound').textContent=sound?'Шум включён':'Шум выключен';hiss()};
+$('pick').onclick=()=>{$('series').scrollIntoView({block:'center'});$('series').focus()};
+$('clear').onclick=()=>{if(confirm('Стереть прогресс на этом устройстве?')){saved={};try{localStorage.removeItem('underseal31')}catch{}go(25)}};
+draw();
+</script></html>

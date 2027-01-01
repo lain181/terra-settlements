@@ -1,0 +1,18 @@
+geometry: 1534 blueprints; 34 declared roles; 0 foundation/voxel columns outside bounds
+ordinary_75_1_2_ALPINE_0: homes=18 span=73x118 hull/box=0.660 inner/outer-residential=0.101/0.121 roads=1814/1814 doors=18 dry-public=5 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_ATLANTIC_0: homes=18 span=99x117 hull/box=0.575 inner/outer-residential=0.066/0.117 roads=1783/1783 doors=18 dry-public=5 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_BADLANDS_0: homes=22 span=82x89 hull/box=0.722 inner/outer-residential=0.142/0.079 roads=1840/1840 doors=22 dry-public=6 procedural-houses=4 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_BIRCH_0: homes=18 span=99x117 hull/box=0.563 inner/outer-residential=0.079/0.113 roads=1793/1793 doors=18 dry-public=5 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_CHERRY_0: homes=19 span=78x125 hull/box=0.623 inner/outer-residential=0.103/0.134 roads=1876/1876 doors=19 dry-public=5 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_COAST_0: homes=18 span=99x117 hull/box=0.563 inner/outer-residential=0.079/0.113 roads=1793/1793 doors=18 dry-public=5 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_DARKWOOD_0: homes=15 span=69x119 hull/box=0.668 inner/outer-residential=0.050/0.148 roads=1803/1803 doors=15 dry-public=5 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_DESERT_0: homes=22 span=82x89 hull/box=0.722 inner/outer-residential=0.142/0.079 roads=1840/1840 doors=22 dry-public=6 procedural-houses=4 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_HIGHLAND_0: homes=20 span=99x121 hull/box=0.610 inner/outer-residential=0.084/0.127 roads=1925/1925 doors=20 dry-public=5 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_JUNGLE_0: homes=14 span=78x97 hull/box=0.638 inner/outer-residential=0.120/0.107 roads=1856/1856 doors=14 dry-public=4 procedural-houses=1 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_MARSH_0: homes=15 span=78x107 hull/box=0.677 inner/outer-residential=0.098/0.117 roads=1809/1809 doors=15 dry-public=6 procedural-houses=1 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_MUSHROOM_0: homes=14 span=78x97 hull/box=0.654 inner/outer-residential=0.091/0.109 roads=1855/1855 doors=14 dry-public=7 procedural-houses=2 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_SAVANNA_0: homes=14 span=78x97 hull/box=0.638 inner/outer-residential=0.120/0.107 roads=1856/1856 doors=14 dry-public=4 procedural-houses=1 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_SNOW_0: homes=16 span=78x121 hull/box=0.614 inner/outer-residential=0.106/0.126 roads=1872/1872 doors=16 dry-public=6 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_TAIGA_0: homes=15 span=89x117 hull/box=0.637 inner/outer-residential=0.082/0.120 roads=1684/1684 doors=15 dry-public=6 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+ordinary_75_1_2_VALLEY_0: homes=18 span=99x117 hull/box=0.575 inner/outer-residential=0.066/0.117 roads=1783/1783 doors=18 dry-public=5 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}
+port_75_1_2_COAST_1: homes=15 span=80x84 hull/box=0.741 inner/outer-residential=0.134/0.089 roads=1773/1773 doors=15 dry-public=4 procedural-houses=0 piers=0, max_fill/cut=1/1 issues={}

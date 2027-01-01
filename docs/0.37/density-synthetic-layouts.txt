@@ -1,0 +1,57 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/workspace/scratch/93dca4b89616/diag/deps/mc-unpacked/META-INF/libraries/org/joml/joml/1.10.9/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+city trade yards: 4 real loading/market fronts
+[12:03:08] [main/INFO]: [STDERR]: FINISH tier=3 kind=TRADE_CITY coast=0 fort=false old=false metro=false dispersed=false homes=219
+[12:03:08] [main/INFO]: [STDERR]: ward candidate 4626250919427156584 / TRADE_CITY: accepted taper=0.0012235337188266637
+Borough replot surplus 8 offers, 6 tried, 1 redeveloped
+Weave37 round 0 bids 24 examined 5 successes 3
+Weave37 round 1 bids 2 examined 1 successes 3
+BOROUGH37 retained=219 added=19 continuous=6 courts=4 exactBids=2270
+flat_5_0 SETTLEMENT homes=238 dx=248 dz=245 roads=9267 time=3.57s
+city trade yards: 4 real loading/market fronts
+[12:03:09] [main/INFO]: [STDERR]: FINISH tier=3 kind=TRADE_CITY coast=0 fort=false old=false metro=false dispersed=false homes=81
+[12:03:09] [main/INFO]: [STDERR]: ward candidate 4626250919427156584 / TRADE_CITY: accepted taper=0.14896049864151364
+Borough replot surplus 0 offers, 0 tried, 0 redeveloped
+Weave37 round 0 bids 37 examined 8 successes 3
+Weave37 round 1 bids 23 examined 4 successes 3
+BOROUGH37 retained=81 added=14 continuous=0 courts=3 exactBids=2750
+valley_5_0 SETTLEMENT homes=95 dx=249 dz=112 roads=4158 time=1.21s
+city trade yards: 4 real loading/market fronts
+[12:03:10] [main/INFO]: [STDERR]: FINISH tier=3 kind=FORTRESS coast=0 fort=true old=false metro=false dispersed=false homes=35
+[12:03:10] [main/INFO]: [STDERR]: ward candidate -6686684925244908427 / FORTRESS: accepted taper=0.2250442100308529
+Borough replot surplus 5 offers, 5 tried, 2 redeveloped
+Weave37 round 0 bids 4 examined 2 successes 1
+Weave37 round 1 bids 0 examined 0 successes 1
+BOROUGH37 retained=35 added=16 continuous=3 courts=3 exactBids=2263
+flat_6_0 SETTLEMENT homes=51 dx=116 dz=137 roads=3047 time=0.69s
+[12:03:10] [main/INFO]: [STDERR]: capital rejected: forum; homes=0 fields=0
+leased row 1 × 4 near 13776 21708
+leased row 2 × 4 near 13708 21783
+old precinct: 8 connected closes / 52 close / 56 total new homes
+[12:03:14] [main/INFO]: [STDERR]: dispersed precheck 139 households; 87 inner; court=1 guild=1 fields=1874
+city trade yards: 4 real loading/market fronts
+[12:03:15] [main/INFO]: [STDERR]: FINISH tier=3 kind=CAPITAL coast=0 fort=false old=false metro=true dispersed=true homes=160
+Borough replot surplus 0 offers, 0 tried, 0 redeveloped
+Weave37 round 0 bids 106 examined 16 successes 7
+Weave37 round 1 bids 71 examined 10 successes 9
+BOROUGH37 retained=160 added=36 continuous=1 courts=9 exactBids=5799
+native_12345_1 PROVINCIAL_SEAT homes=196 dx=244 dz=231 roads=6801 time=4.34s
+city trade yards: 4 real loading/market fronts
+[12:03:16] [main/INFO]: [STDERR]: FINISH tier=3 kind=CAPITAL coast=0 fort=false old=false metro=true dispersed=false homes=175
+Borough replot surplus 0 offers, 0 tried, 0 redeveloped
+Weave37 round 0 bids 1 examined 1 successes 1
+Weave37 round 1 bids 0 examined 0 successes 1
+BOROUGH37 retained=175 added=5 continuous=0 courts=1 exactBids=2533
+flat_3_0 MONUMENTAL_SEAT homes=180 dx=227 dz=239 roads=12371 time=1.56s
+working quay between docks: centreline=30 paved=11 tilt=2
+working quay between docks: centreline=41 paved=27 tilt=0
+city trade yards: 3 real loading/market fronts
+[12:03:18] [main/INFO]: [STDERR]: FINISH tier=3 kind=HARBOUR coast=1 fort=false old=false metro=false dispersed=false homes=135
+[12:03:18] [main/INFO]: [STDERR]: ward candidate 8863508715714177381 / HARBOUR: accepted taper=0.08036404775555589
+Borough replot surplus 0 offers, 0 tried, 0 redeveloped
+Weave37 round 0 bids 47 examined 7 successes 5
+Weave37 round 1 bids 0 examined 0 successes 5
+BOROUGH37 retained=135 added=26 continuous=3 courts=5 exactBids=2376
+port_8_0_3_COAST_1 SETTLEMENT homes=161 dx=246 dz=159 roads=6407 time=1.68s

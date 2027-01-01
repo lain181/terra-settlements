@@ -1,0 +1,123 @@
+# The Night Shift|Ночная смена
+# gate
+Gate orders|У заставы
+At sundown a second set of townsfolk comes through the gate.|С закатом в ворота входит второй город.
+If you see yourself, keep walking. Don't give yourself your key.|Встретишь себя — иди дальше. Ключей себе не давай.
+
+Complaint of the baker|Жалоба пекаря
+My wife came home twice. I knew the real one right away.|Жена вернулась дважды. Свою я узнал сразу.
+The other one knew where I keep the money.|Вторая знала, где я прячу деньги.
+
+Watch log|Караульная книга
+Monday. Caught a copy. Branded her left palm.|Понедельник. У пекарни поймали подмену. Прижгли левую ладонь.
+At dawn the mark was on the wife asleep upstairs.|На рассвете клеймо было у жены, спавшей наверху.
+
+# shop
+A recipe in two hands|Рецепт на два почерка
+“If you're me, how much salt goes in?”|«Если ты — я, сколько класть соли?»
+“None. He eats the crust first. That's where I put it.”|«Нисколько. Он сперва ест корку. Я солю корку».
+
+Inside the flour bin|В мучном ларе
+“Did he tell you we met?”|«Он сказал тебе, что мы встречались?»
+“He says I ask about my hand every morning.”|«Говорит, я каждое утро спрашиваю, что с рукой».
+“Every morning?”|«Каждое утро?»
+
+Bread tally|Расход муки
+Monday. Six loaves for the watch.|Понедельник. Шесть хлебов караулу.
+Monday. Six loaves for the watch.|Понедельник. Шесть хлебов караулу.
+Monday. Six loaves for the watch.|Понедельник. Шесть хлебов караулу.
+
+# archive
+Bailiff's order|Приказ старосты
+The night shift is stealing our Tuesdays.|Ночная смена крадёт у нас вторники.
+Pay one silver piece for each pair of identical faces.|Серебряник за каждую пару одинаковых лиц.
+
+A poor likeness|Приметы разыскиваемой
+Day wife. Twenty-three. Flour in her hair.|Дневная жена. Двадцать три года. В волосах мука.
+Night wife. Forty. Flour in her hair.|Ночная жена. Сорок лет. В волосах мука.
+
+School exercise|Школьная дощечка
+How many days in a year?|Сколько дней в году?
+The teacher crossed out “one.” She left “365 nights.”|Учитель зачеркнул «один». Оставил «365 ночей».
+
+# rumor
+The watchman|Караульный
+Every night the copies carry off a cradle.|Каждую ночь подмены уносят колыбель.
+I can hear a baby crying all the way to the gate.|До самых ворот слышно, как плачет младенец.
+
+# rumor
+The bell ringer|Звонарь
+Want tomorrow back? Ring the dawn bell a second time.|Хочешь вернуть завтра? Ударь на заре ещё раз.
+Just give me a minute to get my family out.|Только дай мне минутку вывести семью.
+
+# original
+Midwife's register|Книга повитухи
+Born Monday at dusk. A girl. The baker cut the cord.|В понедельник на закате родилась дочь. Пуповину перерезал пекарь.
+A minute later the watch carried the cradle out.|Спустя минуту караул вынес колыбель.
+
+On the underside|Снизу на колыбели
+Seventeen years of repairs. Same cradle. Same loose runner.|Семнадцать лет починок. Та же колыбель. Тот же шаткий полоз.
+The crying comes from a little leather bellows.|Плачет крошечный кожаный мех.
+
+A charge against the watch|Донос на караул
+A girl was oiling the bellows last night.|Ночью застал девушку. Смазывала мех.
+She knew where the baker kept his money.|Она знала, где пекарь прячет деньги.
+
+# hidden
+Letter to the day wife|Письмо дневной жене
+I was one minute old when they carried me out.|Когда меня вынесли, мне была минута.
+You get that minute with me every evening.|Каждый вечер тебе достаётся эта минута со мной.
+
+On the envelope|На конверте
+I wanted you to see how tall I got.|Я хотела, чтобы ты увидела, как я выросла.
+I came an hour early. You called the watch.|Я пришла на час раньше. Ты позвала стражу.
+
+# deep
+A mason's mark|Клеймо каменщика
+The gate fell at dawn on Tuesday. The whole town burned.|Во вторник на заре ворота пали. Город выгорел дотла.
+We buried the baker with flour in his fists.|Пекаря похоронили с полными пригоршнями муки.
+
+Contract for rebuilding|Договор на отстройку
+We can bring back the last day the town stood.|Можем вернуть последний день, когда город ещё стоял.
+For the missing hours you'll have to hire people.|На недостающие часы придётся нанять людей.
+
+Unclaimed pay|Невостребованное жалованье
+Seventeen years of wages in the night wife's purse. Untouched.|В кошеле ночной жены жалованье за семнадцать лет. Нетронутое.
+
+Sewn into the lining|Вшито в подкладку
+A ferry ticket. One woman and one infant.|Билет на паром. Женщина с младенцем.
+Monday, just before the gates closed.|Понедельник, перед самым закрытием ворот.
+
+# end
+Another hand in the flour bin|Ещё один почерк в ларе
+“Who hired you to play my wife?”|«Кто нанял тебя играть мою жену?»
+“I paid to have you back, love.”|«Это я заплатила, милый. Чтобы тебя вернуть».
+
+A wedding ring|Обручальное кольцо
+Taken off the baker before burial. Half a heart inside.|Снято с мёртвого пекаря. Половина сердца.
+The other half fits the night wife's ring. Even the file marks.|Совпало с кольцом ночной жены. Даже следы напильника.
+
+Small print|Мелким почерком
+Lend a dead man one day you spent together.|Одолжи покойнику один ваш общий день.
+He'll have you as you were. You keep the nights.|Ему достанешься ты, какою была тогда. Тебе останутся ночи.
+Injuries carry over. Memories don't.|Раны переходят. Память остаётся.
+
+Watch instructions|Наказ караулу
+Keep the cradle crying till you reach the gate.|До ворот не давайте колыбели умолкнуть.
+Once it stopped. The baker followed. We lost him till winter.|Однажды стихла. Пекарь пошёл следом. До зимы не могли вернуть.
+
+In the bell tower|На колокольне
+“Mom, if he gets tomorrow, will he know me?”|«Мам, если у него будет завтра, он меня узнает?»
+“Salt the crust. He'll know.”|«Посоли корку. Узнает».
+
+At first light|На рассвете
+The girl rang twice for Tuesday. The gate held.|Девушка дважды ударила на заре. Ворота устояли.
+Seventeen iron pins. Soot in the shape of a child's hand.|Семнадцать железных штырей. Детская ладонь отпечаталась в саже.
+
+On the bell rope|На верёвке звонницы
+“Mom, I can pay for a day too, right?”|«Мам, я ведь тоже могу заплатить за один день?»
+
+Bread tally|Расход муки
+Tuesday. Six loaves for the watch.|Вторник. Шесть хлебов караулу.
+Tuesday. Six loaves for the watch.|Вторник. Шесть хлебов караулу.
+Tuesday. Seven loaves. My daughter stayed for breakfast.|Вторник. Семь хлебов. Дочь осталась завтракать.

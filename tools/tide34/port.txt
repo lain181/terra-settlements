@@ -1,0 +1,123 @@
+# The Ninth Port|Девятый порт
+# gate
+Dockside notice|На рыбном торгу
+At dawn they'll hang the man who rang the drowned bell.|На рассвете повесят того, кто звонил в утонувший колокол.
+Bring a stool. The condemned is nine.|Принести табурет. Осуждённому девять лет.
+
+Harbor charter|Портовая грамота
+Eight ports vote. A tie goes to the Ninth.|Голосуют восемь портов. При равенстве решает Девятый.
+One toll means yes. Two mean no.|Один удар — за. Два — против.
+
+In the margin|На полях грамоты
+The Ninth sank eighty years ago.|Девятый ушёл под воду восемьдесят лет назад.
+It hasn't missed a sitting.|С тех пор не пропустил ни одного заседания.
+
+# shop
+Ropemaker's bill|Счёт канатчика
+One bell rope. From the drowned tower to the scaffold.|Одна верёвка. От затонувшей башни до помоста.
+Paid in full by the Order of Salt.|Уплачено сполна Орденом соли.
+
+The boy's hearing|Допрос мальчика
+“Who told you to pull twice?”|«Кто велел тебе дёрнуть дважды?»
+“Nobody. I was trying to get my sleeve back.”|«Никто. Я рукав вытаскивал».
+
+A wax seal|Приговор
+For two strokes this Friday, death by hanging.|За два удара, прозвучавших в пятницу, — повесить.
+Sealed Thursday. The wax holds a gnat.|Скреплено в четверг. В воске застряла мошка.
+
+# archive
+Roll of votes|Счётная книга
+Eight ports. Four for, four against. Six hundred and eleven times.|Восемь портов. Четыре за, четыре против. Шестьсот одиннадцать раз.
+Once a delegate died mid-vote. They propped up his arm.|Один посол умер на голосовании. Ему подперли руку.
+
+The back room|Тайный кабинет
+The cook sets out four white beans and four black.|Кухарка раскладывает четыре белые фасолины и четыре чёрные.
+Each delegate finds one in his soup.|Каждый посол находит одну у себя в супе.
+
+Kitchen rule|Устав кухни
+No seconds until the bill is read aloud at the well.|Добавки не давать, пока у колодца не огласят закон.
+By law, only tied bills get read down there.|По закону туда зачитывают только спорные законы.
+
+# rumor
+The hangman|Палач
+I've hanged that boy three Fridays running.|Я этого мальца третью пятницу подряд вешаю.
+His mother makes me take my boots off backstage.|За кулисами его мать заставляет меня разуваться.
+
+# rumor
+Salt brother|Брат Ордена
+Of course we buy the boy's voice. By the scream.|Конечно, мы покупаем голос мальчика. Платим за каждый крик.
+His mother charges extra if he has to cry.|За слёзы мать отдельно берёт.
+
+# original
+Under the scaffold|Под помостом
+A feather bed across the mouth of a well.|На устье колодца натянута перина.
+One small hole at the edge. A wet cuff.|С краю маленькая дыра. Мокрая манжета.
+
+Thursday's other verdict|Второй приговор четверга
+For the single stroke heard this Friday, a full pardon.|За один удар, прозвучавший в пятницу, — помиловать.
+The other half of the same gnat.|В сургуче вторая половина той же мошки.
+
+Seamstress's tally|Счёт швеи
+Twelve hangings. Twelve torn cuffs. Always the left.|Двенадцать казней. Двенадцать рваных манжет. Всегда левых.
+Something down the well keeps trying to catch him.|Кто-то в колодце каждый раз пытается его поймать.
+
+# hidden
+Salt primer|Букварь Ордена
+First lesson. One tug, the child stays on the boards.|Первый урок. Один рывок — ребёнок остаётся на досках.
+Two, he falls. Repeat until it learns to choose.|Два — падает. Повторять, пока не научится выбирать.
+
+On the last leaf|Последний лист
+It learned in one Friday. We kept at it for years.|Оно выучилось за одну пятницу. Мы повторяли годами.
+The crown pays for executions. Talking to it is heresy.|Казни оплачивает корона. Беседа с ним — ересь.
+
+# deep
+Bills read into the well|Законы, зачитанные в колодец
+Shall we stop driving piles? One.|Прекратить забивать сваи? Один.
+Are you alone down there? Two.|Ты там один? Два.
+Do the piles still hurt? One.|Сваи всё ещё причиняют боль? Один.
+
+The pile driver|Свайщик
+We pulled one out at dawn. The pass bled till dusk.|Утром вынули одну. До сумерек перевал истекал кровью.
+A white scar runs from here to the far coast.|Белый шрам тянется отсюда до дальнего берега.
+
+Treasury instructions|Записка казначея
+For questions, leave the boards bare.|Если спрашиваете, пусть помост пустует.
+For loans, put the boy where it can see him.|Если просите денег, поставьте мальчика так, чтобы его было видно.
+
+Debt register|Долговая книга
+Forty loans. Forty pardons.|Сорок займов. Сорок помилований.
+The Order bills the crown for forty funerals.|Орден выставил короне счёт за сорок похорон.
+
+A cook's petition|Прошение кухарки
+My son won't go on the boards again.|Мой сын больше не выйдет на помост.
+Tomorrow all eight of you get white beans.|Завтра у всех восьмерых в супе белая фасоль.
+
+Friday's last bill|Последний закон пятницы
+Shall we take down the scaffold?|Разобрать помост?
+No reply. Then eight bells, miles apart.|Ответа нет. Затем восемь колоколов за много вёрст друг от друга.
+
+# end
+Soundings|Промеры глубин
+Under the harbor, one toll. Under the ford, two.|Под гаванью один удар. Под бродом два.
+Under the ridge, two. Under the fields, one.|Под хребтом два. Под полями один.
+
+Soundings continued|Лист второй
+Under the fort, one. Under the lake, two.|Под крепостью один. Под озером два.
+Under the abbey, one. Under the woods, two.|Под обителью один. Под лесом два.
+
+The boy's sleeve|Рукав мальчика
+A little hand reached up and put the rope in mine.|Маленькая рука снизу вложила мне в ладонь верёвку.
+It had a torn cuff too.|У неё тоже была порвана манжета.
+
+On the back of the charter|Оборот грамоты
+The ink shows through. Hold it up to a lamp.|Проступает на свету.
+“Each port has one vote. A tie goes upstairs.”|«У каждого порта один голос. При равенстве решают наверху».
+
+On the back of the petition|На обороте прошения
+Eight signatures. The same hand wrote all eight.|Восемь подписей. Все восемь одной рукой.
+A little flour in the ink.|В чернилах немного муки.
+
+Saturday|Суббота
+The boy cut the rope. His mother packed two lunches.|Мальчик обрезал канат. Мать дала два обеда.
+One came back wrapped in our missing sleeve.|Один вернулся в рваном рукаве.
+The bread was warm. We sent fish.|Хлеб был тёплый. Мы посылали рыбу.

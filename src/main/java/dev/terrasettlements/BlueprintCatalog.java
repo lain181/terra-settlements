@@ -21,18 +21,60 @@ final class BlueprintCatalog {
     private static final Gson GSON=new Gson();
     private static final Rotation[] ROT={Rotation.NONE,Rotation.CLOCKWISE_90,Rotation.CLOCKWISE_180,Rotation.COUNTERCLOCKWISE_90};
     private static final Map<String,Blueprint> ALL=load();
-    private static final List<Blueprint> CHOICES=ALL.values().stream().filter(b->!b.id.startsWith("v07_24_atelier_")&&!MerchantFrontages.owns(b.id)).filter(Blueprint::generates).toList();
+    private static final List<Blueprint> CHOICES=ALL.values().stream().filter(b->!b.id.startsWith("v37_close_")&&!b.id.startsWith("v38_deep_close_")&&!b.id.startsWith("v07_24_atelier_")&&!MerchantFrontages.owns(b.id)&&!b.id.contains("_lime38")).filter(Blueprint::generates).toList();
     private static final List<Blueprint> REVIEWED=CHOICES.stream().filter(Blueprint::approved).toList();
     static List<Blueprint> reviewed(){return REVIEWED;}
     static List<Blueprint> choices(){return CHOICES;}
+    /** Group only immutable eligibility. Lot size, actual site, seed, usage and
+     * legacy sorting/selection remain per-call. No world/coordinate is retained.
+     * The bound is four historical contexts x 41 roles x installed palettes;
+     * unknown future contexts/roles still get the exact uncached result. */
+    private record PoolKey(int role, Palette family, String context) {}
+    private record Pools(List<Blueprint> current, List<Blueprint> v09, List<Blueprint> legacy) {}
+    private static final java.util.concurrent.ConcurrentMap<PoolKey,Pools> ELIGIBLE=new java.util.concurrent.ConcurrentHashMap<>();
+    private static Pools eligible(int role,Palette family,String context){
+        PoolKey k=new PoolKey(role,family,context);
+        if(role<0||role>BuildingUse.CASTLE||!("hamlet".equals(context)||"village".equals(context)||"town".equals(context)||"city".equals(context)))return buildPools(k);
+        return ELIGIBLE.computeIfAbsent(k,BlueprintCatalog::buildPools);
+    }
+    private static Pools buildPools(PoolKey k){
+        var current=new ArrayList<Blueprint>();var v09=new ArrayList<Blueprint>();var legacy=new ArrayList<Blueprint>();
+        for(Blueprint b:CHOICES){
+            if(!b.role(k.role)||b.familyPenalty(k.family)>=1000||b.contextPenalty(k.context,k.role)>=1000)continue;
+            if(!b.requiresWard()){current.add(b);if(!b.id.startsWith("v07_10_"))v09.add(b);}
+            if(!b.architecture07())legacy.add(b);
+        }
+        return new Pools(List.copyOf(current),List.copyOf(v09),List.copyOf(legacy));
+    }
     record StateSpec(String Name,Map<String,String> Properties){}
     static final class Blueprint {
         String id,source;int[] roles;String[] families,contexts;int w,d,height;int[] spawn;int[][] floor_mask;StateSpec[] palette;int[] blocks;boolean mirror;
         transient Set<Long> floor;transient Map<Long,int[]> columns;transient Set<Long> floorPresent,lowOccupancy;transient EnumMap<Palette,BlockState[][]> states;transient int beds;
         boolean floor(int u,int v){return floor.contains(key(u,v));}
+        transient volatile byte[] apronDistance;
         int distanceToFloor(int u,int v){
+            // Exact L1 apron, capped at two. Grading rejected candidates visits
+            // this immutable function many times on worldgen worker threads.
+            int half=w/2+2,stride=half*2+1;
+            if(u>=-half&&u<=half&&v>=-3&&v<=d+1){
+                byte[] dist=apronDistance;
+                if(dist==null){
+                    dist=new byte[stride*(d+5)];Arrays.fill(dist,(byte)3);
+                    for(int[] f:floor_mask)for(int dz=-2;dz<=2;dz++)for(int dx=-(2-Math.abs(dz));dx<=2-Math.abs(dz);dx++){
+                        int i=f[0]+dx+half,j=f[1]+dz+3;
+                        if(i<0||i>=stride||j<0||j>=d+5)continue;
+                        int k=i+j*stride,n=Math.abs(dx)+Math.abs(dz);
+                        if(dist[k]>n)dist[k]=(byte)n;
+                    }
+                    // Concurrent first reads can construct identical private
+                    // tables. Publish only after all distances have been written.
+                    apronDistance=dist;
+                }
+                return dist[u+half+(v+3)*stride];
+            }
             if(floor(u,v))return 0;
-            for(int radius=1;radius<=2;radius++)for(int x=-radius;x<=radius;x++)for(int z=-radius;z<=radius;z++)if(Math.abs(x)+Math.abs(z)<=radius&&floor(u+x,v+z))return radius;
+            for(int radius=1;radius<=2;radius++)for(int dx=-radius;dx<=radius;dx++)for(int dz=-radius;dz<=radius;dz++)
+                if(Math.abs(dx)+Math.abs(dz)<=radius&&floor(u+dx,v+dz))return radius;
             return 3;
         }
         int familyPenalty(Palette p){
@@ -114,8 +156,8 @@ final class BlueprintCatalog {
         private void validate(){
             boolean monumental=id!=null && id.startsWith("v07_24_");
             int maxH=monumental?84:50;
-            int maxW=monumental?55:"v19_trek_plains_cottage".equals(id)?37:35;
-            int maxD=monumental?60:"v19_trek_plains_cottage".equals(id)?44:"v19_trek_wooden_manor".equals(id)?48:38;
+            int maxW=monumental?55:"v19_trek_plains_cottage".equals(FavoriteArchitecture.base(id))?37:35;
+            int maxD=monumental?60:"v19_trek_plains_cottage".equals(FavoriteArchitecture.base(id))?44:"v19_trek_wooden_manor".equals(id)?48:38;
             if(id==null||!id.matches("[a-z0-9_]+")||source==null||roles==null||families==null||w<5||w>maxW||(w&1)==0||d<5||d>maxD||height>maxH||height<3||palette==null||blocks==null||blocks.length%4!=0||floor_mask==null)throw new IllegalStateException("Invalid blueprint descriptor "+id);
             floor=new LinkedHashSet<>();columns=new LinkedHashMap<>();floorPresent=new HashSet<>();lowOccupancy=new HashSet<>();beds=0;
             for(int[] f:floor_mask){if(f.length!=2||Math.abs(f[0])>w/2+2||f[1]<-3||f[1]>d+1)throw new IllegalStateException("Bad floor mask "+id);floor.add(key(f[0],f[1]));}
@@ -225,10 +267,16 @@ final class BlueprintCatalog {
      * large building into a tiny lot. This state belongs to this one settlement,
      * so speculative road/district rollback naturally restores usage. */
     private static Blueprint pick(List<Blueprint> candidates, Palette family,int w,int d,int role,String context,long seed,Map<String,Integer> uses,boolean preferFit){
-        if(candidates.isEmpty())return null;
-        Comparator<Blueprint> by=Comparator.comparingInt((Blueprint p)->score(p,family,w,d,role,context,uses,preferFit))
-                .thenComparingLong(p->tie(seed,p.id)).thenComparing(p->p.id);
-        return candidates.stream().min(by).orElseThrow();
+        // A later challenger must never rescore the incumbent. Signed tie
+        // order and final identifier comparison are the original comparator.
+        Blueprint best=null;int bestScore=0;long bestTie=0;
+        for(Blueprint p:candidates){
+            int score=score(p,family,w,d,role,context,uses,preferFit);
+            if(best!=null&&score>bestScore)continue;
+            long h=tie(seed,p.id);
+            if(best==null||score<bestScore||h<bestTie||h==bestTie&&p.id.compareTo(best.id)<0){best=p;bestScore=score;bestTie=h;}
+        }
+        return best;
     }
     private static long tie(long seed,String id){
         long z=seed^(long)id.hashCode()*0x9E3779B97F4A7C15L;
@@ -245,12 +293,12 @@ final class BlueprintCatalog {
                 +Math.min(48,repeated*(preferFit?7:9));
     }
     static Blueprint smallerOriginalLegacy(int role,Palette family,int maxW,int maxD,String old,long seed,String context){
-        var options=CHOICES.stream().filter(p->!p.architecture07()&&p.original()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&!p.id.equals(old)&&p.w*p.d<maxW*maxD).sorted(
+        var options=eligible(role,family,context).legacy().stream().filter(p->p.original()&&p.w<=maxW&&p.d<=maxD&&!p.id.equals(old)&&p.w*p.d<maxW*maxD).sorted(
             Comparator.comparingInt((Blueprint p)->-(p.w*p.d)).thenComparing(p->p.id)).toList();
         return options.isEmpty()?null:options.get(Math.floorMod((int)(seed^(seed>>>32)),Math.min(2,options.size())));
     }
     static Blueprint smallerOriginal(int role,Palette family,int maxW,int maxD,String old,long seed,String context,Map<String,Integer> uses){
-        var options=CHOICES.stream().filter(p->!p.requiresWard()&&p.original()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&!p.id.equals(old)&&p.w*p.d<maxW*maxD).toList();
+        var options=eligible(role,family,context).current().stream().filter(p->p.original()&&p.w<=maxW&&p.d<=maxD&&!p.id.equals(old)&&p.w*p.d<maxW*maxD).toList();
         if(options.stream().noneMatch(Blueprint::architecture07)){
             var legacy=options.stream().sorted(Comparator.comparingInt((Blueprint q)->-(q.w*q.d)).thenComparing(q->q.id)).toList();
             return legacy.isEmpty()?null:legacy.get(Math.floorMod((int)(seed^(seed>>>32)),Math.min(2,legacy.size())));
@@ -258,20 +306,26 @@ final class BlueprintCatalog {
         return pick(options,family,maxW,maxD,role,context,seed,uses,true);
     }
     static Blueprint compact(int role,Palette family,int maxW,int maxD,boolean requireBed,long seed,String context,Map<String,Integer> uses){
-        var options=CHOICES.stream().filter(p->!p.requiresWard()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&(!requireBed||p.beds>0)).toList();
+        var options=eligible(role,family,context).current().stream().filter(p->p.w<=maxW&&p.d<=maxD&&(!requireBed||p.beds>0)).toList();
         if(options.stream().noneMatch(Blueprint::architecture07))return compactLegacy(role,family,maxW,maxD,requireBed,seed,context);
         return pick(options,family,maxW,maxD,role,context,seed,uses,true);
     }
     static Blueprint select(int role,Palette family,int wantedW,int wantedD,long seed,String context,boolean requireBed,Map<String,Integer> uses){
-        var options=CHOICES.stream().filter(p->!p.requiresWard()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=wantedW+6&&p.d<=wantedD+5&&(!requireBed||p.beds>0)&&(!(role==BuildingUse.TOWNHOUSE||role==BuildingUse.EDGE_COTTAGE)||p.original()||p.height>=10||p.w*p.d>=wantedW*wantedD*.52)).toList();
+        var options=eligible(role,family,context).current().stream().filter(p->p.w<=wantedW+6&&p.d<=wantedD+5&&(!requireBed||p.beds>0)&&(!(role==BuildingUse.TOWNHOUSE||role==BuildingUse.EDGE_COTTAGE)||p.original()||p.height>=10||p.w*p.d>=wantedW*wantedD*.52)).toList();
         if(options.stream().noneMatch(Blueprint::architecture07))return selectLegacy(role,family,wantedW,wantedD,seed,context);
         return pick(options,family,wantedW,wantedD,role,context,seed,uses,false);
     }
     private static Blueprint pickV09(List<Blueprint> candidates, Palette family,int w,int d,int role,String context,long seed,Map<String,Integer> uses,boolean preferFit){
-        if(candidates.isEmpty())return null;
-        Comparator<Blueprint> by=Comparator.comparingInt((Blueprint p)->scoreV09(p,family,w,d,role,context,uses,preferFit))
-                .thenComparingLong(p->tie(seed,p.id)).thenComparing(p->p.id);
-        return candidates.stream().min(by).orElseThrow();
+        // A later challenger must never rescore the incumbent. Signed tie
+        // order and final identifier comparison are the original comparator.
+        Blueprint best=null;int bestScore=0;long bestTie=0;
+        for(Blueprint p:candidates){
+            int score=scoreV09(p,family,w,d,role,context,uses,preferFit);
+            if(best!=null&&score>bestScore)continue;
+            long h=tie(seed,p.id);
+            if(best==null||score<bestScore||h<bestTie||h==bestTie&&p.id.compareTo(best.id)<0){best=p;bestScore=score;bestTie=h;}
+        }
+        return best;
     }
     private static int scoreV09(Blueprint p,Palette family,int w,int d,int role,String context,Map<String,Integer> uses,boolean preferFit){
         int size=Math.abs(p.w-w)*2+Math.abs(p.d-d)+(p.w>w?2*(p.w-w):0);
@@ -284,7 +338,7 @@ final class BlueprintCatalog {
                 +Math.min(24,repeated*(preferFit?4:6));
     }
     static Blueprint smallerV09(int role,Palette family,int maxW,int maxD,String old,long seed,String context,Map<String,Integer> uses){
-        var options=CHOICES.stream().filter(p->!p.requiresWard()&&!p.id.startsWith("v07_10_")&&p.original()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&!p.id.equals(old)&&p.w*p.d<maxW*maxD).toList();
+        var options=eligible(role,family,context).v09().stream().filter(p->p.original()&&p.w<=maxW&&p.d<=maxD&&!p.id.equals(old)&&p.w*p.d<maxW*maxD).toList();
         if(options.stream().noneMatch(Blueprint::architecture07)){
             var legacy=options.stream().sorted(Comparator.comparingInt((Blueprint q)->-(q.w*q.d)).thenComparing(q->q.id)).toList();
             return legacy.isEmpty()?null:legacy.get(Math.floorMod((int)(seed^(seed>>>32)),Math.min(2,legacy.size())));
@@ -292,22 +346,22 @@ final class BlueprintCatalog {
         return pickV09(options,family,maxW,maxD,role,context,seed,uses,true);
     }
     static Blueprint compactV09(int role,Palette family,int maxW,int maxD,boolean requireBed,long seed,String context,Map<String,Integer> uses){
-        var options=CHOICES.stream().filter(p->!p.requiresWard()&&!p.id.startsWith("v07_10_")&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&(!requireBed||p.beds>0)).toList();
+        var options=eligible(role,family,context).v09().stream().filter(p->p.w<=maxW&&p.d<=maxD&&(!requireBed||p.beds>0)).toList();
         if(options.stream().noneMatch(Blueprint::architecture07))return compactLegacy(role,family,maxW,maxD,requireBed,seed,context);
         return pickV09(options,family,maxW,maxD,role,context,seed,uses,true);
     }
     static Blueprint selectV09(int role,Palette family,int wantedW,int wantedD,long seed,String context,boolean requireBed,Map<String,Integer> uses){
-        var options=CHOICES.stream().filter(p->!p.requiresWard()&&!p.id.startsWith("v07_10_")&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=wantedW+6&&p.d<=wantedD+5&&(!requireBed||p.beds>0)&&(!(role==BuildingUse.TOWNHOUSE||role==BuildingUse.EDGE_COTTAGE)||p.original()||p.height>=10||p.w*p.d>=wantedW*wantedD*.52)).toList();
+        var options=eligible(role,family,context).v09().stream().filter(p->p.w<=wantedW+6&&p.d<=wantedD+5&&(!requireBed||p.beds>0)&&(!(role==BuildingUse.TOWNHOUSE||role==BuildingUse.EDGE_COTTAGE)||p.original()||p.height>=10||p.w*p.d>=wantedW*wantedD*.52)).toList();
         if(options.stream().noneMatch(Blueprint::architecture07))return selectLegacy(role,family,wantedW,wantedD,seed,context);
         return pickV09(options,family,wantedW,wantedD,role,context,seed,uses,false);
     }
     static Blueprint compactLegacy(int role,Palette family,int maxW,int maxD,boolean requireBed,long seed,String context){
-        var options=CHOICES.stream().filter(p->!p.architecture07()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=maxW&&p.d<=maxD&&(!requireBed||p.beds>0)).sorted(
+        var options=eligible(role,family,context).legacy().stream().filter(p->p.w<=maxW&&p.d<=maxD&&(!requireBed||p.beds>0)).sorted(
             Comparator.comparingInt((Blueprint p)->Math.abs(p.w-maxW)*2+Math.abs(p.d-maxD)+p.familyPenalty(family)+p.contextPenalty(context,role)*2+(p.original()?-6:0)).thenComparing(p->p.id)).toList();
         return options.isEmpty()?null:options.get(Math.floorMod((int)(seed^(seed>>>32)),Math.min(3,options.size())));
     }
     static Blueprint selectLegacy(int role,Palette family,int wantedW,int wantedD,long seed,String context){
-        var options=CHOICES.stream().filter(p->!p.architecture07()&&p.role(role)&&p.familyPenalty(family)<1000&&p.contextPenalty(context,role)<1000&&p.w<=wantedW+6&&p.d<=wantedD+5&&(!(role==BuildingUse.TOWNHOUSE||role==BuildingUse.EDGE_COTTAGE)||p.original()||p.height>=10||p.w*p.d>=wantedW*wantedD*.52)).sorted(
+        var options=eligible(role,family,context).legacy().stream().filter(p->p.w<=wantedW+6&&p.d<=wantedD+5&&(!(role==BuildingUse.TOWNHOUSE||role==BuildingUse.EDGE_COTTAGE)||p.original()||p.height>=10||p.w*p.d>=wantedW*wantedD*.52)).sorted(
             Comparator.comparingInt((Blueprint p)->Math.abs(p.w-wantedW)*2+Math.abs(p.d-wantedD)+p.familyPenalty(family)+p.contextPenalty(context,role)*2+(p.original()?-6:0)).thenComparing(p->p.id)).toList();
         if(options.isEmpty())return null;
         boolean hero=role==BuildingUse.TOWNHOUSE||role==BuildingUse.MERCHANT||role==BuildingUse.INN||role==BuildingUse.CHAPEL||role==BuildingUse.GUILDHALL||role==BuildingUse.BAKERY;
